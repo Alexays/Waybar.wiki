@@ -4,7 +4,7 @@ Welcome to the Waybar wiki!
 
 [**Customization**](https://github.com/Alexays/Waybar/wiki/Customization)
 
-Configuration and customixation files can be located in:
+Configuration and customization files can be located in:
 - ~/.config/waybar/
 - ~/waybar/
 - /etc/xdg/waybar/

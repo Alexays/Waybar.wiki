@@ -1,4 +1,4 @@
-The configuration uses the JSON file format and named `config`
+The configuration uses the JSON file format and named `config`.
 ```json
 {
     "modules-left": ["workspaces"],

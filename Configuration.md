@@ -1,0 +1,24 @@
+The configuration uses the JSON file format.
+```json
+{
+    "modules-left": ["workspaces"],
+    "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "clock"],
+    "cpu": {
+        "format": "{}% "
+    },
+    "memory": {
+        "format": "{}% "
+    },
+    "battery": {
+        "format": "{}% "
+    },
+    "network": {
+        "interface": "wlp2s0",
+        "format": "{essid} ({signalStrength}%) "
+    },
+    "pulseaudio": {
+        "format": "{}% ",
+        "format-muted": ""
+    }
+}
+```

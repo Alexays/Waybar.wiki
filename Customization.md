@@ -1,4 +1,4 @@
-The customization uses the CSS file format.
+The customization uses the CSS file format and named `style.css`.
 ```css
 * {
     border: none;

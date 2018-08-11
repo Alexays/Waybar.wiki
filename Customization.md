@@ -1,4 +1,6 @@
 The customization uses the CSS file format and named `style.css`.
+
+Also keep an eye on this [exemple config](https://github.com/Alexays/Waybar/blob/master/resources/style.css)
 ```css
 * {
     border: none;

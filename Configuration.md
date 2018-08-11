@@ -1,4 +1,6 @@
 The configuration uses the JSON file format and named `config`.
+
+Also keep an eye on this [exemple config](https://github.com/Alexays/Waybar/blob/master/resources/config)
 ```json
 {
     "modules-left": ["workspaces"],

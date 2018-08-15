@@ -1,7 +1,7 @@
 The configuration uses the JSON file format and named `config`.
 
 Also keep an eye on this [exemple config](https://github.com/Alexays/Waybar/blob/master/resources/config)
-```jsonh
+```json
 {
     // "layer": "top", // Waybar at top layer
     // "position": "bottom", // Waybar at the bottom of your screen

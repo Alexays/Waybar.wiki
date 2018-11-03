@@ -2,7 +2,7 @@ The configuration uses the JSON file format and named `config`.
 
 Icons used in exemple config is `FontAwesome`
 
-Also keep an eye on this [exemple config](https://github.com/Alexays/Waybar/blob/master/resources/config)
+Also keep an eye on this [example config](https://github.com/Alexays/Waybar/blob/master/resources/config)
 ```javascript
 
 {

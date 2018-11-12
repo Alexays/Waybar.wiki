@@ -1,77 +1,55 @@
-The configuration uses the JSON file format and named `config`.
+## Config file
 
-Icons used in exemple config is `FontAwesome`
+The configuration uses the JSON file format and is named `config`.
 
-Also keep an eye on this [example config](https://github.com/Alexays/Waybar/blob/master/resources/config)
-```javascript
+Valid directories for this file are: 
+- `~/.config/waybar/`
+- `~/waybar/`
+- `/etc/xdg/waybar/`
 
+A good starting point is the [example config](https://github.com/Alexays/Waybar/blob/master/resources/config).
+
+Also a minimal example config can be found on the [bottom of this page](#minimal-config).
+
+All valid options for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).
+
+## Multiple instances of a module
+
+If you want to have a second instance of a module, you can suffix it by a '#' and a custom name.
+
+For example if you want a second battery module, you can add `"battery#bat2"` to your modules.
+
+To configure the newly added module, you than also add an module configuration with the same name. 
+
+This could than look then look something like this *(this is an incomplete example)*:
+```json
+"modules-right": ["battery", "battery#bat2"],
+"battery": {
+    "bat": "BAT1"
+},
+"battery#bat2": {
+    "bat": "BAT2"
+}
+```
+
+## Minimal config
+
+A minimal `config` file could look like this:
+```json
 {
-    "layer": "top", // Waybar at top layer
-    // "position": "bottom", // Waybar at the bottom of your screen
-    // "height": 30, // Waybar height
-    // "width": 1280, // Waybar width
-    // Choose the order of the modules
-    "modules-left": ["sway/workspaces", "custom/spotify"],
+    "layer": "top",
+    "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["sway/window"],
-    "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "clock"],
-    // Modules configuration
-    // "sway/workspaces": {
-    //     "disable-scroll": true,
-    //     "all-outputs": true,
-    //     "format": "{name}: {icon}",
-    //     "format-icons": {
-    //         "1": "",
-    //         "2": "",
-    //         "3": "",
-    //         "4": "",
-    //         "5": "",
-    //         "urgent": "",
-    //         "focused": "",
-    //         "default": ""
-    //     }
-    // },
+    "modules-right": ["battery", "clock"],
     "sway/window": {
         "max-length": 50
-    },
-    "clock": {
-        "format-alt": "{:%Y-%m-%d}"
-    },
-    "cpu": {
-        "format": "{}% "
-    },
-    "memory": {
-        "format": "{}% "
     },
     "battery": {
         "format": "{capacity}% {icon}",
         "format-icons": ["", "", "", "", ""]
     },
-    "network": {
-        // "interface": "wlp2s0", // (Optional) To force the use of this interface
-        "format-wifi": "{essid} ({signalStrength}%) ",
-        "format-ethernet": "{ifname} ",
-        "format-disconnected": "Disconnected ⚠"
-    },
-    "pulseaudio": {
-        "format": "{volume}% {icon}",
-        "format-bluetooth": "{volume}% {icon}",
-        "format-muted": "",
-        "format-icons": {
-            "headphones": "",
-            "handsfree": "",
-            "headset": "",
-            "phone": "",
-            "portable": "",
-            "car": "",
-            "default": ["", ""]
-        }
-    },
-    "custom/spotify": {
-        "format": " {}",
-        "max-length": 40,
-        "interval": 30, // Remove this if your script is endless and write in loop
-        "exec": "$HOME/.config/waybar/mediaplayer.sh", // Script in resources folder
-        "exec-if": "pgrep spotify"
+    "clock": {
+        "format-alt": "{:%a, %d. %b  %H:%M}"
     }
 }
 ```

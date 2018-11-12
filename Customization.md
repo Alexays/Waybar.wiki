@@ -1,39 +1,56 @@
+# Style file    
+
 The customization uses the CSS file format and named `style.css`.
 
-Also keep an eye on this [example config](https://github.com/Alexays/Waybar/blob/master/resources/style.css)
+Valid directories for this file are: 
+- `~/.config/waybar/`
+- `~/waybar/`
+- `/etc/xdg/waybar/`
+
+A good starting point is the [example style](https://github.com/Alexays/Waybar/blob/master/resources/style.css).
+
+Also a minimal example style can be found on the [bottom of this page](#minimal-style).
+
+All valid CSS classes for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).
+
+## Minimal style
+
+A minimal `style.css` file could look like this:
 ```css
 * {
     border: none;
     border-radius: 0;
     font-family: Roboto, Helvetica, Arial, sans-serif;
     font-size: 13px;
+    min-height: 0;
 }
 
-window {
+window#waybar {
     background: rgba(43, 48, 59, 0.5);
     border-bottom: 3px solid rgba(100, 114, 125, 0.5);
     color: white;
 }
 
 #workspaces button {
-    padding: 0 8px;
+    padding: 0 5px;
     background: transparent;
     color: white;
     border-bottom: 3px solid transparent;
 }
 
-#workspaces button label {
-    font-size: 12px;
-}
-
-#workspaces button.current {
+#workspaces button.focused {
     background: #64727D;
     border-bottom: 3px solid white;
 }
 
-#clock, #battery, #cpu, #memory, #network, #pulseaudio, #custom-spotify {
+#mode, #clock, #battery {
     padding: 0 10px;
     margin: 0 5px;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
 }
 
 #clock {
@@ -57,7 +74,7 @@ window {
     }
 }
 
-#battery.warning {
+#battery.warning:not(.charging) {
     background: #f53c3c;
     color: white;
     animation-name: blink;
@@ -66,33 +83,4 @@ window {
     animation-iteration-count: infinite;
     animation-direction: alternate;
 }
-
-#cpu {
-    background: #2ecc71;
-    color: #000000;
-}
-
-#memory {
-    background: #9b59b6;
-}
-
-#network {
-    background: #2980b9;
-}
-
-#pulseaudio {
-    background: #f1c40f;
-    color: black;
-}
-
-#pulseaudio.muted {
-    background: #90b1b1;
-    color: #2a5c45;
-}
-
-#custom-spotify {
-    background: #66cc99;
-    color: #2a5c45;
-}
-
 ```

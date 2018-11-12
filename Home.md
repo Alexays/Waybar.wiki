@@ -1,10 +1,14 @@
 Welcome to the Waybar wiki!
 
-[**Configuration**](https://github.com/Alexays/Waybar/wiki/Configuration)
+First of all, **Waybar needs to run under wayland!**
 
-[**Customization**](https://github.com/Alexays/Waybar/wiki/Customization)
+## New to Waybar?
 
-Configuration and customization files can be located in:
-- ~/.config/waybar/
-- ~/waybar/
-- /etc/xdg/waybar/
+- [Installation](https://github.com/Alexays/Waybar/wiki/Installation)
+- [FAQ](https://github.com/Alexays/Waybar/wiki/FAQ)
+
+## Seeking for help?
+
+- [Configuration](https://github.com/Alexays/Waybar/wiki/Configuration)
+- [Customization](https://github.com/Alexays/Waybar/wiki/Customization)
+- [Modules](https://github.com/Alexays/Waybar/wiki/Modules)

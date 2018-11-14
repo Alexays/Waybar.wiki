@@ -255,8 +255,12 @@ Addressed by `network`
 | string             | replacement |
 | ------------------ | ----------- |
 | `{ifname}`         | Name of the network interface. |
+| `{ipaddr}`         | The first IP of the interface. |
+| `{netmask}`        | The subnetmask corresponding to the IP. |
+| `{cidr}`           | The subnetmask corresponding to the IP in CIDR notation. |
 | `{essid}`          | Name (SSID) of the wireless network. |
 | `{signalStrength}` | Signal strenth of the wireless network. |
+| `{signaldBm}`      | Signal strenth of the wireless network in dBm. |
 
 #### Example:
 ```

@@ -248,6 +248,7 @@ Addressed by `network`
 | option                | typeof  | default    | description |
 | --------------------- | ------- | ---------- | ----------- |
 | `interface`           | string  |            | Use the defined interface instead of auto detection. |
+| `interval`			| integer | 60		   | The interval in which the network information gets polled (e.g. signal strength). |
 | `format`              | string  | `{ifname}` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-ethernet`     | string  |            | This format is used when a ethernet interface is displayed. |
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |

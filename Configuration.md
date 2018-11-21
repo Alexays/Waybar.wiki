@@ -13,6 +13,14 @@ Also a minimal example config can be found on the [bottom of this page](#minimal
 
 All valid options for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).
 
+## Module format
+
+You can use [PangoMarkupFormat](https://developer.gnome.org/pango/stable/PangoMarkupFormat.html#PangoMarkupFormat).
+e.g.
+```jsonc
+"format": "<span style=\"italic\">{}</span>"
+```
+
 ## Multiple instances of a module
 
 If you want to have a second instance of a module, you can suffix it by a '#' and a custom name.

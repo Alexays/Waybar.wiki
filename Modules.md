@@ -32,6 +32,7 @@ Addressed by `battery`
 | `format-icons`   | array   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `max-length`     | integer |               | The maximum length in character the module should display. |
 | `on-click`       | string  |               | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
 
@@ -104,6 +105,7 @@ Addressed by `clock`
 | `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. |
 | `max-length`     | integer |            | The maximum length in character the module should display. |
 | `on-click`       | string  |            | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
 
@@ -136,6 +138,7 @@ Addressed by `cpu`
 | `format`         | string  | `{usage}%`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 
@@ -176,6 +179,7 @@ Addressed by `custom/<name>`
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 
@@ -221,6 +225,7 @@ Addressed by `memory`
 | `format`         | string  | `{}%`   | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 
@@ -255,6 +260,7 @@ Addressed by `network`
 | `format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |
 | `on-click`            | string  |            | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`        | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down`      | string  |            | Command to execute when scrolling down on the module. |
 
@@ -304,6 +310,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `max-length`       | integer |             | The maximum length in character the module should display. |
 | `scroll-step`      | integer | 1           | The speed in which to change the volume when scrolling. |
 | `on-click`         | string  |             | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |
 | `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default beaviour of volume control. |
 
@@ -373,6 +380,7 @@ Addressed by `sway/mode`
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 
@@ -401,6 +409,7 @@ Addressed by `sway/window`
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 

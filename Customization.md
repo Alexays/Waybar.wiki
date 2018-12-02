@@ -9,6 +9,10 @@ Valid directories for this file are:
 
 A good starting point is the [example style](https://github.com/Alexays/Waybar/blob/master/resources/style.css).
 
+If you want some ideas:
+ - https://www.reddit.com/r/unixporn/comments/9y9w0r/sway_first_rice_on_my_super_old_macbook_air/
+ - https://www.reddit.com/r/unixporn/comments/a2c9kl/sway_in_the_wild/
+
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 
 All valid CSS classes for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).

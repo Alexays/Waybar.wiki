@@ -26,6 +26,7 @@ Addressed by `battery`
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `bat`            | string  |               | The battery to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
+| `adapter`        | string  |               | The adapter to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
 | `interval`       | integer | 60            | The interval in which the information gets polled. |
 | `states`         | array   |               | A number of battery states which get activated on certain capacity levels.<br>See [States](#module-battery-config-states) |
 | `format`         | string  | `{capacity}%` | The format, how the time should be displayed. |

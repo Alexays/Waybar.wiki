@@ -178,6 +178,7 @@ Addressed by `custom/<name>`
 | `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
 | `interval`       | integer |         | The interval in which the information gets polled.<br>If no `interval` is defined, it is assumed that the out script loops it self. |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `format-icons`   | array   |         | Based on the set percentage, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
@@ -194,6 +195,14 @@ Addressed by `custom/<name>`
   This should look like this: `$text\n$tooltip\n$class`
 
 `class` is an CSS-class, to apply different styles in `style.css`
+
+#### Format replacements:
+
+| string             | replacement |
+| ------------------ | ----------- |
+| `{}` | Output of the script. |
+| `{percentage}` | Percentage wich can be set via a json return-type. |
+| `{icon}` | An icon from 'format-icons' according to percentage. |
 
 #### Example:
 ```

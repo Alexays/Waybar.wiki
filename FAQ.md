@@ -24,4 +24,4 @@ This can also be fix by adding the following snippet to your `style.css`:
 
 A debug build can be helpfull when fixing bugs, because it generates a backtrace with debugging symbols.
 
-This can be done with this command: `meson build --buildtype=debug`
+This can be done with: `make build-debug`

@@ -1,18 +1,8 @@
-- [How do I install Waybar?](#how-do-i-install-waybar)
-- [What modules are available?](#what-modules-are-available)
 - [How do I add multiple instances of a module?](#how-do-i-add-multiple-instances-of-a-module)
 - [The Workspace-Buttons have a strange hover effect](#the-workspace-buttons-have-a-strange-hover-effect)
 - [How can I generate a debug build?](#how-can-i-generate-a-debug-build)
 
 ***
-
-## How do I install Waybar?
-
-Have a look here: [Installation](https://github.com/Alexays/Waybar/wiki/Installation)
-
-## What modules are available?
-
-Have a look here: [Modules](https://github.com/Alexays/Waybar/wiki/Modules)
 
 ## How do I add multiple instances of a module?
 

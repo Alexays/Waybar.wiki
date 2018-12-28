@@ -37,4 +37,4 @@ You need to install `otf-font-awesome`
 
 ## How do I display text?
 
-Create a [Custom](./Module:-Custom) module with only the `format` field specified.
+Create a [Custom](./Module:-Custom) module with the `format` field specified with your text.

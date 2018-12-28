@@ -11,4 +11,3 @@ First of all, **Waybar needs to run under wayland!**
 
 - [Configuration](https://github.com/Alexays/Waybar/wiki/Configuration)
 - [Styling](https://github.com/Alexays/Waybar/wiki/Styling)
-- [Modules](https://github.com/Alexays/Waybar/wiki/Modules)

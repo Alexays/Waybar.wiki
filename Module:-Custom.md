@@ -1,0 +1,55 @@
+The `custom` module displays either the output of a script or static text. To display static text, specify only the `format` field.
+
+### Config
+
+Addressed by `custom/<name>`
+
+| option           | typeof  | default | description |
+| ---------------- | ------- | ------- | ----------- |
+| `exec`           | string  |                    |         | The path to the script, which should be executed. |
+| `exec-if`        | string  |         | The path to a script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
+| `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
+| `interval`       | integer |         | The interval in which the information gets polled.<br>If no `interval` is defined, it is assumed that the out script loops it self. |
+| `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `format-icons`   | array   |         | Based on the set percentage, the corresponding icon gets selected.<br>The order is *low* to *high*. |
+| `max-length`     | integer |         | The maximum length in character the module should display. |
+| `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
+
+<a name="module-custom-config-return-type"></a>
+
+#### Return-Type:
+
+- When `return-type` is set to `json`, Waybar expects the `exec`-script  to output its data in JSON format.
+  This should look like this: `{"text": "$text", "tooltip": "$tooltip", "class": "$class"}`
+- If nothing or an invalid option is specified Waybar expects i3blocks style output, where values are `newline` separated.
+  This should look like this: `$text\n$tooltip\n$class`
+
+`class` is an CSS-class, to apply different styles in `style.css`
+
+#### Format replacements:
+
+| string             | replacement |
+| ------------------ | ----------- |
+| `{}` | Output of the script. |
+| `{percentage}` | Percentage wich can be set via a json return-type. |
+| `{icon}` | An icon from 'format-icons' according to percentage. |
+
+#### Example:
+```
+"custom/spotify": {
+    "format": " {}",
+    "max-length": 40,
+    "interval": 30, // Remove this if your script is endless and write in loop
+    "exec": "$HOME/.config/waybar/mediaplayer.sh 2> /dev/null", // Script in resources folder
+    "exec-if": "pgrep spotify"
+}
+```
+
+### Style
+
+- `#custom-<name>`
+- `#custom-<name>.<class>`
+  - `<class>` can be set by the script. For more information see [`return-type`](#module-custom-config-return-type)

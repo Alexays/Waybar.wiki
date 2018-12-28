@@ -1,5 +1,3 @@
-## Battery
-
 The `battery` module displays the current capacity and state (eg. charging) of your battery.
 
 ### Config

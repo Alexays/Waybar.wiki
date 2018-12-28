@@ -1,3 +1,9 @@
+- [Mode](#mode)
+- [Window](#window)
+- [Workspaces](#workspaces)
+
+***
+
 ## Mode
 
 The `mode` module displays the current binding mode of [sway](https://swaywm.org/).

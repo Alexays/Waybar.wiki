@@ -1,4 +1,4 @@
-# Style file    
+## Style file    
 
 Styling is done using the CSS file format and with a file named `style.css`.
 

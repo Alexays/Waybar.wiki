@@ -14,11 +14,20 @@ Have a look here: [Multiple instances of a module](https://github.com/Alexays/Wa
 
 This is a bug, wich is tracked in [#60](https://github.com/Alexays/Waybar/issues/60).
 
-This can also be fix by adding the following snippet to your `style.css`:
+This can be fix by adding the following snippet to your `style.css`:
 ```css
 #workspaces button:hover {
   box-shadow: inherit;
   text-shadow: inherit;
+}
+```
+
+Additionally, to remove all hover effects from workspaces, add the following in addition to the above:
+```css
+#workspaces button:hover {
+    background: <original-color>;
+    border: <original-color>;
+    padding: 0 3px;
 }
 ```
 

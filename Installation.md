@@ -19,8 +19,5 @@ On Void linux the package is available as `waybar`
 To build and install Waybar just run:
 
 ```sh
-git clone https://github.com/Alexays/Waybar && cd Waybar
-meson build
-ninja -C build
-sudo ninja -C build install
+git clone https://github.com/Alexays/Waybar && cd Waybar && sudo make install
 ```

@@ -165,7 +165,7 @@ Addressed by `cpu`
 
 ## Custom
 
-The `custom` module displays the output of a script.
+The `custom` module displays either the output of a script or static text. To display static text, specify only the `format` field.
 
 ### Config
 
@@ -174,7 +174,7 @@ Addressed by `custom/<name>`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `exec`           | string  |                    |         | The path to the script, which should be executed. |
-| `exec-if`        | string  |         | The path to an script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
+| `exec-if`        | string  |         | The path to a script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
 | `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
 | `interval`       | integer |         | The interval in which the information gets polled.<br>If no `interval` is defined, it is assumed that the out script loops it self. |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |

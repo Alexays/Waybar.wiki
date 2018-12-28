@@ -7,7 +7,7 @@ Valid directories for this file are:
 - `~/waybar/`
 - `/etc/xdg/waybar/`
 
-A good starting point is the [example config](https://github.com/Alexays/Waybar/blob/master/resources/config).
+A good starting point is the [default config](https://github.com/Alexays/Waybar/blob/master/resources/config).
 
 Also a minimal example config can be found on the [bottom of this page](#minimal-config).
 

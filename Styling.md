@@ -1,6 +1,6 @@
 # Style file    
 
-The customization uses the CSS file format and is named `style.css`.
+Styling is done using the CSS file format and with a file named `style.css`.
 
 Valid directories for this file are: 
 - `~/.config/waybar/`

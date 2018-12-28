@@ -7,7 +7,7 @@ Valid directories for this file are:
 - `~/waybar/`
 - `/etc/xdg/waybar/`
 
-A good starting point is the [example style](https://github.com/Alexays/Waybar/blob/master/resources/style.css).
+A good starting point is the [default style](https://github.com/Alexays/Waybar/blob/master/resources/style.css).
 
 If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/9y9w0r/sway_first_rice_on_my_super_old_macbook_air/

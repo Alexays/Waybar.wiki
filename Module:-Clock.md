@@ -1,0 +1,30 @@
+The `clock` module displays the current date and time.
+
+### Config
+
+Addressed by `clock`
+
+| option           | typeof  | default    | description |
+| ---------------- | ------- | ---------- | ----------- |
+| `interval`       | integer | 60         | The interval in which the information gets polled. |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. |
+| `max-length`     | integer |            | The maximum length in character the module should display. |
+| `on-click`       | string  |            | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
+
+For valid format options have a look [here](http://www.cplusplus.com/reference/ctime/strftime/).
+
+#### Example:
+```
+"cpu": {
+    "interval": 60,
+    "format": "{:%H:%M}",
+    "max-length": 25
+}
+```
+
+### Style
+
+- `#clock`

@@ -2,6 +2,7 @@
 - [The Workspace-Buttons have a strange hover effect](#the-workspace-buttons-have-a-strange-hover-effect)
 - [How can I generate a debug build?](#how-can-i-generate-a-debug-build)
 - [The icons from the default configuration aren't rending](#the-icons-from-the-default-configuration-arent-rending)
+- [How do I display text?](#how-do-i-display-text)
 
 ***
 
@@ -33,3 +34,7 @@ make build-debug
 ## The icons from the default configuration aren't rending
 
 You need to install `otf-font-awesome`
+
+## How do I display text?
+
+Create a [Custom](./Module:-Custom) module with only the `format` field specified.

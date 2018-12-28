@@ -1,6 +1,7 @@
 - [How do I add multiple instances of a module?](#how-do-i-add-multiple-instances-of-a-module)
 - [The Workspace-Buttons have a strange hover effect](#the-workspace-buttons-have-a-strange-hover-effect)
 - [How can I generate a debug build?](#how-can-i-generate-a-debug-build)
+- [The icons from the default configuration aren't rending](#the-icons-from-the-default-configuration-arent-rending)
 
 ***
 
@@ -28,3 +29,7 @@ This can be done with:
 ```sh
 make build-debug
 ```
+
+## The icons from the default configuration aren't rending
+
+You need to install `otf-font-awesome`

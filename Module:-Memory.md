@@ -1,5 +1,3 @@
-## Memory
-
 The `memory` module displays the current memory utilization.
 
 ### Config

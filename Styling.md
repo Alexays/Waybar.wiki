@@ -13,6 +13,7 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/9y9w0r/sway_first_rice_on_my_super_old_macbook_air/
  - https://www.reddit.com/r/unixporn/comments/a2c9kl/sway_in_the_wild/
  - https://www.reddit.com/r/unixporn/comments/a7nv6h/sway_getting_ready_for_production/
+ - https://www.reddit.com/r/unixporn/comments/aa9xcf/sway_let_me_solarize_you/
 
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 

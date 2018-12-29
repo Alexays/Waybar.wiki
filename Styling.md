@@ -14,6 +14,7 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/a2c9kl/sway_in_the_wild/
  - https://www.reddit.com/r/unixporn/comments/a7nv6h/sway_getting_ready_for_production/
  - https://www.reddit.com/r/unixporn/comments/aa9xcf/sway_let_me_solarize_you/
+ - https://www.reddit.com/r/unixporn/comments/aag4io/sway_although_it_hurts_my_eyes_i_think_its_quite/
 
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 

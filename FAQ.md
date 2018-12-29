@@ -3,6 +3,7 @@
 - [How can I generate a debug build?](#how-can-i-generate-a-debug-build)
 - [The icons from the default configuration aren't rending](#the-icons-from-the-default-configuration-arent-rending)
 - [How do I display text?](#how-do-i-display-text)
+- [How can I prevent modules from changing size?](#how-can-i-prevent-modules-from-changing-size)
 
 ***
 

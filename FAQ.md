@@ -47,3 +47,16 @@ You need to install `otf-font-awesome`
 ## How do I display text?
 
 Create a [Custom](./Module:-Custom) module with the `format` field specified with your text.
+
+## How can I prevent modules from changing size?
+
+First make sure to set a monospace font:
+```css
+* {
+    font-family: monospace;
+}
+```
+Then change the module format so that it stays at a fixed width. Waybar uses [fmt](https://github.com/fmtlib/fmt) for formatting so the following syntax is an example of how to set the CPU percentage to be at least 2 characters wide:
+```json
+"format": "{usage:2}%"
+```

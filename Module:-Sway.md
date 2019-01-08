@@ -72,7 +72,7 @@ Addressed by `sway/workspaces`
 
 | option           | typeof  | default  | description |
 | ---------------- | ------- | -------- | ----------- |
-| `all-outputs`    | bool    | `false`  | If set to `false`, workspaces will only be shown on the output they are on.<br>If set to `true` all workspaces will be shown on every outout. |
+| `all-outputs`    | bool    | `false`  | If set to `false`, workspaces will only be shown on the output they are on.<br>If set to `true` all workspaces will be shown on every output. |
 | `format`         | string  | `{name}` | The format, how information should be displayed. |
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-workspaces-config-icons) |
 | `disable-scroll` | bool    | `false`  | If set to `false`, you can scroll to cycle through workspaces.<br>If set to `true` this behaviour is disabled. |

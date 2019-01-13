@@ -19,3 +19,20 @@ To build and install Waybar just run:
 ```sh
 git clone https://github.com/Alexays/Waybar && cd Waybar && sudo make install
 ```
+
+-----
+
+## How to use with Sway?
+
+You can use Waybar by defining in your Sway config file:
+```
+bar {
+    swaybar_command waybar
+}
+```
+
+or at the end of your sway config file
+
+```
+exec waybar
+```

@@ -4,6 +4,7 @@
 - [The icons from the default configuration aren't rending](#the-icons-from-the-default-configuration-arent-rending)
 - [How do I display text?](#how-do-i-display-text)
 - [How can I prevent modules from changing size?](#how-can-i-prevent-modules-from-changing-size)
+- [How to use with Sway?](#how-to-use-with-sway)
 
 ***
 
@@ -60,4 +61,19 @@ First make sure to set a monospace font:
 Then change the module format so that it stays at a fixed width. Waybar uses [fmt](https://github.com/fmtlib/fmt) for formatting so the following syntax is an example of how to set the CPU percentage to be at least 2 characters wide:
 ```json
 "format": "{usage:2}%"
+```
+
+## How to use with Sway?
+
+You can use Waybar by defining in your Sway config file:
+```
+bar {
+    swaybar_command waybar
+}
+```
+
+or at the end of your sway config file
+
+```
+exec waybar
 ```

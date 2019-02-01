@@ -14,7 +14,7 @@ Have a look here: [Multiple instances of a module](https://github.com/Alexays/Wa
 
 ## The Workspace-Buttons have a strange hover effect
 
-This is a bug, wich is tracked in [#60](https://github.com/Alexays/Waybar/issues/60).
+This is a bug, which is tracked in [#60](https://github.com/Alexays/Waybar/issues/60).
 
 This can be fix by adding the following snippet to your `style.css`:
 ```css

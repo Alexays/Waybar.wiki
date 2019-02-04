@@ -61,3 +61,36 @@ A minimal `config` file could look like this:
     }
 }
 ```
+
+## Multi output config
+### Limit a configuration to some outputs
+```json
+{
+    "layer": "top",
+	"output": "eDP-1",
+    "modules-left": ["sway/workspaces", "sway/mode"],
+	...
+}
+```
+```json
+{
+    "layer": "top",
+	"output": ["eDP-1", "VGA"],
+    "modules-left": ["sway/workspaces", "sway/mode"],
+	...
+}
+```
+### Configuration of multiple outputs
+```json
+[{
+    "layer": "top",
+	"output": "eDP-1",
+    "modules-left": ["sway/workspaces", "sway/mode"],
+	...
+}, {
+	"layer": "top",
+	"output": "VGA",
+     "modules-right": ["clock"],
+	...
+}]
+```

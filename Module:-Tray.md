@@ -4,7 +4,7 @@
 
 ### Config
 
-Addressed by `sway/window`
+Addressed by `tray`
 
 | option      | typeof  | default | description |
 | ----------- | ------- | ------- | ----------- |

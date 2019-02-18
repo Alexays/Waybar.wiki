@@ -23,7 +23,7 @@ Addressed by `sway/mode`
 
 #### Example:
 ```json
-"sway/window" {
+"sway/window": {
     "format": " {}",
     "max-length": 50
 }

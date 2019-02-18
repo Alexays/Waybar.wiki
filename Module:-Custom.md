@@ -34,7 +34,7 @@ Addressed by `custom/<name>`
 | string             | replacement |
 | ------------------ | ----------- |
 | `{}` | Output of the script. |
-| `{percentage}` | Percentage wich can be set via a json return-type. |
+| `{percentage}` | Percentage which can be set via a json return-type. |
 | `{icon}` | An icon from 'format-icons' according to percentage. |
 
 #### Example:

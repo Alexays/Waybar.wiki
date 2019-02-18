@@ -52,7 +52,7 @@ Addressed by `sway/window`
 
 #### Example:
 ```json
-"sway/window" {
+"sway/window": {
     "format": "{}",
     "max-length": 50
 }

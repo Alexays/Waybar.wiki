@@ -4,6 +4,7 @@
 - [Styling](./Styling)
 - [FAQ](./FAQ)
 - Modules:
+    - [Backlight](./Module:-Backlight)
     - [Battery](./Module:-Battery)
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)

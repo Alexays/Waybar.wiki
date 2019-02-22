@@ -16,6 +16,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |
 | `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default beaviour of volume control. |
+| `tooltip` | bool  | `false`              | Option to disable tooltip on hover. |
 
 #### Format replacements:
 

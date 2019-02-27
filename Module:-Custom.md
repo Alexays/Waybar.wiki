@@ -39,6 +39,7 @@ Addressed by `custom/<name>`
 | `{icon}` | An icon from 'format-icons' according to percentage. |
 
 #### Example:
+##### Spotify:
 ```
 "custom/spotify": {
     "format": " {}",
@@ -47,6 +48,19 @@ Addressed by `custom/<name>`
     "exec": "$HOME/.config/waybar/mediaplayer.sh 2> /dev/null", // Script in resources folder
     "exec-if": "pgrep spotify"
 }
+```
+##### mpd:
+
+```
+    "custom/mpd": {
+        "format": "♪ {}",
+        //"max-length": 15,
+        "interval": 10, 
+        "exec": "mpc current", 
+        "exec-if": "pgrep mpd",
+        "on-click": "mpc toggle",
+        "on-click-right": "sonata"
+    }   
 ```
 
 ### Style

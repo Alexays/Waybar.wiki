@@ -186,3 +186,9 @@ window#waybar {
 }
 ```
 </details>
+
+## Robinhuett's configuration:
+
+<a href="https://i.imgur.com/XiE76Cn.png"><img src="https://i.imgur.com/XiE76Cn.png" title="source: imgur.com" /></a>
+
+[Config, Style and Modules](https://github.com/Robinhuett/dotfiles/tree/master/.config/waybar)

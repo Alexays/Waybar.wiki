@@ -17,6 +17,11 @@ Addressed by `network`
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`        | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down`      | string  |            | Command to execute when scrolling down on the module. |
+| `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
+| `tooltip-format`      | string  |            | The format, how information should be displayed in the tooltip.<br>This format is used when other formats aren't specified. |
+| `tooltip-format-ethernet`     | string  |            | This format is used when a ethernet interface is displayed. |
+| `tooltip-format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
+| `tooltip-format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
 
 #### Format replacements:
 
@@ -38,6 +43,10 @@ Addressed by `network`
     "format-wifi": "{essid} ({signalStrength}%) ",
     "format-ethernet": "{ifname} ",
     "format-disconnected": "", //An empty format will hide the module.
+    "tooltip-format": "{ifname}",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+    "tooltip-format-ethernet": "{ifname} ",
+    "tooltip-format-disconnected": "Disconnected",
     "max-length": 50
 }
 ```

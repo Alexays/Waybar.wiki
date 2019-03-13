@@ -15,4 +15,5 @@
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
     - [Sway](./Module:-Sway)
+    - [Temperature](./Module:-Temperature)
     - [Tray](./Module:-Tray)

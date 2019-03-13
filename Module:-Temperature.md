@@ -1,0 +1,44 @@
+The `temperature` module displays the current temperature from a thermal zone.
+
+### Config
+
+Addressed by `temperature`
+
+| option           | typeof  | default       | description |
+| ---------------- | ------- | ------------- | ----------- |
+| `thermal-zone`   | interger  |               | The thermal zone, as in `/sys/class/thermal/`. |
+| `hwmon-path`     | string  |               | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input instead of one in `/sys/class/thermal/`. |
+| `critical-threshold` | integer |			 | The threshold before it is considered critical. |
+| `interval`       | integer | 10            | The interval in which the information gets polled. |
+| `format-critical` | string  |      | The format to use when temperature is considered critical |
+| `format`         | string  | `{temperatureC}°C` | The format, how the time should be displayed. |
+| `format-icons`   | array   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*. |
+| `max-length`     | integer |               | The maximum length in character the module should display. |
+| `on-click`       | string  |               | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
+| `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
+
+#### Format replacements:
+
+| string       | replacement |
+| ------------ | ----------- |
+| `{temperatureC}` | Temperature in Celcius. |
+| `{temperatureF}`     | Temperature in Fahrenheit. |
+
+#### Example:
+```
+ "temperature": {
+	// "thermal-zone": 2,
+	// "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+	// "critical-threshold": 80,
+	// "format-critical": "{temperatureC}°C ",
+	"format": "{temperatureC}°C "
+}
+```
+
+### Style
+
+- `#temperature`
+- `#temperature.critical`

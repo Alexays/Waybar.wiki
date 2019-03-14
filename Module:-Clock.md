@@ -18,7 +18,7 @@ For valid format options have a look [here](http://www.cplusplus.com/reference/c
 
 #### Example:
 ```
-"cpu": {
+"clock": {
     "interval": 60,
     "format": "{:%H:%M}",
     "max-length": 25

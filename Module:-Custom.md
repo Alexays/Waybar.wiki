@@ -9,7 +9,8 @@ Addressed by `custom/<name>`
 | `exec`           | string  |                    |         | The path to the script, which should be executed. |
 | `exec-if`        | string  |         | The path to a script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
 | `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
-| `interval`       | integer |         | The interval (in seconds) in which the information gets polled.<br>If no `interval` is defined, it is assumed that the out script loops it self. |
+| `interval`       | integer |         | The interval (in seconds) in which the information gets polled.<br>Use `once` if you want to execute the module only on startup. You can update it manually with a signal. If no `interval` is defined, it is assumed that the out script loops it self. |
+| `signal`         | integer |         | The signal number used to update the module. The number is valid between 1 and  N,  where  `SIGRTMIN+N` = `SIGRTMAX`. |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `format-icons`   | array   |         | Based on the set percentage, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
@@ -63,6 +64,17 @@ Addressed by `custom/<name>`
         "on-click-right": "sonata"
     }   
 ```
+##### Pacman
+```
+    "custom/pacman": {
+        "format": "{}  ",
+        "interval": "once",
+        "exec": "pacman_packages",
+        "on-click": "update-system",
+        "signal": 8
+    }
+```
+You can use the signal and update the number of available packages with `pkill -RTMIN+8 waybar`.
 
 ### Style
 

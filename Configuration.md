@@ -29,7 +29,7 @@ For example if you want a second battery module, you can add `"battery#bat2"` to
 
 To configure the newly added module, you than also add a module configuration with the same name. 
 
-This could than look then look something like this *(this is an incomplete example)*:
+This could then look something like this *(this is an incomplete example)*:
 ```json
 "modules-right": ["battery", "battery#bat2"],
 "battery": {

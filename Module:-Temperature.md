@@ -7,7 +7,7 @@ Addressed by `temperature`
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `thermal-zone`   | interger  |               | The thermal zone, as in `/sys/class/thermal/`. |
-| `hwmon-path`     | string  |               | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input instead of one in `/sys/class/thermal/`. |
+| `hwmon-path`     | string  |               | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input` instead of one in `/sys/class/thermal/`. |
 | `critical-threshold` | integer |			 | The threshold before it is considered critical. |
 | `interval`       | integer | 10            | The interval in which the information gets polled. |
 | `format-critical` | string  |      | The format to use when temperature is considered critical |

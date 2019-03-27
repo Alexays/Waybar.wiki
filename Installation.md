@@ -6,7 +6,7 @@ Which Distro are you using?
 
 ## Arch Linux
 
-On Arch Linux you can simply install [waybar-git](https://aur.archlinux.org/packages/waybar-git/) from the AUR.
+On Arch Linux you can simply install [waybar](https://www.archlinux.org/packages/community/x86_64/waybar/) from community. You can also install [waybar-git](https://aur.archlinux.org/packages/waybar-git/) from the AUR.
 
 ## Void Linux
 

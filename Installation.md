@@ -8,6 +8,9 @@ Which Distro are you using?
 
 On Arch Linux you can simply install [waybar](https://www.archlinux.org/packages/community/x86_64/waybar/) from community. You can also install [waybar-git](https://aur.archlinux.org/packages/waybar-git/) from the AUR.
 
+## openSUSE
+On openSUSE waybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
+
 ## Void Linux
 
 On Void linux the package is available as `waybar`

@@ -1,6 +1,7 @@
 Which Distro are you using?
 
 - [Arch Linux](#arch-linux)
+- [openSUSE](#opensuse)
 - [Void Linux](#void-linux)
 - [Other](#other)
 

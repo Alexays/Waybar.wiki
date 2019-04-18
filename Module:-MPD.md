@@ -55,7 +55,7 @@ Currently, no format replacements when disconnected.
 
 ### Example
 
-```
+```jsonc
 "mpd": {
 	"format": "{stateIcon} {consumeIcon}{randomIcon}{repeatIcon}{singleIcon}{artist} - {album} - {title} ({elapsedTime:%M:%S}/{totalTime:%M:%S}) ",
 	"format-disconnected": "Disconnected ",

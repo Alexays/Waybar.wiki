@@ -39,7 +39,7 @@ Addressed by `mpd`
 | `{repeatIcon}`     | The icon corresponding the "repeat" option (see `repeat-icons` option) |
 | `{singleIcon}`     | The icon corresponding the "single" option (see `single-icons` option) |
 
-#### When stopped / disconnected:
+#### When stopped:
 
 | string             | replacement |
 | ------------------ | ----------- |
@@ -47,6 +47,11 @@ Addressed by `mpd`
 | `{randomIcon}`     | The icon corresponding the "random" option (see `random-icons` option) |
 | `{repeatIcon}`     | The icon corresponding the "repeat" option (see `repeat-icons` option) |
 | `{singleIcon}`     | The icon corresponding the "single" option (see `single-icons` option) |
+
+
+#### When disconnected:
+
+Currently, no format replacements when disconnected.
 
 ### Example
 

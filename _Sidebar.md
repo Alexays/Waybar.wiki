@@ -12,6 +12,7 @@
     - [Custom](./Module:-Custom)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Memory](./Module:-Memory)
+    - [MPD](./Module:-MPD)
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
     - [Sway](./Module:-Sway)

@@ -8,6 +8,9 @@ Addressed by `mpd`
 | ----------------------------- | ------- | ------------------------------ | ----------- |
 | `server`                      | string  |                                | The network address or Unix socket path of the MPD server. If empty, connect to the default host. |
 | `port`                        | integer |                                | The port MPD listens to. If empty, use the default port. |
+| `interval`                    | integer | 5                              | The interval in which the connection to the MPD server is retried |
+| `timeout`                     | integer | 30                             | The timeout for the connection. Change this if your MPD server has a low `connection_timeout` setting |
+| `unknown-tag`                 | string  | "N/A"                          | The text to display when a tag is not present in the current song, but used in `format` |
 | `format`                      | string  | "{album} - {artist} - {title}" | Information displayed when a song is playing or paused |
 | `format-stopped`              | string  | "stopped"                      | Information displayed when the player is stopped. |
 | `format-disconnected`         | string  | "disconnected"                 | Information displayed when the MPD server can't be reached. |

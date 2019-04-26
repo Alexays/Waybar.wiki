@@ -94,3 +94,14 @@ A minimal `config` file could look like this:
 	...
 }]
 ```
+
+### Rotating modules
+When positioning Waybar on the left or right side of the screen, sometimes it's useful to be able to rotate the contents of a module so the text runs vertically. This can be done using the "rotate" property of the module. Example:
+```json
+{
+    "clock": {
+        "rotate": 90
+    }
+}
+```
+Valid options for the "rotate" property are: 0, 90, 180 and 270.

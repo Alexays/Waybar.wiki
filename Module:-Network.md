@@ -13,6 +13,7 @@ Addressed by `network`
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
 | `format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `on-click`            | string  |            | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`        | string  |            | Command to execute when scrolling up on the module. |

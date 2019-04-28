@@ -9,6 +9,7 @@ Addressed by `clock`
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
 | `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. |
 | `max-length`     | integer |            | The maximum length in character the module should display. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `on-click`       | string  |            | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |

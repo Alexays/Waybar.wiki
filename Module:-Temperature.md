@@ -13,6 +13,7 @@ Addressed by `temperature`
 | `format-critical` | string  |      | The format to use when temperature is considered critical |
 | `format`         | string  | `{temperatureC}°C` | The format, how the time should be displayed. |
 | `format-icons`   | array   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |               | The maximum length in character the module should display. |
 | `on-click`       | string  |               | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |

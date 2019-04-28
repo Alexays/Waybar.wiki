@@ -13,6 +13,7 @@ Addressed by `custom/<name>`
 | `signal`         | integer |         | The signal number used to update the module. The number is valid between 1 and  N,  where  `SIGRTMIN+N` = `SIGRTMAX`. |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `format-icons`   | array   |         | Based on the set percentage, the corresponding icon gets selected.<br>The order is *low* to *high*. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |

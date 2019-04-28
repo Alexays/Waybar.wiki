@@ -15,6 +15,7 @@ Addressed by `sway/mode`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
@@ -45,6 +46,7 @@ Addressed by `sway/window`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |

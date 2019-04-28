@@ -8,6 +8,7 @@ Addressed by `idle_inhibitor`
 | ---------------- | ------- | ------------- | ----------- |
 | `format`         | string  | `{status}`    | The format, how the state should be displayed. |
 | `format-icons`   | array   |               | Based on the current state, the corresponding icon gets selected. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |               | The maximum length in character the module should display. |
 | `on-click`       | string  |               | Command to execute when clicked on the module. A click also toggles the state |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |

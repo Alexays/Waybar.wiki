@@ -17,6 +17,7 @@ Addressed by `mpd`
 | `tooltip`                     | bool    | true                           | Option to disable tooltip on hover. |
 | `tooltip-format`              | string  | "MPD (connected)"              | Tooltip information displayed when connected to MPD. |
 | `tooltip-format-disconnected` | string  | "MPD (disconnected)"           | Tooltip information displayed when the MPD server can't be reached. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `state-icons`                 | object  | {}                             | Icon to show depending on the play/pause state of the player (`{ "playing": "...", "paused": "..." }`) |
 | `consume-icons`               | object  | {}                             | Icon to show depending on the "consume" option (`{ "on": "...", "off": "..." }`) |
 | `random-icons`                | object  | {}                             | Icon to show depending on the "random" option (`{ "on": "...", "off": "..." }`) |

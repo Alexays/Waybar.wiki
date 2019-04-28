@@ -81,6 +81,7 @@ A minimal `config` file could look like this:
 }
 ```
 ### Configuration of multiple outputs
+Don't specify an output to create multiple bars on the same screen
 ```json
 [{
     "layer": "top",

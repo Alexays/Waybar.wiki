@@ -10,6 +10,7 @@ Addressed by `cpu`
 | `format`         | string  | `{usage}%`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `states`         | array   |               | A number of cpu usage states which get activated on certain usage levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |

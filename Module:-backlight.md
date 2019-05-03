@@ -10,6 +10,7 @@ Addressed by `backlight`
 | `format`         | string  | `{percent}%` | The format, how information should be displayed. On `{}` data gets inserted. |
 | `max-length`     | integer |              | The maximum length in characters the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `states`         | array   |               | A number of backlight states which get activated on certain brightness levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `on-click`       | string  |              | Command to execute when clicked on the module. |
 | `on-click-right` | string  |              | Command to execute when you right click on the module. |
 | `on-scroll-up`   | string  |              | Command to execute when scrolling up on the module. |

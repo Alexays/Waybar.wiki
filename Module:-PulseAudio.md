@@ -11,6 +11,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `format-muted`     | string  |             | This format is used when the sound is muted. |
 | `format-icons`     | array   |             | Based on the current port-name and volume, the corresponding icon gets selected.<br>The order is *low* to *high*. See [`Icons`](#module-pulseaudio-config-icons) |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `states`         | array   |               | A number of volume states which get activated on certain volume levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `max-length`       | integer |             | The maximum length in character the module should display. |
 | `scroll-step`      | integer | 1           | The speed in which to change the volume when scrolling. |
 | `on-click`         | string  |             | Command to execute when clicked on the module. |

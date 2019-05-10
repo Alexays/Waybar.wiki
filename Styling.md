@@ -17,6 +17,7 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/aag4io/sway_although_it_hurts_my_eyes_i_think_its_quite/
  - https://www.reddit.com/r/unixporn/comments/ac2pez/swaywaybarsway_with_kitty_awesome/
  - https://www.reddit.com/r/unixporn/comments/b50nhy/sway_waybar_in_vertical_mode/
+ - https://www.reddit.com/r/unixporn/comments/bmtfgd/sway_been_a_while/
 
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 

@@ -8,11 +8,11 @@ Addressed by `temperature`
 | ---------------- | ------- | ------------- | ----------- |
 | `thermal-zone`   | interger  |               | The thermal zone, as in `/sys/class/thermal/`. |
 | `hwmon-path`     | string  |               | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input` instead of one in `/sys/class/thermal/`. |
-| `critical-threshold` | integer |			 | The threshold before it is considered critical. |
+| `critical-threshold` | integer |			 | The threshold before it is considered critical (Celcius). |
 | `interval`       | integer | 10            | The interval in which the information gets polled. |
 | `format-critical` | string  |      | The format to use when temperature is considered critical |
 | `format`         | string  | `{temperatureC}°C` | The format, how the time should be displayed. |
-| `format-icons`   | array   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*. |
+| `format-icons`   | array   |               | Based on the current temperature (Celcius) and `critical-threshold` if available, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |               | The maximum length in character the module should display. |
 | `on-click`       | string  |               | Command to execute when clicked on the module. |

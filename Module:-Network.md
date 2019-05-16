@@ -6,11 +6,12 @@ Addressed by `network`
 
 | option                | typeof  | default    | description |
 | --------------------- | ------- | ---------- | ----------- |
-| `interface`           | string  |            | Use the defined interface instead of auto detection. |
+| `interface`           | string  |            | Use the defined interface instead of auto detection.<br>Accept wildcard. |
 | `interval`			| integer | 60		   | The interval in which the network information gets polled (e.g. signal strength). |
 | `format`              | string  | `{ifname}` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-ethernet`     | string  |            | This format is used when a ethernet interface is displayed. |
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
+| `format-linked`       | string  |            | This format is used when a linked interface with no ip address is displayed. |
 | `format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |

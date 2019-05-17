@@ -36,6 +36,7 @@ Addressed by `network`
 | `{essid}`          | Name (SSID) of the wireless network. |
 | `{signalStrength}` | Signal strenth of the wireless network. |
 | `{signaldBm}`      | Signal strenth of the wireless network in dBm. |
+| `{frequency}`      | Frequency of the wireless network in MHz. |
 
 #### Example:
 ```

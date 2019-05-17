@@ -83,7 +83,7 @@ Addressed by `sway/workspaces`
 | `format`         | string  | `{name}` | The format, how information should be displayed. |
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-workspaces-config-icons) |
 | `disable-scroll` | bool    | `false`  | If set to `false`, you can scroll to cycle through workspaces.<br>If set to `true` this behaviour is disabled. |
-| `disable-workspace-scroll` | `bool` | `false` | If set to `false`, you can scroll to cyccle throught workspaces from the entire bar.<br>If set to `true` this behaviour is disabled. |
+| `disable-bar-scroll` | `bool` | `false` | If set to `false`, you can scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is disabled. |
 | `disable-markup` | bool    | `false`  | If set to `true`, button label will escape pango markup. |
 
 #### Format replacements:

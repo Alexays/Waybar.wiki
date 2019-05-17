@@ -13,7 +13,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `states`         | array   |               | A number of volume states which get activated on certain volume levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `max-length`       | integer |             | The maximum length in character the module should display. |
-| `scroll-step`      | integer | 1           | The speed in which to change the volume when scrolling. |
+| `scroll-step`      | float | 1.0           | The speed in which to change the volume when scrolling. |
 | `on-click`         | string  |             | Command to execute when clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |

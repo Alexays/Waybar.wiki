@@ -25,18 +25,23 @@ Addressed by `network`
 | `tooltip-format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
 | `tooltip-format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
 
+
 #### Format replacements:
 
-| string             | replacement |
-| ------------------ | ----------- |
-| `{ifname}`         | Name of the network interface. |
-| `{ipaddr}`         | The first IP of the interface. |
-| `{netmask}`        | The subnetmask corresponding to the IP. |
-| `{cidr}`           | The subnetmask corresponding to the IP in CIDR notation. |
-| `{essid}`          | Name (SSID) of the wireless network. |
-| `{signalStrength}` | Signal strenth of the wireless network. |
-| `{signaldBm}`      | Signal strenth of the wireless network in dBm. |
-| `{frequency}`      | Frequency of the wireless network in MHz. |
+| string                | replacement |
+| ----------------------| ----------- |
+| `{ifname}`            | Name of the network interface. |
+| `{ipaddr}`            | The first IP of the interface. |
+| `{netmask}`           | The subnetmask corresponding to the IP. |
+| `{cidr}`              | The subnetmask corresponding to the IP in CIDR notation. |
+| `{essid}`             | Name (SSID) of the wireless network. |
+| `{signalStrength}`    | Signal strenth of the wireless network. |
+| `{signaldBm}`         | Signal strenth of the wireless network in dBm. |
+| `{frequency}`         | Frequency of the wireless network in MHz. |
+| `{bandwidthUpBits}`     | Instant up speed in bits/seconds. |
+| `{bandwidthDownBits}`   | Instant down speed in bits/seconds. |
+| `{bandwidthUpOctets}`   | Instant up speed in octets/seconds. |
+| `{bandwidthDownOctets}` | Instant down speed in octets/seconds. |
 
 #### Example:
 ```

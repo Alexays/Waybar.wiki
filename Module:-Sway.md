@@ -86,6 +86,7 @@ Addressed by `sway/workspaces`
 | `disable-scroll-wraparound` | bool | `false` | If set to `false`, scrolling on the workspace indicator will wrap around to the first workspace when reading the end, and vice versa.<br>If set to `true` this behavior is disabled. |
 | `disable-bar-scroll` | bool | `false` | If set to `false`, you can scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is disabled. |
 | `disable-markup` | bool    | `false`  | If set to `true`, button label will escape pango markup. |
+| `persistant_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant |
 
 #### Format replacements:
 
@@ -106,6 +107,20 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `default`    | Will be shown, when no string matches is found. |
 | `urgent`     | Will be shown, when workspace is flaged as urgent|
 | `focused`    | Will be shown, when workspace is focused |
+
+#### Persistant workspaces:
+each entry of `persistant_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
+```
+"sway/workspaces": {
+    "persistant_workspaces": {
+        "3": [], // Always show a workspace with name '3', on all outputs if it does not exists
+        "4": ["eDP-1"], // Always show a workspace with name '4', on output 'eDP-1' if it does not exists
+        "5": ["eDP-1", "DP-2"] // Always show a workspace with name '5', on outputs 'eDP-1' and 'DP-2' if it does not exists
+    }
+}
+```
+n.b.: the list of outputs can be obtained from command line using `swaymsg -t get_outputs`
+
 
 #### Example:
 

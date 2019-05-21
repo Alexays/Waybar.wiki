@@ -28,6 +28,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | ---------- | ----------- |
 | `{volume}` | Volume in percentage |
 | `{icon}`   | Icon, as defined in `format-icons`. |
+| `{format_source}` | Source format, `format-source`, `format-source-muted`. |
 
 <a name="module-pulseaudio-config-icons"></a>
 

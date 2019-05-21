@@ -9,6 +9,8 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `format`           | string  | `{volume}%` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-bluetooth` | string  |             | This format is used when using bluetooth speakers. |
 | `format-muted`     | string  |             | This format is used when the sound is muted. |
+| `format-source`     | string  |   `{volume}%`          | This format used for the source. |
+| `format-source-muted`     | string  |             | This format is used when the source is muted. |
 | `format-icons`     | array   |             | Based on the current port-name and volume, the corresponding icon gets selected.<br>The order is *low* to *high*. See [`Icons`](#module-pulseaudio-config-icons) |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `states`         | array   |               | A number of volume states which get activated on certain volume levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |

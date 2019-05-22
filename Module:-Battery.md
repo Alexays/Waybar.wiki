@@ -26,6 +26,7 @@ Addressed by `battery`
 | ------------ | ----------- |
 | `{capacity}` | Capacity in percentage |
 | `{icon}`     | Icon, as defined in `format-icons`. |
+| `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
 
 <a name="module-battery-config-format-custom"></a>
 

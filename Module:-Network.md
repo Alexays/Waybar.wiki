@@ -63,3 +63,6 @@ Addressed by `network`
 
 - `#network`
 - `#network.disconnected`
+- `#network.linked`
+- `#network.ethernet`
+- `#network.wifi`

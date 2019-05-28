@@ -84,7 +84,7 @@ Addressed by `sway/workspaces`
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-workspaces-config-icons) |
 | `disable-scroll` | bool    | `false`  | If set to `false`, you can scroll to cycle through workspaces.<br>If set to `true` this behaviour is disabled. |
 | `disable-scroll-wraparound` | bool | `false` | If set to `false`, scrolling on the workspace indicator will wrap around to the first workspace when reading the end, and vice versa.<br>If set to `true` this behavior is disabled. |
-| `disable-bar-scroll` | bool | `false` | If set to `false`, you can scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is disabled. |
+| `enable-bar-scroll` | bool | `false` | If set to `false`, you can't scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is enabled. |
 | `disable-markup` | bool    | `false`  | If set to `true`, button label will escape pango markup. |
 | `current-only` | bool | `false` | If set to `true`. Only focused workspaces will be shown. |
 | `persistant_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant |

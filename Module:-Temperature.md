@@ -11,11 +11,11 @@ Addressed by `temperature`
 | `critical-threshold` | integer |			 | The threshold before it is considered critical (Celcius). |
 | `interval`       | integer | 10            | The interval in which the information gets polled. |
 | `format-critical` | string  |      | The format to use when temperature is considered critical |
-| `format`         | string  | `{temperatureC}°C` | The format, how the time should be displayed. |
+| `format`         | string  | `{temperatureC}°C` | The format (Celcius/Farenheit) in which the temperature should be displayed. |
 | `format-icons`   | array   |               | Based on the current temperature (Celcius) and `critical-threshold` if available, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
-| `max-length`     | integer |               | The maximum length in character the module should display. |
-| `on-click`       | string  |               | Command to execute when clicked on the module. |
+| `max-length`     | integer |               | The maximum length in characters the module should display. |
+| `on-click`       | string  |               | Command to execute when you clicked on the module. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |

@@ -89,10 +89,10 @@ Addressed by `custom/<name>`
     //alternate
     "custom/pacman": {
         "format": "{}  ",
-        "interval": 3600,                       // every hour
-        "exec": "checkupdates | wc -l",         // # of updates
-        "exec-if": "exit 0",                    // always run; consider more advanced run conditions
-        "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system and re-check updates
+        "interval": 3600,                     // every hour
+        "exec": "checkupdates | wc -l",       // # of updates
+        "exec-if": "exit 0",                  // always run; consider advanced run conditions
+        "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
         "signal": 8
     }
 ```

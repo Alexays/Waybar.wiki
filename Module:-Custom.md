@@ -65,6 +65,18 @@ Addressed by `custom/<name>`
         "on-click-right": "sonata"
     }   
 ```
+##### cmus:
+```
+    "custom/cmus": {
+        "format": "♪ {}",
+        //"max-length": 15,
+        "interval": 10,
+        "exec": "cmus-remote -C \"format_print '%a - %t'\"", // artist - title
+        "exec-if": "pgrep cmus",
+        "on-click": "cmus-remote -u",                        //toggle pause
+        "escape": true                                       //handle markup entities
+    }
+```
 ##### Pacman
 ```
     "custom/pacman": {

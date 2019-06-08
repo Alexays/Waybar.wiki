@@ -22,9 +22,9 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `position`         | string  | `top` | Bar position, can be `top`,`bottom`,`left`,`right`. |
 | `height`     | integer |              | Height to be used by the bar if possible, leave blank for a dynamic value. |
 | `width`     | integer |              | Width to be used by the bar if possible, leave blank for a dynamic value. |
-| `module-left`		   | array | 				| Modules that will be displayed on the left. |
-| `module-center`		   | array | 				| Modules that will be displayed in the center. |
-| `module-right`		   | array | 				| Modules that will be displayed on the right. |
+| `modules-left`		   | array | 				| Modules that will be displayed on the left. |
+| `modules-center`		   | array | 				| Modules that will be displayed in the center. |
+| `modules-right`		   | array | 				| Modules that will be displayed on the right. |
 | `margins`         | string   |               | Margins value using the css format without units. |
 | `margins-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
 

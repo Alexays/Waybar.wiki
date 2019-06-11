@@ -149,3 +149,4 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 - `#workspaces button.visible`
 - `#workspaces button.focused`
 - `#workspaces button.urgent`
+- `#workspaces button.persistant`

@@ -15,6 +15,7 @@ Addressed by `backlight`
 | `on-click-right` | string  |              | Command to execute when you right click on the module. |
 | `on-scroll-up`   | string  |              | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |              | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 
 #### Example:
 ```

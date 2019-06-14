@@ -18,6 +18,7 @@ Addressed by `battery`
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
 
 #### Format replacements:

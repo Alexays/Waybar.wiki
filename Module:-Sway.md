@@ -21,6 +21,7 @@ Addressed by `sway/mode`
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
 
 #### Example:
@@ -52,6 +53,7 @@ Addressed by `sway/window`
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
 
 #### Example:
@@ -83,6 +85,7 @@ Addressed by `sway/workspaces`
 | `format`         | string  | `{name}` | The format, how information should be displayed. |
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-workspaces-config-icons) |
 | `disable-scroll` | bool    | `false`  | If set to `false`, you can scroll to cycle through workspaces.<br>If set to `true` this behaviour is disabled. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `disable-scroll-wraparound` | bool | `false` | If set to `false`, scrolling on the workspace indicator will wrap around to the first workspace when reading the end, and vice versa.<br>If set to `true` this behavior is disabled. |
 | `enable-bar-scroll` | bool | `false` | If set to `false`, you can't scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is enabled. |
 | `disable-markup` | bool    | `false`  | If set to `true`, button label will escape pango markup. |

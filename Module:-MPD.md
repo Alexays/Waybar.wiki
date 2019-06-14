@@ -18,6 +18,12 @@ Addressed by `mpd`
 | `tooltip-format`              | string  | "MPD (connected)"              | Tooltip information displayed when connected to MPD. |
 | `tooltip-format-disconnected` | string  | "MPD (disconnected)"           | Tooltip information displayed when the MPD server can't be reached. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `max-length`     | integer |         | The maximum length in character the module should display. |
+| `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `state-icons`                 | object  | {}                             | Icon to show depending on the play/pause state of the player (`{ "playing": "...", "paused": "..." }`) |
 | `consume-icons`               | object  | {}                             | Icon to show depending on the "consume" option (`{ "on": "...", "off": "..." }`) |
 | `random-icons`                | object  | {}                             | Icon to show depending on the "random" option (`{ "on": "...", "off": "..." }`) |

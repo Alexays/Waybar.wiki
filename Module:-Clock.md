@@ -14,6 +14,7 @@ Addressed by `clock`
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 
 For valid format options have a look [here](http://www.cplusplus.com/reference/ctime/strftime/).
 

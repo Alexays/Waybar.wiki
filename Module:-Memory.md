@@ -23,15 +23,24 @@ Addressed by `memory`
 | string         | replacement |
 | -------------- | ----------- |
 | `{percentage}` | Percentage of memory in use. |
+| `{total}`      | Amount of total memory available in GiB. |
 | `{used}`       | Amount of used memory in GiB. |
 | `{avail}`      | Amount of available memory in GiB. |
 
-#### Example:
+#### Examples:
 ```
 "memory": {
     "interval": 30,
     "format": "{}% ",
     "max-length": 10
+}
+```
+
+Formatted memory values:
+```
+"memory": {
+    "interval": 30,
+    "format": "{used:0.1f}G/{total:0.1f}G "
 }
 ```
 

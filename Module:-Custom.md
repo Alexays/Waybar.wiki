@@ -32,7 +32,7 @@ Addressed by `custom/<name>`
 - If nothing or an invalid option is specified Waybar expects i3blocks style output, where values are `newline` separated.
   This should look like this: `$text\n$tooltip\n$class`
 
-`class` is an CSS-class, to apply different styles in `style.css`
+`class` is a CSS class, to apply different styles in `style.css`
 
 #### Format replacements:
 

@@ -25,8 +25,8 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `modules-left`		   | array | 				| Modules that will be displayed on the left. |
 | `modules-center`		   | array | 				| Modules that will be displayed in the center. |
 | `modules-right`		   | array | 				| Modules that will be displayed on the right. |
-| `margins`         | string   |               | Margins value using the css format without units. |
-| `margins-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
+| `margin`         | string   |               | Margins value using the css format without units. |
+| `margin-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
 
 ## Module format
 

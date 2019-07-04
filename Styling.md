@@ -23,6 +23,16 @@ Also a minimal example style can be found on the [bottom of this page](#minimal-
 
 All valid CSS classes for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).
 
+## Interactive styling
+
+GTK is used to apply styles and works with [a limited subset of CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html).
+
+You can use `GTK_DEBUG=interactive waybar` to inspect objects and find their CSS classes, experiment with live CSS styles, and lookup the current value of CSS properties.
+
+![Interactive CSS Editor](https://user-images.githubusercontent.com/1028741/60634665-a1525d00-9e07-11e9-8fcc-2ebb9d18b431.png)
+
+See https://wiki.gnome.org/action/show/Projects/GTK/Inspector for more information.
+
 ## Minimal style
 
 A minimal `style.css` file could look like this:

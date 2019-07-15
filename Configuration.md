@@ -27,6 +27,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `modules-right`		   | array | 				| Modules that will be displayed on the right. |
 | `margin`         | string   |               | Margins value using the css format without units. |
 | `margin-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
+| `name`         | string   |               | Optional name added as a CSS class, for styling multiple waybars. |
 
 ## Module format
 

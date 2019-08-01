@@ -16,6 +16,6 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ## Krathalan's configuration:
 
-<a href="https://i.imgur.com/fh78yyo.jpg"><img src="https://i.imgur.com/fh78yyo.jpg" title="source: imgur.com" /></a>
+<a href="https://gitlab.com/krathalan/waybar-modules/raw/master/mywaybar.jpg"><img src="https://gitlab.com/krathalan/waybar-modules/raw/master/mywaybar.jpg" title="source: gitlab.com" /></a>
 
-[Config and style](https://gist.github.com/krathalan/85773eddc5301219f9661ee8db51db0d)
+[Config and style](https://gitlab.com/snippets/1880686), as well as [custom VPN and battery modules](https://gitlab.com/krathalan/waybar-modules)

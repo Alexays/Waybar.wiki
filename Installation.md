@@ -3,6 +3,7 @@ Which Distro are you using?
 - [Arch Linux](#arch-linux)
 - [openSUSE](#opensuse)
 - [Void Linux](#void-linux)
+- [Gentoo Linux](#gentoo-linux)
 - [Other](#other)
 
 ## Arch Linux
@@ -15,6 +16,10 @@ On openSUSE waybar is in the official repositories. Install with `zypper in wayb
 ## Void Linux
 
 On Void linux the package is available as `waybar`
+
+## Gentoo Linux
+
+On Gentoo linux the package is available as `waybar`
 
 ## Other
 

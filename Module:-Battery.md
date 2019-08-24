@@ -39,7 +39,7 @@ The `battery` module allows to define custom formats based on up to two factors.
 | ------------------------- | ----------- |
 | `format-<state>`          | With [states](#module-battery-config-states), a custom format can be set depending on the capacity of your battery. |
 | `format-<status>`         | With the status, a custom format can be set depending on the status in `/sys/class/power_supply/<bat>/status` (in lowercase). |
-| `format-<status>-<state>` | You can also set a custom format depending on both vaules. |
+| `format-<status>-<state>` | You can also set a custom format depending on both values. |
 
 <a name="module-battery-config-states"></a>
 

@@ -26,7 +26,7 @@ Addressed by `sway/mode`
 
 #### Example:
 ```json
-"sway/window": {
+"sway/mode": {
     "format": " {}",
     "max-length": 50
 }

@@ -27,6 +27,10 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/cu0j26/sway_refined_green_99_xorg_free/
  - https://www.reddit.com/r/unixporn/comments/cyevtf/sway_my_new_rice/
  - https://www.reddit.com/r/unixporn/comments/cydh34/sway_update_base16dracula/
+ - https://www.reddit.com/r/unixporn/comments/cz5vmp/sway_solarized_light_desktop/
+ - https://www.reddit.com/r/unixporn/comments/cz93xa/sway_gruvbox_dark_waybar_with_qbittorrent_stats/
+ - https://www.reddit.com/r/unixporn/comments/d0fuc1/sway_mario_plays_the_blues/
+ - https://www.reddit.com/r/unixporn/comments/d0lxbf/sway_symbolic_links_save_lives_pywal_mako/
 
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 

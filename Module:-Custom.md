@@ -47,9 +47,10 @@ Addressed by `custom/<name>`
 ```
 "custom/spotify": {
     "format": " {}",
+    "return-type": "json",
     "max-length": 40,
     "interval": 30, // Remove this if your script is endless and write in loop
-    "exec": "$HOME/.config/waybar/mediaplayer.sh 2> /dev/null", // Script in resources folder
+    "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null", // Script in resources/custom_modules folder
     "exec-if": "pgrep spotify"
 }
 ```

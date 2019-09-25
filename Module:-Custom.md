@@ -28,7 +28,7 @@ Addressed by `custom/<name>`
 #### Return-Type:
 
 - When `return-type` is set to `json`, Waybar expects the `exec`-script  to output its data in JSON format.
-  This should look like this: `{"text": "$text", "tooltip": "$tooltip", "class": "$class", "percentage": $percentage }`. The `class` parameter also accepts an array of strings.
+  This should look like this: `{"text": "$text", "tooltip": "$tooltip", "class": "$class", "percentage": $percentage }`. This means the output should also be on a single line. This can be achieved by piping the output of your script through `jq --unbuffered --compact-output`. The `class` parameter also accepts an array of strings. 
 - If nothing or an invalid option is specified Waybar expects i3blocks style output, where values are `newline` separated.
   This should look like this: `$text\n$tooltip\n$class`
 

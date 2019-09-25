@@ -10,6 +10,7 @@
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)
+	- [Disk](./Module:-Disk)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Memory](./Module:-Memory)
     - [MPD](./Module:-MPD)

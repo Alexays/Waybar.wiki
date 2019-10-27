@@ -31,7 +31,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 
 ## Module format
 
-You can use [PangoMarkupFormat](https://developer.gnome.org/pango/stable/PangoMarkupFormat.html#PangoMarkupFormat).
+You can use [PangoMarkupFormat](https://developer.gnome.org/pango/stable/pango-Markup.html).
 e.g.
 ```jsonc
 "format": "<span style=\"italic\">{}</span>"

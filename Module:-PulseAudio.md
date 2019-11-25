@@ -30,6 +30,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `{volume}` | Volume in percentage |
 | `{icon}`   | Icon, as defined in `format-icons`. |
 | `{format_source}` | Source format, `format-source`, `format-source-muted`. |
+| `{desc}` | Pulseaudio port's description, for bluetooth it'll be the device name. |
 
 <a name="module-pulseaudio-config-icons"></a>
 

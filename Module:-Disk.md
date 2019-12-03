@@ -32,7 +32,7 @@ Addressed by `disk`
 "disk": {
     "interval": 30,
     "format": "Only {percentage_free}% remaining on {path}",
-	"path": "/"
+    "path": "/"
 }
 ```
 

@@ -100,6 +100,20 @@ Addressed by `custom/<name>`
 ```
 You can use the signal and update the number of available packages with `pkill -RTMIN+8 waybar`.
 
+##### DeaDBeeF
+
+```
+    "custom/deadbeef": {
+        "format": " {}",
+        "max-length": 50,    
+        "interval": 10,
+        "exec": "deadbeef --nowplaying-tf '{\"text\": \"%title%\", \"tooltip\":\"%artist% - %title%\", \"class\":\"$if(%isplaying%,playing,not-playing)\"}'",
+        "return-type": "json",
+        "exec-if": "pgrep deadbeef",
+        "on-click": "deadbeef --toggle-pause"
+    }
+```
+
 ### Style
 
 - `#custom-<name>`

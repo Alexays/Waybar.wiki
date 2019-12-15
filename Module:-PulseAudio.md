@@ -17,6 +17,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `max-length`       | integer |             | The maximum length in character the module should display. |
 | `scroll-step`      | float | 1.0           | The speed in which to change the volume when scrolling. |
 | `on-click`         | string  |             | Command to execute when clicked on the module. |
+| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |
 | `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default beaviour of volume control. |

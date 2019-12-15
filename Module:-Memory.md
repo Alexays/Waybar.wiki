@@ -12,6 +12,7 @@ Addressed by `memory`
 | `states`         | array   |               | A number of memory utilization states which get activated on certain percentage thresholds.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |

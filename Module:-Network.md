@@ -16,6 +16,7 @@ Addressed by `network`
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |
 | `on-click`            | string  |            | Command to execute when clicked on the module. |
+| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`        | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down`      | string  |            | Command to execute when scrolling down on the module. |

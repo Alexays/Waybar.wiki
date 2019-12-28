@@ -35,3 +35,7 @@ Addressed by `idle_inhibitor`
         }
     }
 ```
+
+### Style
+
+- `#idle_inhibitor`

@@ -31,3 +31,9 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ![2019-11-19-013302_grim](https://user-images.githubusercontent.com/16718859/69105747-290dd080-0a64-11ea-9acf-59225e7d3438.png)
 
 [Config, Style and Modules](https://gist.github.com/toger5/3a509d9a9d7ebba1e02205b00449ccff)
+
+## Egosummiki's configuration:
+
+![Screenshot](https://i.imgur.com/yzGHjbn.png)
+
+[Config, Style and Modules](https://github.com/Egosummiki/dotfiles/tree/master/waybar)

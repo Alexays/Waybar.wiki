@@ -17,7 +17,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 
 | option           | typeof  | default      | description |
 | ---------------- | ------- | -------------| ----------- |
-| `layer`       | string | `bottom`            | Decide if the bar is displayed in front of the windows or behind them. |
+| `layer`       | string | `bottom`            | Decide if the bar is displayed in front (`top`) of the windows or behind (`bottom`) them. |
 | `output` | string|array |              | Specifies on which screen this bar will be displayed. |
 | `position`         | string  | `top` | Bar position, can be `top`,`bottom`,`left`,`right`. |
 | `height`     | integer |              | Height to be used by the bar if possible, leave blank for a dynamic value. |
@@ -28,6 +28,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `margin`         | string   |               | Margins value using the css format without units. |
 | `margin-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
 | `name`         | string   |               | Optional name added as a CSS class, for styling multiple waybars. |
+| `gtk-layer-shell` | bool | `true` | Option to disable the use of gtk-layer-shell for popups. Only functional if compiled with gtk-layer-shell support. |
 
 ## Module format
 

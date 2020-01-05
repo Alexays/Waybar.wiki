@@ -8,11 +8,13 @@ Addressed by `network`
 | --------------------- | ------- | ---------- | ----------- |
 | `interface`           | string  |            | Use the defined interface instead of auto detection.<br>Accept wildcard. |
 | `interval`			| integer | 60		   | The interval in which the network information gets polled (e.g. signal strength). |
+| `family`              | string  | `ipv4`     | The address family that is used for the format replacement {ipaddr} and to determine if a network connection is present. |
 | `format`              | string  | `{ifname}` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-ethernet`     | string  |            | This format is used when a ethernet interface is displayed. |
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
 | `format-linked`       | string  |            | This format is used when a linked interface with no ip address is displayed. |
 | `format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
+| `format-icons`        | array/object |       | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |
 | `on-click`            | string  |            | Command to execute when clicked on the module. |
@@ -44,6 +46,7 @@ Addressed by `network`
 | `{bandwidthDownBits}`   | Instant down speed in bits/seconds. |
 | `{bandwidthUpOctets}`   | Instant up speed in octets/seconds. |
 | `{bandwidthDownOctets}` | Instant down speed in octets/seconds. |
+| `{icon}`              | Icon, as defined in `format-icons`. |
 
 #### Example:
 ```

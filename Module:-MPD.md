@@ -13,6 +13,7 @@ Addressed by `mpd`
 | `unknown-tag`                 | string  | "N/A"                          | The text to display when a tag is not present in the current song, but used in `format` |
 | `format`                      | string  | "{album} - {artist} - {title}" | Information displayed when a song is playing or paused |
 | `format-stopped`              | string  | "stopped"                      | Information displayed when the player is stopped. |
+| `format-paused`               | string  |                                | This format is used when a song is paused. |
 | `format-disconnected`         | string  | "disconnected"                 | Information displayed when the MPD server can't be reached. |
 | `tooltip`                     | bool    | true                           | Option to disable tooltip on hover. |
 | `tooltip-format`              | string  | "MPD (connected)"              | Tooltip information displayed when connected to MPD. |

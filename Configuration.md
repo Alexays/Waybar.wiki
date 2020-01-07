@@ -56,6 +56,12 @@ This could then look something like this *(this is an incomplete example)*:
     "bat": "BAT2"
 }
 ```
+To style in in ``styles.css`` use :
+```
+battery.bat2 {
+    border-bottom: 2px solid #FFFFFF;
+}
+```
 
 ## Minimal config
 

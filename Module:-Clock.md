@@ -7,7 +7,9 @@ Addressed by `clock`
 | option           | typeof  | default    | description |
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
-| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See [the date library's formatting page](https://howardhinnant.github.io/date/date.html#to_stream_formatting) for details. |
+| `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
+| `locale`         | string  |            | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format. |
 | `max-length`     | integer |            | The maximum length in character the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `on-click`       | string  |            | Command to execute when clicked on the module. |

@@ -23,7 +23,7 @@ Addressed by `disk`
 | string         | replacement |
 | -------------- | ----------- |
 | `{percentage_free}` | Percentage of available space. |
-| `{percentage_used}` | Percentage of disk spase already in use. |
+| `{percentage_used}` | Percentage of disk space already in use. |
 | `{total}`      | Amount of disk space. |
 | `{used}`       | Amount of used disk space. |
 | `{free}`       | Amount of free disk space. |

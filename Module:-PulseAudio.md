@@ -42,11 +42,11 @@ The folowing strings for `format-icons` are supported. If they are found in the 
 | string       | note |
 | ------------ | ---- |
 | `default`    | Will be shown, when no other port is found. |
-| `headphones` |      |
+| `headphone`  | `headphones` until 0.9.0 |
 | `speaker`    |      |
 | `hdmi`       |      |
 | `headset`    |      |
-| `handsfree`  |      |
+| `hands-free` | `handsfree` until 0.9.0 |
 | `portable`   |      |
 | `car`        |      |
 | `hifi`       |      |
@@ -60,8 +60,8 @@ The folowing strings for `format-icons` are supported. If they are found in the 
     "format-bluetooth": "{volume}% {icon}",
     "format-muted": "",
     "format-icons": {
-        "headphones": "",
-        "handsfree": "",
+        "headphone": "",
+        "hands-free": "",
         "headset": "",
         "phone": "",
         "portable": "",

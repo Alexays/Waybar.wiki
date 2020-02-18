@@ -118,6 +118,21 @@ Don't specify an output to create multiple bars on the same screen
 	...
 }]
 ```
+You can also exclude specific output(s) by using exclamation mark, for example:
+```json
+[{
+    "layer": "top",
+	"output": "eDP-1",
+    "modules-left": ["sway/workspaces", "sway/mode"],
+	...
+}, {
+	"layer": "top",
+	"output": "!eDP-1",
+     "modules-right": ["clock"],
+	...
+}]
+```
+This will show the first bar on eDP-1, and the second bard on every output expect eDP-1
 
 ### Rotating modules
 When positioning Waybar on the left or right side of the screen, sometimes it's useful to be able to rotate the contents of a module so the text runs vertically. This can be done using the "rotate" property of the module. Example:

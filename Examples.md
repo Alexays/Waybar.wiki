@@ -42,4 +42,4 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png)
 
-[Config and style](https://github.com/mhdzli/dotfiles/tree/master/.config/waybar), as well as custom [Weather](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/weather), [A Persian Khayyami calendar date](https://github.com/mhdzli/Jalalidate) and [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/wkblayout) modules
+[Config and style](https://github.com/mhdzli/dotfiles/tree/master/.config/waybar), as well as custom [weather](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/weather), [Persian Khayyami calendar date](https://github.com/mhdzli/Jalalidate) and [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/wkblayout) modules

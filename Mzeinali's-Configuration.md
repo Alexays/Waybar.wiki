@@ -1,3 +1,0 @@
-![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png)
-
-[Config and style](https://github.com/mhdzli/dotfiles/tree/master/.config/waybar), as well as [custom weather](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/weather), [Persian Jalali calendar date](https://github.com/mhdzli/Jalalidate) and a [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/wkblayout) modules.

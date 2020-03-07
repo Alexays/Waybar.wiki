@@ -13,6 +13,9 @@ On Arch Linux you can simply install [waybar](https://www.archlinux.org/packages
 ## openSUSE
 On openSUSE waybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
 
+## Fedora
+On Fedora, waybar is also in the official repositories. Install with `dnf install waybar`.
+
 ## Void Linux
 
 On Void linux the package is available as `waybar`

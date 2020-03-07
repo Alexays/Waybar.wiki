@@ -43,3 +43,14 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png)
 
 [Config and style](https://github.com/mhdzli/dotfiles/tree/master/.config/waybar), as well as custom [weather](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/weather), [Persian Khayyami calendar date](https://github.com/mhdzli/Jalalidate) and [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/wkblayout) modules
+
+## robertjk's configuration
+
+![screenshot](https://i.ibb.co/XW1j0D5/20200307-12h57m04s-grim.png)
+
+- [waybar/config](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/config)
+- [waybar/style.css](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/style.css)
+
+### Fonts required
+
+Configuration uses [Cantarell](https://www.fontsquirrel.com/fonts/Cantarell) font, or [Noto Sans](https://www.fontsquirrel.com/fonts/noto-sans) as a second alternative. Then [Font Awesome](https://fontawesome.com/) is used for the icons to be displayed. You should have those installed for the default styles to work properly.

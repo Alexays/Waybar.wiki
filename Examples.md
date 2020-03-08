@@ -48,6 +48,8 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ![screenshot](https://i.ibb.co/XW1j0D5/20200307-12h57m04s-grim.png)
 
+Clean looking bar with colors matching the default Sway colors. My Sway color configuration is left at default values, only the font is set to `font pango:Cantarell 14px` to match the waybar font.
+
 - [waybar/config](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/config)
 - [waybar/style.css](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/style.css)
 

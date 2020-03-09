@@ -46,12 +46,12 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ## robertjk's configuration
 
-![screenshot](https://i.ibb.co/XW1j0D5/20200307-12h57m04s-grim.png)
+![screenshot](https://i.ibb.co/y0jxzTT/20200308-20h09m18s-grim.png)
 
 Clean looking bar with colors matching the default Sway colors.
 
-- [waybar/config](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/config)
-- [waybar/style.css](https://github.com/robertjk/dotfiles/blob/f702763b04db247908e7730fd28c1c272e8d52e2/.config/waybar/style.css)
+- [waybar/config](https://github.com/robertjk/dotfiles/blob/253b86442dae4d07d872e8b963fa33b5f8819594/.config/waybar/config)
+- [waybar/style.css](https://github.com/robertjk/dotfiles/blob/253b86442dae4d07d872e8b963fa33b5f8819594/.config/waybar/style.css)
 
 ### Fonts required
 

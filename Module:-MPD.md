@@ -15,7 +15,7 @@ Addressed by `mpd`
 | `format-stopped`              | string  | "stopped"                      | Information displayed when the player is stopped. |
 | `format-paused`               | string  |                                | This format is used when a song is paused. |
 | `format-disconnected`         | string  | "disconnected"                 | Information displayed when the MPD server can't be reached. |
-| `tooltip`                     | bool    | true                           | Option to disable tooltip on hover. |
+| `tooltip`                     | bool    | true                           | Option to enable tooltip on hover. |
 | `tooltip-format`              | string  | "MPD (connected)"              | Tooltip information displayed when connected to MPD. |
 | `tooltip-format-disconnected` | string  | "MPD (disconnected)"           | Tooltip information displayed when the MPD server can't be reached. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |

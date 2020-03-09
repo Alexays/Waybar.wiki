@@ -22,7 +22,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |
 | `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default beaviour of volume control. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
+| `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 
 #### Format replacements:
 

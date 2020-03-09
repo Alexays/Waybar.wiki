@@ -21,7 +21,7 @@ Addressed by `custom/<name>`
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
+| `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 | `escape` 	| bool  | `false` | Option to enable escaping of script output |
 
 <a name="module-custom-config-return-type"></a>

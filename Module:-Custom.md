@@ -10,6 +10,7 @@ Addressed by `custom/<name>`
 | `exec-if`        | string  |         | The path to a script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
 | `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
 | `interval`       | integer |         | The interval (in seconds) in which the information gets polled.<br>Use `once` if you want to execute the module only on startup. You can update it manually with a signal. If no `interval` is defined, it is assumed that the out script loops it self. |
+| `restart-interval`       | integer |         | The restart interval (in seconds).<br>Can't be used with the *interval* option, so only with continuous scripts.<br>Once the script exit, it'll be re-executed after the *restart-interval*. |
 | `signal`         | integer |         | The signal number used to update the module. The number is valid between 1 and  N,  where  `SIGRTMIN+N` = `SIGRTMAX`. |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
 | `format-icons`   | array   |         | Based on the set percentage, the corresponding icon gets selected.<br>The order is *low* to *high*. |

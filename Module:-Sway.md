@@ -112,6 +112,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `default`    | Will be shown, when no string matches is found. |
 | `urgent`     | Will be shown, when workspace is flaged as urgent|
 | `focused`    | Will be shown, when workspace is focused |
+| `persistent` | Will be shown, when workspace is persistent one. |
 
 #### Persistent workspaces:
 each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs

@@ -8,6 +8,7 @@ Addressed by `battery`
 | ---------------- | ------- | ------------- | ----------- |
 | `bat`            | string  |               | The battery to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
 | `adapter`        | string  |               | The adapter to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
+| `full-at`        | integer  |               | Define the max percentage of the battery, usefull for an old battery, e.g. 96 |
 | `interval`       | integer | 60            | The interval in which the information gets polled. |
 | `states`         | array   |               | A number of battery states which get activated on certain capacity levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `format`         | string  | `{capacity}%` | The format, how the time should be displayed. |

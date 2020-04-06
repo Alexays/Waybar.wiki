@@ -97,7 +97,8 @@ Addressed by `sway/workspaces`
 
 | string    | replacement |
 | --------- | ----------- |
-| `{name}`  | Name of the workspace, as defined by sway |
+| `{value}`  | Name of the workspace, as defined by sway |
+| `{name}`  | Number stripped from workspace value |
 | `{icon}`  | Icon, as defined in `format-icons`. |
 | `{index}` | Index of the workspace |
 

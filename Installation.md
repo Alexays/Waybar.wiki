@@ -4,6 +4,7 @@ Which Distro are you using?
 - [Fedora](#fedora)
 - [Gentoo Linux](#gentoo-linux)
 - [openSUSE](#opensuse)
+- [Ubuntu](#ubuntu)
 - [Void Linux](#void-linux)
 - [Other](#other)
 
@@ -13,7 +14,7 @@ On Arch Linux, you can simply install [waybar](https://www.archlinux.org/package
 
 ## Fedora
 
-On Fedora, waybar is also in the official repositories. Install with `dnf install waybar`.
+On Fedora, Waybar is also in the official repositories. Install with `dnf install waybar`.
 
 ## Gentoo Linux
 
@@ -21,7 +22,11 @@ On Gentoo Linux, the package is available as `gui-wm/sway`. Install with `emerge
 
 ## openSUSE
 
-On openSUSE, waybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
+On openSUSE, Aybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
+
+## Ubuntu
+
+On Ubuntu, since version 20.04 LTS ("Focal Fossa"), Waybar is available as `waybar` in `universe`. Install with `apt-get install waybar`. See the [Ubuntu Packages page](https://packages.ubuntu.com/search?keywords=waybar&searchon=names&suite=all&section=all).
 
 ## Void Linux
 

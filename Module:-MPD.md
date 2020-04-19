@@ -1,4 +1,4 @@
-The `mpd` module displays information about a running "Music Player Daemon" instance.
+The `mpd` module displays information about a running "Music Player Daemon" instance. Note that waybar must be compiled with mpd support in order to use this module.
 
 ### Config
 

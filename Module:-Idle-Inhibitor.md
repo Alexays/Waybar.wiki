@@ -1,4 +1,4 @@
-The `idle_inhibitor` module can inhibiting the idle behavior such as screen blanking, locking, and screensaving, also known as "presentation mode".
+The `idle_inhibitor` module can inhibit idle behavior such as screen blanking, locking, and screensaving, also known as "presentation mode".
 
 ### Config
 

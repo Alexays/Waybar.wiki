@@ -31,7 +31,7 @@ Addressed by `temperature`
 | ------------ | ----------- |
 | `{temperatureC}` | Temperature in Celsius. |
 | `{temperatureF}`     | Temperature in Fahrenheit. |
-| `{temperatureK}` | Temperature in Celsius. |
+| `{temperatureK}` | Temperature in Kelvin. |
 
 #### Example:
 ```

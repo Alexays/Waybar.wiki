@@ -116,6 +116,21 @@ You can use the signal and update the number of available packages with `pkill -
     }
 ```
 
+
+##### VPN indicator
+
+(the indicator is quite silly and only checks whether a tunnel exists or not) 
+
+```
+  "custom/vpn": {
+    "format": "VPN ",
+    "exec": "echo '{\"class\": \"connected\"}'",
+    "exec-if": "test -d /proc/sys/net/ipv4/conf/tun0",
+    "return-type": "json",
+    "interval": 5
+  }
+```
+
 ### Style
 
 - `#custom-<name>`

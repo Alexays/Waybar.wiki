@@ -65,3 +65,11 @@ To match the font of the bar add `font pango:Cantarell 14px` to `sway/config` fi
 ![screenshot](https://github.com/Begggs/dotfiles/blob/master/home/begs/screenshots/waybar.png)
 Based on robertjk's configuration, made to match [Nord color palette](https://github.com/arcticicestudio/nord). The only required fonts are FiraCode and Awesome. 
 [Config, style](https://github.com/Begggs/dotfiles/tree/master/home/begs/.config/waybar) and [keyboard layout script](https://github.com/Begggs/dotfiles/blob/master/home/begs/layout.sh) (put it to ~)
+
+
+## carlosdss22 configuration:
+
+<a href="https://imgur.com/a/g6pBOFe"><img src="https://imgur.com/a/g6pBOFe" title="source: imgur.com" /></a>
+
+[Config and Style](https://github.com/carlosdss22/dotfiles/tree/master/waybar)
+

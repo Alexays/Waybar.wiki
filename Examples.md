@@ -69,7 +69,7 @@ Based on robertjk's configuration, made to match [Nord color palette](https://gi
 
 ## carlosdss22 configuration:
 
-<a href="https://imgur.com/a/g6pBOFe"><img src="https://imgur.com/a/g6pBOFe" title="source: imgur.com" /></a>
+<a href="https://i.imgur.com/UXfrQIa.png"><img src="https://i.imgur.com/UXfrQIa.png" /></a>
 
 [Config and Style](https://github.com/carlosdss22/dotfiles/tree/master/waybar)
 

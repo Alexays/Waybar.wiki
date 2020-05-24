@@ -34,3 +34,9 @@ For valid format options have a look [here](http://www.cplusplus.com/reference/c
 ### Style
 
 - `#clock`
+
+### Troubleshooting
+
+If clock module is disabled at startup with `locale::facet::_S_create_c_locale name not valid` error message try one of the followings:
+* check if `LC_TIME` is set properly (glibc)
+* set locale to `C` in the config file (musl)

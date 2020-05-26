@@ -44,7 +44,7 @@ git clone https://github.com/Alexays/Waybar && cd Waybar && sudo make install
 
 ## How to use with Sway?
 
-First, ensure you have the `otf-font-awesome` package installed. These are free fonts provided by Fonts Awesome and commonly used in Waybar configurations. You can can download the OTF fonts package from [this link](https://fontawesome.com/how-to-use/on-the-desktop/setup/getting-started).                                                                                           
+First, ensure you have the `otf-font-awesome` package installed. These are free fonts provided by Fonts Awesome and commonly used in Waybar configurations. You can also download the OTF fonts package from [this link](https://fontawesome.com/how-to-use/on-the-desktop/setup/getting-started).                                                                                           
 
 You can use Waybar by defining in your Sway config file:
 ```

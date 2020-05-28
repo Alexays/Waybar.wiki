@@ -1,4 +1,4 @@
-:warning: **`tray` is still in beta. There may me bugs. Breaking changes may occur.**
+:warning: **`tray` is still in beta. There may be bugs. Breaking changes may occur.**
 
 
 

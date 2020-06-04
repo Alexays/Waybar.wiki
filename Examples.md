@@ -25,7 +25,7 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ![Screenshot](https://user-images.githubusercontent.com/6905586/66072105-ae8cfe00-e554-11e9-92fc-cef8e2c40842.png)
 
-[Config, Style and Modules](https://dev.sum7.eu/genofire/dotfiles/tree/51c7c93fe764646c28ac0ace81d5d01dc258d206/.config/waybar)
+[Config, Style and Modules](https://gist.github.com/genofire/07234e810fcd16f9077710d4303f9a9e)
 
 ## Toger's configuration:
 ![2019-11-19-013302_grim](https://user-images.githubusercontent.com/16718859/69105747-290dd080-0a64-11ea-9acf-59225e7d3438.png)

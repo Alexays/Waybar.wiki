@@ -78,3 +78,8 @@ Based on robertjk's configuration, made to match [Nord color palette](https://gi
 
 ([Config and Style](https://github.com/thisisabdus/dotfiles/tree/82da6629f5d0cfb4b7e3694276974292fcd8291d/.config/waybar)). Required fonts are [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono?query=IBM+plex) and [FontAwesome 5](https://fontawesome.com/download). Note that the bar background is transparent.
 
+## oscarcp's configuration:
+
+<a href="https://i.imgur.com/VzmAiZ8.png"><img src="https://i.imgur.com/VzmAiZ8.png" /></a>
+
+[Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)

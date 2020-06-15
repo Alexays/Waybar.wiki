@@ -1,0 +1,30 @@
+- [Tags](#tags)
+
+***
+
+## Tags
+
+The `tags` module displays the current tags state of [river](https://github.com/ifreund/river).
+
+### Config
+
+Addressed by `river/tags`
+
+| option           | typeof   | default | description |
+| ---------------- | -------  | ------- | ----------- |
+| `num-tags`       | integer  | `9`     | The number of tags that should be displayed.
+
+#### Example:
+```json
+"river/tags": {
+    "num-tags": "5"
+}
+```
+
+### Style
+
+- `#tags button`
+- `#tags button.occupied`
+- `#tags button.focused`
+
+Note that a tag can be both occupied and focused at the same time.

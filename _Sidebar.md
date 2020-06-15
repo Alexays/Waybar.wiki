@@ -16,6 +16,7 @@
     - [MPD](./Module:-MPD)
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
+    - [River](./Module:-River)
     - [Sway](./Module:-Sway)
     - [Temperature](./Module:-Temperature)
     - [Tray](./Module:-Tray)

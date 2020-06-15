@@ -4,7 +4,7 @@
 
 ## Tags
 
-The `tags` module displays the current tags state of [river](https://github.com/ifreund/river).
+The `tags` module displays the current tag state of [river](https://github.com/ifreund/river).
 
 ### Config
 

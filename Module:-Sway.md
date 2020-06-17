@@ -99,7 +99,7 @@ Addressed by `sway/workspaces`
 | string    | replacement |
 | --------- | ----------- |
 | `{value}`  | Name of the workspace, as defined by sway |
-| `{name}`  | Number stripped from workspace value |
+| `{name}`  | Number stripped from workspace value at colon e.g. "13:NAME" |
 | `{icon}`  | Icon, as defined in `format-icons`. |
 | `{index}` | Index of the workspace |
 

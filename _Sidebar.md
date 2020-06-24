@@ -10,7 +10,7 @@
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)
-	- [Disk](./Module:-Disk)
+    - [Disk](./Module:-Disk)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Memory](./Module:-Memory)
     - [MPD](./Module:-MPD)
@@ -20,3 +20,4 @@
     - [Sway](./Module:-Sway)
     - [Temperature](./Module:-Temperature)
     - [Tray](./Module:-Tray)
+    - [Taskbar](./Module:-Taskbar)

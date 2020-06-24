@@ -117,3 +117,12 @@ window#waybar {
     animation-direction: alternate;
 }
 ```
+
+## Per-output styling
+
+The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,
+```
+* { font-size: 13px; }
+window.eDP-1 * { font-size: 10px; }
+```
+will set the default font size of all elements to 13px unless overridden later on, but apply a base font size of 10px to all elements on the eDP-1 output (typically, the laptop screen). Note that only the top-level window container has the output assigned in the class tags, not each individual object.

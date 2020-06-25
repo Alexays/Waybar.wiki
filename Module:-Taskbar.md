@@ -34,9 +34,11 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 ```
 "wlr/taskbar": {
     "format": "{icon}",
+    "icon-size": 14,
+    "icon-theme": "Numix-Circle",
     "tooltip-format": "{title}",
     "on-click": "activate",
-    "on-middle-click": "close"
+    "on-click-middle": "close"
 }
 ```
 # Style

@@ -18,7 +18,7 @@ On Fedora, Waybar is also in the official repositories. Install with `dnf instal
 
 ## Gentoo Linux
 
-On Gentoo Linux, the package is available as `gui-wm/sway`. Install with `emerge -a gui-wm/sway`.
+On Gentoo Linux, the package is currently broken and in need of a maintainer. See https://bugs.gentoo.org/714834 and https://bugs.gentoo.org/712236 for detail.
 
 ## openSUSE
 

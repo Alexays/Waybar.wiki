@@ -1,24 +1,24 @@
 Which Distro are you using?
 
-- [Arch Linux](#arch-linux)
+- [Arch](#arch)
 - [Fedora](#fedora)
-- [Gentoo Linux](#gentoo-linux)
+- [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
 - [Ubuntu](#ubuntu)
-- [Void Linux](#void-linux)
+- [Void](#void)
 - [Other](#other)
 
-## Arch Linux
+## Arch
 
-On Arch Linux, you can simply install [waybar](https://www.archlinux.org/packages/community/x86_64/waybar/) from community. You can also install [waybar-git](https://aur.archlinux.org/packages/waybar-git/) from the AUR.
+On Arch, you can simply install [waybar](https://www.archlinux.org/packages/community/x86_64/waybar/) from community. You can also install [waybar-git](https://aur.archlinux.org/packages/waybar-git/) from the AUR.
 
 ## Fedora
 
 On Fedora, Waybar is also in the official repositories. Install with `dnf install waybar`.
 
-## Gentoo Linux
+## Gentoo
 
-On Gentoo Linux, the package is currently broken and in need of a maintainer. See https://bugs.gentoo.org/714834 and https://bugs.gentoo.org/712236 for detail.
+On Gentoo, the package is currently broken and in need of a maintainer. See https://bugs.gentoo.org/714834 and https://bugs.gentoo.org/712236 for detail.
 
 ## openSUSE
 
@@ -28,9 +28,9 @@ On openSUSE, Aybar is in the official repositories. Install with `zypper in wayb
 
 On Ubuntu, since version 20.04 LTS ("Focal Fossa"), Waybar is available as `waybar` in `universe`. Install with `apt-get install waybar`. See the [Ubuntu Packages page](https://packages.ubuntu.com/search?keywords=waybar&searchon=names&suite=all&section=all).
 
-## Void Linux
+## Void
 
-On Void Linux, the package is available as `Waybar`. Install with `xbps-install -S Waybar`.
+On Void, the package is available as `Waybar`. Install with `xbps-install -S Waybar`.
 
 ## Other
 

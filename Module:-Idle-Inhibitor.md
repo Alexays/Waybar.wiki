@@ -39,3 +39,5 @@ Addressed by `idle_inhibitor`
 ### Style
 
 - `#idle_inhibitor`
+- `#idle_inhibitor.<status>`
+  - `<status>` is one of the `{status}` format replacement. For more information see [Format replacements](#format-replacements)

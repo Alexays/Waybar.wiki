@@ -67,6 +67,7 @@ Addressed by `network`
 ### Style
 
 - `#network`
+- `#network.disabled`
 - `#network.disconnected`
 - `#network.linked`
 - `#network.ethernet`

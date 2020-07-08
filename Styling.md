@@ -36,6 +36,26 @@ Also a minimal example style can be found on the [bottom of this page](#minimal-
 
 All valid CSS classes for the modules are listed on the [modules page](https://github.com/Alexays/Waybar/wiki/Modules).
 
+## Bar styling
+
+The main waybar window can be styled with the following:
+
+- `window#waybar`
+- `window#waybar.hidden`
+- `window#waybar.<name>`
+  - `<name>` is set to the value of the _optional_ `name` configuration property. If not set, this class is not available. For more information see [Bar Config](https://github.com/Alexays/Waybar/wiki/Configuration#bar-config)
+- `window#waybar.<position>`
+  - `<position>` is set to the value of the `position` configuration property. For more information see [Bar Config](https://github.com/Alexays/Waybar/wiki/Configuration#bar-config)
+
+## Per-output styling
+
+The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,
+```
+* { font-size: 13px; }
+window.eDP-1 * { font-size: 10px; }
+```
+will set the default font size of all elements to 13px unless overridden later on, but apply a base font size of 10px to all elements on the eDP-1 output (typically, the laptop screen). Note that only the top-level window container has the output assigned in the class tags, not each individual object.
+
 ## Interactive styling
 
 GTK is used to apply styles and works with [a limited subset of CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html).
@@ -117,12 +137,3 @@ window#waybar {
     animation-direction: alternate;
 }
 ```
-
-## Per-output styling
-
-The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,
-```
-* { font-size: 13px; }
-window.eDP-1 * { font-size: 10px; }
-```
-will set the default font size of all elements to 13px unless overridden later on, but apply a base font size of 10px to all elements on the eDP-1 output (typically, the laptop screen). Note that only the top-level window container has the output assigned in the class tags, not each individual object.

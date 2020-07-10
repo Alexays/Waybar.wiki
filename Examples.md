@@ -83,3 +83,5 @@ Based on robertjk's configuration, made to match [Nord color palette](https://gi
 <a href="https://i.imgur.com/VzmAiZ8.png"><img src="https://i.imgur.com/VzmAiZ8.png" /></a>
 
 [Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)
+
+<a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>

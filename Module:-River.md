@@ -17,7 +17,7 @@ Addressed by `river/tags`
 #### Example:
 ```json
 "river/tags": {
-    "num-tags": "5"
+    "num-tags": 5
 }
 ```
 

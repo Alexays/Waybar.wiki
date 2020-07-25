@@ -157,6 +157,15 @@ if [[ "$count" != "0" ]]; then
 fi
 ```
 
+##### Weather
+
+```
+  "custom/weather": {
+    "exec": "curl 'https://wttr.in/?format=1'",
+    "interval": 3600
+  }
+```
+
 ### Style
 
 - `#custom-<name>`

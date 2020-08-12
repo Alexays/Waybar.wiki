@@ -86,6 +86,7 @@ Addressed by `sway/workspaces`
 | `format`         | string  | `{name}` | The format, how information should be displayed. |
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-workspaces-config-icons) |
 | `disable-scroll` | bool    | `false`  | If set to `false`, you can scroll to cycle through workspaces.<br>If set to `true` this behaviour is disabled. |
+| `disable-click` | bool    | `false`  | If set to `false`, you can click to change workspace.<br>If set to `true` this behaviour is disabled. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `disable-scroll-wraparound` | bool | `false` | If set to `false`, scrolling on the workspace indicator will wrap around to the first workspace when reading the end, and vice versa.<br>If set to `true` this behavior is disabled. |
 | `enable-bar-scroll` | bool | `false` | If set to `false`, you can't scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is enabled. |

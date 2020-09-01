@@ -6,6 +6,7 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 | `format` | string | `{icon}` | The format, how information should be displayed for applications. |
 | `icon-theme` | string | | The name of the icon-theme that should be used. If omitted, the system default will be used. |
 | `icon-size` | int | `16` | The size in pixels for the icon. |
+| `markup` | bool | `false` | If set to `true` pango markup will be allowed in format/tooltip_format. |
 | `tooltip` | bool | `true` | If set to `false` no tooltip will be shown. |
 | `tooltip-format` | string | `{title}` | The format, how information in the tooltip should be displayed for applications. |
 | `active-first` | bool | `false` | If set to true, always reorder the tasks in the taskbar so that the currently active one is first. Otherwise don't reorder. |
@@ -22,6 +23,9 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 | `{app_id}` | The `app_id` (== application name) of the application. |
 | `{state}` | The state (minimized, maximized, active, fullscreen) of the application. |
 | `{short_state}` | The state represented as one character (minimized == m, maximized == M, active == A, fullscreen == F) of the application. |
+
+Note: Like all format replacements in waybar, `{title:.15}` places a length limit of 15 bytes on the replaced `title` string.  This may result in invalid text if a multi-byte character is present or (if `markup` is true) if the text includes values that must be escaped in XML.
+
 ## Actions:
 | string | action |
 |--------|--------|

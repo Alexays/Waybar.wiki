@@ -72,11 +72,11 @@ Based on robertjk's configuration, made to match [Nord color palette](https://gi
 
 [Config and Style](https://github.com/carlosdss22/dotfiles/tree/master/waybar)
 
-## thisisAbdus configuration:
+## abdus' configuration:
 
-<a href="https://i.imgur.com/ITz7dic.png"><img src="https://i.imgur.com/ITz7dic.png" /></a>
+<a href="https://i.imgur.com/CeYaCFj.png"><img src="https://i.imgur.com/CeYaCFj.png" /></a>
 
-([Config and Style](https://github.com/thisisabdus/dotfiles/tree/82da6629f5d0cfb4b7e3694276974292fcd8291d/.config/waybar)). Required fonts are [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono?query=IBM+plex) and [FontAwesome 5](https://fontawesome.com/download). Note that the bar background is transparent.
+([Config](https://github.com/abdus/dotfiles/blob/master/waybar/conf.d/config.material) and [Styles](https://github.com/abdus/dotfiles/blob/master/waybar/styles.d/style.material.css)). Required fonts are [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono?query=IBM+plex) and [FontAwesome 5](https://fontawesome.com/download). 
 
 ## oscarcp's configuration:
 

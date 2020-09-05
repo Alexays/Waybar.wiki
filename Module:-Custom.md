@@ -166,6 +166,10 @@ fi
   }
 ```
 
+##### See also
+* [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
+* [Chormecast currently playing](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [catt](https://github.com/skorokithakis/catt/))
+
 ### Style
 
 - `#custom-<name>`

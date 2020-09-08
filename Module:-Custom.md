@@ -8,6 +8,7 @@ Addressed by `custom/<name>`
 | ---------------- | ------- | ------- | ----------- |
 | `exec`           | string  |                    |         | The path to the script, which should be executed. |
 | `exec-if`        | string  |         | The path to a script, which determines if the script in `exec` should be executed.<br>`exec` will be executed if the exit code of `exec-if` equals 0. |
+| `exec-on-event`  | bool    | `true`  | If an event command is set (e.g. `on-click` or `on-scroll-up`) then re-execute the script after executing the event command. |
 | `return-type`    | string  |         | See [`return-type`](#module-custom-config-return-type) |
 | `interval`       | integer |         | The interval (in seconds) in which the information gets polled.<br>Use `once` if you want to execute the module only on startup. You can update it manually with a signal. If no `interval` is defined, it is assumed that the out script loops it self. |
 | `restart-interval`       | integer |         | The restart interval (in seconds).<br>Can't be used with the *interval* option, so only with continuous scripts.<br>Once the script exit, it'll be re-executed after the *restart-interval*. |

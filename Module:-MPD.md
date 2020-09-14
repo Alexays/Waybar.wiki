@@ -45,6 +45,8 @@ Addressed by `mpd`
 | `{date}`           | The date of the current song |
 | `{elapsedTime}`    | The current position of the current song. To format as a date/time (see example configuration) |
 | `{totalTime}`      | The length of the current song. To format as a date/time (see example configuration) |
+| `{songPosition}`   | The position of the song in current queue. |
+| `{queueLength}`    | The length of the current queue.  |
 | `{stateIcon}`      | The icon corresponding the playing or paused status of the player (see `state-icons` option) |
 | `{consumeIcon}`    | The icon corresponding the "consume" option (see `consume-icons` option) |
 | `{randomIcon}`     | The icon corresponding the "random" option (see `random-icons` option) |

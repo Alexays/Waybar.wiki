@@ -22,7 +22,7 @@ On Gentoo, the package is currently broken and in need of a maintainer. See http
 
 ## openSUSE
 
-On openSUSE, Aybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
+On openSUSE, Waybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
 
 ## Ubuntu
 

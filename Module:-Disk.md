@@ -9,6 +9,7 @@ Addressed by `disk`
 | `interval`       | integer | 30      | The interval in which the information gets polled. |
 | `format`         | string  | `{percentage_free}%` | The format, how information should be displayed. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
+| `states`         | array   |         | A number of disk utilization states which get activated on certain percentage thresholds (percentage_used).<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |         | Command to execute when you right clicked on the module. |

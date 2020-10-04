@@ -8,7 +8,7 @@ Additionally, you can control the volume by scrolling *up* or *down* while the c
 | ------------------ | ------- | ----------- | ----------- |
 | `format`           | string  | `{volume}%` | The format for how information should be displayed. |
 | `format-bluetooth` | string  |             | This format is used when using bluetooth speakers. |
-| `rotate` | integer | integer | Positive value to rotate the text label. |
+| `rotate` | integer | 0 | Positive value to rotate the text label. |
 | `max-length`       | integer |             | The maximum length in character the module should display. |
 | `scroll-step`      | integer | 5 | The speed in which to change the volume when scrolling. |
 | `on-click`         | string  |             | Command to execute when clicked on the module.<br>This replaces the default behaviour of toggling mute. |

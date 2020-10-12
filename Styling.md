@@ -47,6 +47,13 @@ The main waybar window can be styled with the following:
 - `window#waybar.<position>`
   - `<position>` is set to the value of the `position` configuration property. For more information see [Bar Config](https://github.com/Alexays/Waybar/wiki/Configuration#bar-config)
 
+### Module Group Styling
+Each module group can be styled individually with the following:
+
+- `.modules-left`
+- `.modules-center`
+- `.modules-right`
+
 ## Per-output styling
 
 The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,

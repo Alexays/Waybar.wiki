@@ -8,8 +8,9 @@ Addressed by `mpd`
 | ----------------------------- | ------- | ------------------------------ | ----------- |
 | `server`                      | string  |                                | The network address or Unix socket path of the MPD server. If empty, connect to the default host. |
 | `port`                        | integer |                                | The port MPD listens to. If empty, use the default port. |
-| `interval`                    | integer | 5                              | The interval in which the connection to the MPD server is retried |
-| `timeout`                     | integer | 30                             | The timeout for the connection. Change this if your MPD server has a low `connection_timeout` setting |
+| `password`                    | string  |                                | The password required to connect to the MPD server. If empty, no password is required or sent to MPD. |
+| `interval`                    | integer | 10                             | The interval in which the connection to the MPD server is retried. |
+| `timeout`                     | integer | 30                             | The timeout for the connection. Change this if your MPD server has a low `connection_timeout` setting. |
 | `unknown-tag`                 | string  | "N/A"                          | The text to display when a tag is not present in the current song, but used in `format` |
 | `format`                      | string  | "{album} - {artist} - {title}" | Information displayed when a song is playing or paused |
 | `format-stopped`              | string  | "stopped"                      | Information displayed when the player is stopped. |
@@ -74,7 +75,7 @@ Currently, no format replacements when disconnected.
 	"format": "{stateIcon} {consumeIcon}{randomIcon}{repeatIcon}{singleIcon}{artist} - {album} - {title} ({elapsedTime:%M:%S}/{totalTime:%M:%S}) ",
 	"format-disconnected": "Disconnected ",
 	"format-stopped": "{consumeIcon}{randomIcon}{repeatIcon}{singleIcon}Stopped ",
-	"interval": 2,
+	"interval": 10,
 	"consume-icons": {
 		"on": " " // Icon shows only when "consume" is on
 	},

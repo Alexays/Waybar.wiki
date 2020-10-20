@@ -172,7 +172,7 @@ Addressed by `sway/language`
 
 #### Example:
 ```json
-"sway/mode": {
+"sway/language": {
     "format": "{}",
     "max-length": 50
 }

@@ -1,6 +1,7 @@
 - [Mode](#mode)
 - [Window](#window)
 - [Workspaces](#workspaces)
+- [Language](#language)
 
 ***
 
@@ -159,4 +160,23 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 - `#workspaces button.urgent`
 - `#workspaces button.persistent`
 - `#workspaces button.current_output`
-- `#workspaces button#sway-workspace-${name}`
+- `#workspaces button#sway-workspace-${name}`  
+
+## Language
+
+The `language` module displays the keyboard layout in [sway](https://swaywm.org/).
+
+### Config
+
+Addressed by `sway/language`
+
+#### Example:
+```json
+"sway/mode": {
+    "format": "{}",
+    "max-length": 50
+}
+```
+
+#### Style:
+- `#language`

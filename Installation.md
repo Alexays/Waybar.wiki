@@ -18,7 +18,7 @@ On Fedora, Waybar is also in the official repositories. Install with `dnf instal
 
 ## Gentoo
 
-On Gentoo, the package is currently broken and in need of a maintainer. See https://bugs.gentoo.org/714834 and https://bugs.gentoo.org/712236 for detail.
+On Gentoo, the package is in the official repositories. Install with `emerge -a waybar`. Note that all versions are currently unstable, so you will have to accept keywords for it.
 
 ## openSUSE
 

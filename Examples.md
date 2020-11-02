@@ -61,10 +61,10 @@ Configuration uses [Cantarell](https://www.fontsquirrel.com/fonts/Cantarell) fon
 
 To match the font of the bar add `font pango:Cantarell 14px` to `sway/config` file.
 
-## Begggs's configuration
-![screenshot](https://i.imgur.com/YPae8X6.png)
-Based on robertjk's configuration, made to match [Nord color palette](https://github.com/arcticicestudio/nord). Required fonts are FiraCode and Awesome 5.
-[Config, style and keyboard layout script](https://hg.sr.ht/~begs/dotfiles/browse/home/begs/.config/waybar?rev=default)
+## Begs's configuration
+![screenshot](https://i.imgur.com/OL92FGs.png)
+Based on robertjk's configuration, supports multiple colorschemes via @define-color (currently Nord and Gruvbox, but adding a new one is trivial). Requires fonts Iosevka and Awesome 5.
+[Config and style](https://git.sr.ht/~begs/dotfiles/)
 
 ## carlosdss22 configuration:
 

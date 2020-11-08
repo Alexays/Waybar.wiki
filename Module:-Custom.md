@@ -82,6 +82,23 @@ Addressed by `custom/<name>`
         "escape": true                                       //handle markup entities
     }
 ```
+##### MPRIS controller
+```
+    "custom/mpris": {
+       "format":"{icon}   {}",
+       "return-type": "json",
+       "format-icons": {
+          "Playing": "",
+          "Paused": "",
+       },
+       "max-length":55,
+       "interval":1,
+       "exec": "$HOME/.config/waybar/mediaplayer.sh",
+       "exec-on-event":"$HOME/.config/waybar/mediaplayer.sh",
+       "on-click": "playerctl play-pause"
+    },
+```
+
 ##### Pacman
 ```
     "custom/pacman": {

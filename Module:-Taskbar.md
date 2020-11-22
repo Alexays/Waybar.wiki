@@ -30,9 +30,10 @@ Note: Like all format replacements in waybar, `{title:.15}` places a length limi
 | string | action |
 |--------|--------|
 | `activate` | Bring the application into foreground. |
-| `minimize` | Minimize the application. |
-| `maximize` | Maximize the application. |
-| `fullscreen` | Set the application to fullscreen. |
+| `minimize` | Toggle application's minimized state. |
+| `minimize-raise` | Bring the application into foreground or toggle its minimized state. |
+| `maximize` | Toggle application's maximized state. |
+| `fullscreen` | Toggle application's fullscreen state. |
 | `close` | Close the application. |
 ## Example:
 ```

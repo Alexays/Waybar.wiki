@@ -2,6 +2,7 @@ Which Distro are you using?
 
 - [Arch](#arch)
 - [Fedora](#fedora)
+- [Fedora Silverblue](#fedora-silverblue)
 - [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
 - [Ubuntu](#ubuntu)

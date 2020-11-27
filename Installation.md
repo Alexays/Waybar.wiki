@@ -16,6 +16,22 @@ On Arch, you can simply install [waybar](https://www.archlinux.org/packages/comm
 
 On Fedora, Waybar is also in the official repositories. Install with `dnf install waybar`.
 
+### Fedora Silverblue
+
+Fedora Silverblue uses an immutable ostree-based filesystem, meaning ordinarily you would not install packages directly. There are three main approaches to installing Waybar.
+
+#### Package layering (easiest)
+You can install Waybar from the official repositories, using [package layering](https://docs.fedoraproject.org/en-US/fedora-silverblue/getting-started/#package-layering) with:
+```sh
+rpm-ostree install waybar
+```
+This functions similarly to packages installed with `dnf` and requires a reboot to take effect. `rpm-ostree update` will work as normal. 
+
+#### Customised ostree image
+Alternatively, a customised ostree image could be prepared already including waybar. You can do this by modifying [workstation-ostree-config](https://pagure.io/workstation-ostree-config). Guidance is available [here](https://discussion.fedoraproject.org/t/minimal-or-custom-silverblue-ostree-images/1574).
+
+#### Flatpak
+The other approach is with Flatpak, like most software on Silverblue. There are no official Flatpak packages for Waybar at this time.
 ## Gentoo
 
 On Gentoo, the package is in the official repositories. Install with `emerge -a waybar`. Note that all versions are currently unstable, so you will have to accept keywords for it.

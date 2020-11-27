@@ -27,11 +27,11 @@ rpm-ostree install waybar
 ```
 This functions similarly to packages installed with `dnf` and requires a reboot to take effect. `rpm-ostree update` will work as normal. 
 
-#### Customised ostree image
-Alternatively, a customised ostree image could be prepared already including waybar. You can do this by modifying [workstation-ostree-config](https://pagure.io/workstation-ostree-config). Guidance is available [here](https://discussion.fedoraproject.org/t/minimal-or-custom-silverblue-ostree-images/1574).
-
 #### Flatpak
-The other approach is with Flatpak, like most software on Silverblue. There are no official Flatpak packages for Waybar at this time.
+[Flatpak](https://flatpak.org/) is the usual approach to installing software on Silverblue. There are no official Flatpak packages for Waybar at this time.
+
+#### Customised ostree image
+A customised ostree image could be prepared already including Waybar. You can do this by modifying [workstation-ostree-config](https://pagure.io/workstation-ostree-config). Guidance is available [here](https://discussion.fedoraproject.org/t/minimal-or-custom-silverblue-ostree-images/1574).
 ## Gentoo
 
 On Gentoo, the package is in the official repositories. Install with `emerge -a waybar`. Note that all versions are currently unstable, so you will have to accept keywords for it.

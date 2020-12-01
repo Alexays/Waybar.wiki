@@ -73,6 +73,46 @@ You can use `env GTK_DEBUG=interactive waybar` to inspect objects and find their
 
 See https://wiki.gnome.org/action/show/Projects/GTK/Inspector for more information.
 
+## Viewing the widget tree
+
+Like the GTK inspector above, Waybar itself can also tell you what GTK widgets with what classes are available for styling (since [#927](https://github.com/Alexays/Waybar/pull/927)). To get this information, simply run Waybar with debug logging enabled: `waybar -l debug`. Each enabled bar's widget tree will be separately logged to the console. Example:
+
+```
+[2020-11-30 12:38:51.141] [debug] GTK widget tree:
+window#waybar.background.bottom.eDP-1.:dir(ltr)
+  decoration:dir(ltr)
+  box.horizontal:dir(ltr)
+    box.horizontal.modules-left:dir(ltr)
+      widget:dir(ltr)
+        box#workspaces.horizontal:dir(ltr)
+      widget:dir(ltr)
+        label#mode:dir(ltr)
+      widget:dir(ltr)
+        label#window:dir(ltr)
+    box.horizontal.modules-center:dir(ltr)
+    box.horizontal.modules-right:dir(ltr)
+      widget:dir(ltr)
+        box#tray.horizontal:dir(ltr)
+      widget:dir(ltr)
+        label#idle_inhibitor:dir(ltr)
+      widget:dir(ltr)
+        label#pulseaudio:dir(ltr)
+      widget:dir(ltr)
+        label#network:dir(ltr)
+      widget:dir(ltr)
+        label#cpu:dir(ltr)
+      widget:dir(ltr)
+        label#memory:dir(ltr)
+      widget:dir(ltr)
+        label#temperature:dir(ltr)
+      widget:dir(ltr)
+        label#backlight:dir(ltr)
+      widget:dir(ltr)
+        label#battery:dir(ltr)
+      widget:dir(ltr)
+        label#clock:dir(ltr)
+```
+
 ## Minimal style
 
 A minimal `style.css` file could look like this:

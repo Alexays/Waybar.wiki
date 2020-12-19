@@ -184,3 +184,30 @@ window#waybar {
     animation-direction: alternate;
 }
 ```
+
+## Making Waybar follow the Gtk theme
+
+Gtk CSS has some global theme variables, meaning it will resolve a particular variable into whatever is currently being used as a, say, background color. Waybar will use these values, provided they exist. An example:
+
+```
+window#waybar {
+    background: @theme_base_color;
+    border-bottom: 1px solid @unfocused_borders;
+    color: @theme_text_color;
+}
+
+```
+
+By using these variables instead of hardcoded values, Waybar will follow, when you change the Gtk theme.
+
+The Gtk theme variables can be further refined by using the `shade`, `mix`, and/or `alpha` modifiers. For example, if you want to make the bar 25 % lighter and 10 % transparent, you can style the background like this:
+
+```
+window#waybar {
+    background: shade(alpha(@borders, 0.9), 1.25);
+}
+```
+
+For a more complete example, see [this Waybar config](https://git.sr.ht/~troels/dotfiles/tree/master/.config/waybar/style.css).
+
+For a list of valid Gtk theme variables, check out [Gnome's stylesheet on Gitlab](https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-22/gtk/theme/Adwaita/_colors-public.scss).

@@ -187,7 +187,7 @@ window#waybar {
 
 ## Making Waybar follow the Gtk theme
 
-Gtk CSS has some global theme variables, meaning it will resolve a particular variable into whatever is currently being used as a, say, background color. Waybar will use these values, provided they exist. An example:
+Gtk CSS has some global theme variables, and by using these instead of hardcoded values, Waybar will automatically follow your Gtk theme. An example:
 
 ```
 window#waybar {
@@ -195,10 +195,7 @@ window#waybar {
     border-bottom: 1px solid @unfocused_borders;
     color: @theme_text_color;
 }
-
 ```
-
-By using these variables instead of hardcoded values, Waybar will follow, when you change the Gtk theme.
 
 The Gtk theme variables can be further refined by using the `shade`, `mix`, and/or `alpha` modifiers. For example, if you want to make the bar 25 % lighter and 10 % transparent, you can style the background like this:
 

@@ -85,3 +85,9 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 [Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)
 
 <a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>
+
+## wtl's configuration:
+
+<a href="https://i.imgur.com/Ryga5cf.png"><img src="https://i.imgur.com/Ryga5cf.png" /></a>
+
+[Configuration and style](https://git.sr.ht/~wtl/lib/tree/master/waybar)

@@ -38,11 +38,15 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 [Config, Style and Modules](https://github.com/Egosummiki/dotfiles/tree/master/waybar)
 
-## Mohammad's configuration:
+## Mohammad's old and new configuration:
 
 ![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_screenshot.png)
 
-[Config and style](https://github.com/mhdzli/dotfiles/tree/master/.config/waybar), as well as custom [weather](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/weather), [Persian Khayyami calendar date](https://github.com/mhdzli/Jalalidate) and [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/.local/bin/wkblayout) modules
+The new one:
+
+![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_02.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_02.png)
+
+[Config and style](https://github.com/mhdzli/dotfiles/tree/master/src/.config/waybar), as well as custom [weather](https://github.com/mhdzli/dotfiles/blob/master/src/.local/bin/weather), [Persian Khayyami calendar date](https://github.com/mhdzli/Jalalidate) and [Keyboard layout](https://github.com/mhdzli/dotfiles/blob/master/src/.local/bin/wkblayout) modules
 
 ## robertjk's configuration
 

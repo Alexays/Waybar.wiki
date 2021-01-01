@@ -95,3 +95,11 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 <a href="https://i.imgur.com/Ryga5cf.png"><img src="https://i.imgur.com/Ryga5cf.png" /></a>
 
 [Configuration and style](https://git.sr.ht/~wtl/lib/tree/master/waybar)
+
+## Joe's configuration:
+
+<a href="https://gitlab.com/jbauernberger/covid_status/-/raw/master/waybar_screenshot.png"><img src="https://gitlab.com/jbauernberger/covid_status/-/raw/master/waybar_screenshot.png" title="source: gitlab.com" /></a>
+
+[Config and Style](https://gitlab.com/jbauernberger/dotfiles/-/tree/master/.config/waybar)
+
+[Waybar Covid19 Status Indicator Module](https://gitlab.com/jbauernberger/covid_status/)

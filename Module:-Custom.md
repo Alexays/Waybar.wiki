@@ -84,19 +84,18 @@ Addressed by `custom/<name>`
 ```
 ##### MPRIS controller
 ```
-    "custom/mpris": {
-       "format":"{icon}   {}",
-       "return-type": "json",
-       "format-icons": {
-          "Playing": "",
-          "Paused": "",
-       },
-       "max-length":55,
-       "interval":1,
-       "exec": "$HOME/.config/waybar/mediaplayer.sh",
-       "exec-on-event":"$HOME/.config/waybar/mediaplayer.sh",
-       "on-click": "playerctl play-pause"
+  "custom/media": {
+    "format": "{icon}{}",
+    "return-type": "json",
+    "format-icons": {
+      "Playing": " ",
+      "Paused": " ",
     },
+    "max-length":70,
+    "exec": "playerctl metadata --format '{\"text\": \"{{title}}\", \"tooltip\": \"{{playerName}} : {{title}}\", \"alt\": \"{{status}}\", \"class\": \"{{status}}\"}' -F",
+    "on-click": "playerctl play-pause",
+  },
+
 ```
 
 ##### Pacman

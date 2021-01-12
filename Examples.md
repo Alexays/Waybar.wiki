@@ -86,7 +86,7 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 
 <a href="https://i.imgur.com/VzmAiZ8.png"><img src="https://i.imgur.com/VzmAiZ8.png" /></a>
 
-[Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)
+[Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/cfg/waybar)
 
 <a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>
 

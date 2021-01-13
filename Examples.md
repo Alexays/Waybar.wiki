@@ -94,7 +94,7 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 
 <a href="https://i.imgur.com/Ryga5cf.png"><img src="https://i.imgur.com/Ryga5cf.png" /></a>
 
-[Configuration and style](https://git.sr.ht/~wtl/lib/tree/master/waybar)
+[Configuration and style](https://git.sr.ht/~wtl/lib/tree/master/item/cfg/waybar)
 
 ## Joe's configuration:
 

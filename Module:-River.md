@@ -13,6 +13,7 @@ Addressed by `river/tags`
 | option           | typeof   | default | description |
 | ---------------- | -------  | ------- | ----------- |
 | `num-tags`       | integer  | `9`     | The number of tags that should be displayed.
+| `tag-labels`     | array    |         | The label to display for each tag.
 
 #### Example:
 ```json

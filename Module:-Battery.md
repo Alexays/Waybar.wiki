@@ -23,6 +23,7 @@ Addressed by `battery`
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
+| `tooltip-format` | string  | `{timeTo}` | The tooltip format. |
 
 #### Format replacements:
 
@@ -43,6 +44,18 @@ The `battery` module allows to define custom formats based on up to two factors.
 | `format-<state>`          | With [states](#module-battery-config-states), a custom format can be set depending on the capacity of your battery. |
 | `format-<status>`         | With the status, a custom format can be set depending on the status in `/sys/class/power_supply/<bat>/status` (in lowercase). |
 | `format-<status>-<state>` | You can also set a custom format depending on both values. |
+
+<a name="module-battery-config-tooltip-format-custom"></a>
+
+#### Custom Tooltip Formats:
+
+The tooltip format can be changed similarly to the label format. The best fitting from `tooltip-format`, `tooltip-format-<state>`, `tooltip-format-<status>` and `tooltip-format-<status>-<state>` will be used (using the same logic as `format-*`). Valid tooltip format replacements are as follows:
+
+| string       | replacement |
+| ------------ | ----------- |
+| `{capacity}` | Capacity in percentage |
+| `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
+| `{timeTo}`   | Either an estimate of time until full or empty, or "Full", "Plugged" or "Empty" depending on the current battery status |
 
 <a name="module-battery-config-states"></a>
 

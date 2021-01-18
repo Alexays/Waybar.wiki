@@ -24,7 +24,7 @@ Addressed by `temperature`
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
-
+| `tooltip-format` | string | `{temperatureC}°C` | The format for the tooltip
 #### Format replacements:
 
 | string       | replacement |

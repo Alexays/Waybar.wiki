@@ -5,6 +5,8 @@
 - [How do I display text?](#how-do-i-display-text)
 - [How can I prevent modules from changing size?](#how-can-i-prevent-modules-from-changing-size)
 - [How to use with Sway?](#how-to-use-with-sway)
+- [How can I temporarily hide the bars?](#how-can-I-temporarily-hide-the-bars)
+- [How can I reload the configuration without restarting waybar?](#how-can-I-reload-the-configuration-without-restarting-waybar)
 
 ***
 
@@ -76,4 +78,15 @@ or at the end of your sway config file
 
 ```
 exec waybar
+```
+
+## How can I temporarily hide the bars?
+You can toggle the visibility of the bars with:
+```
+killall -SIGUSR1 waybar
+```
+
+## How can I reload the configuration without restarting waybar?
+```
+killall -SIGUSR2 waybar
 ```

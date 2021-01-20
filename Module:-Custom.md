@@ -50,6 +50,7 @@ Addressed by `custom/<name>`
 ```
 "custom/spotify": {
     "format": " {}",
+    "escape": true,
     "return-type": "json",
     "max-length": 40,
     "interval": 30, // Remove this if your script is endless and write in loop

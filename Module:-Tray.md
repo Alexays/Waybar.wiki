@@ -23,3 +23,4 @@ Addressed by `tray`
 ### Style
 
 - `#tray`
+- `#tray menu` for the context menu

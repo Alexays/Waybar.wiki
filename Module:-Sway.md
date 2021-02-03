@@ -95,6 +95,7 @@ Addressed by `sway/workspaces`
 | `current-only` | bool | `false` | If set to `true`. Only focused workspaces will be shown. |
 | `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant |
 | `numeric-first` | bool | `false` | If set to `true`, workspaces with a name that starts with a number are displayed in front of workspaces that do not start with a number. |
+| `disable-auto-back-and-forth` | bool | `false` | Whether to disable `workspace_auto_back_and_forth` when clicking on workspaces. If this is set to `true`, clicking on a workspace you are already on won't do anything, even if `workspace_auto_back_and_forth` is enabled in the Sway configuration. |
 
 #### Format replacements:
 

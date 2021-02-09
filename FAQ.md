@@ -87,6 +87,7 @@ killall -SIGUSR1 waybar
 ```
 
 ## How can I reload the configuration without restarting waybar?
+***Only works on waybar after version v0.9.5***
 ```
 killall -SIGUSR2 waybar
 ```

@@ -104,7 +104,7 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 
 [Waybar Covid19 Status Indicator Module](https://gitlab.com/jbauernberger/covid_status/)
 
-## qoheniacs's configuration
+## qoheniac's configuration
 
 <a href="https://raw.githubusercontent.com/qoheniac/config/main/waybar/screenshot.png"><img src="https://raw.githubusercontent.com/qoheniac/config/main/waybar/screenshot.png"/></a>
 

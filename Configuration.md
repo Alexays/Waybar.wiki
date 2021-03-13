@@ -132,7 +132,7 @@ You can also exclude specific output(s) by using exclamation mark, for example:
 	...
 }]
 ```
-This will show the first bar on eDP-1, and the second bard on every output expect eDP-1
+This will show the first bar on eDP-1, and the second bar on every output expect eDP-1
 
 ### Rotating modules
 When positioning Waybar on the left or right side of the screen, sometimes it's useful to be able to rotate the contents of a module so the text runs vertically. This can be done using the "rotate" property of the module. Example:

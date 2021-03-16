@@ -19,6 +19,10 @@ Addressed by `mpd`
 | `tooltip`                     | bool    | true                           | Option to enable tooltip on hover. |
 | `tooltip-format`              | string  | "MPD (connected)"              | Tooltip information displayed when connected to MPD. |
 | `tooltip-format-disconnected` | string  | "MPD (disconnected)"           | Tooltip information displayed when the MPD server can't be reached. |
+| `artist-len` | integer |  | The maximum length to show of the Artist tag. If empty, no limit. |
+| `album-len` | integer |  | The maximum length to show of the Album tag. If empty, no limit. |
+| `album-artist-len` | integer |  | The maximum length to show of the Album Artist tag. If empty, no limit. |
+| `title-len` | integer |  | The maximum length to show of the Title tag. If empty, no limit. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |

@@ -115,7 +115,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | port name    | note |
 | ------------ | ---- |
 | `default`    | Will be shown, when no string matches is found. |
-| `urgent`     | Will be shown, when workspace is flaged as urgent|
+| `urgent`     | Will be shown, when workspace is flagged as urgent|
 | `focused`    | Will be shown, when workspace is focused |
 | `persistent` | Will be shown, when workspace is persistent one. |
 

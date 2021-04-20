@@ -48,6 +48,7 @@ Addressed by `mpd`
 | `{album}`          | The album of the current song |
 | `{title}`          | The title of the current song |
 | `{date}`           | The date of the current song |
+| `{volume}`         | The current volume in percent |
 | `{elapsedTime}`    | The current position of the current song. To format as a date/time (see example configuration) |
 | `{totalTime}`      | The length of the current song. To format as a date/time (see example configuration) |
 | `{songPosition}`   | The position of the song in current queue. |

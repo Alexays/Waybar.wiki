@@ -49,20 +49,36 @@ Addressed by `sway/window`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
-| `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `rotate`         | integer | 	       | Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
-| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-click-right` | string  |         | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip` | bool  | `true`              | Option to disable tooltip on hover. |
+| `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
+| `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
+
+#### Rewrite Rules:
+
+`rewrite` is an object where keys are regular expressions and values are rewrite rules if the expression matches. Rules may contain references to captures of the expression.
+
+Regular expression and replacement follow [ECMAScript rules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet) ([formal definition](https://tc39.es/ecma262/#sec-regexp-regular-expression-objects)).
+
+An expression must match fully to trigger the replacement; if no expression matches, the title is left unchanged.
+
+Invalid expressions (e.g., mismatched parentheses) are ignored.
 
 #### Example:
 ```json
 "sway/window": {
     "format": "{}",
-    "max-length": 50
+    "max-length": 50,
+    "rewrite": {
+       "(.*) - Mozilla Firefox": "🌎 $1",
+       "(.*) - vim": " $1",
+       "(.*) - zsh": " [$1]"
+    }
 }
 ```
 

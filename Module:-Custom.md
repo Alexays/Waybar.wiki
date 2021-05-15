@@ -208,6 +208,7 @@ Get all the scratchpad nodes. Shows the count as module text and the window clas
 * [External screen brightness](https://gist.github.com/nicodebo/297c1e134256ea24abf02a485ce41420) (using [ddcutil](https://github.com/rockowitz/ddcutil))
 * [Reminders](https://gist.github.com/nicodebo/181f5135af9585e6f2c0fd05533b8004) (using [remind](https://www.roaringpenguin.com/wiki/index.php/Remind))
 * [WireGuard](https://github.com/HarHarLinks/wireguard-rofi-waybar) (using NetworkManager/nmcli)
+* [GPU usage monitor](https://www.reddit.com/r/swaywm/comments/ncjpfz/how_to_add_gpu_usage_to_waybar/) (using data from `/sys/class/hwmon/`)
 
 ### Style
 

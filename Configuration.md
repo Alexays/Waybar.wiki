@@ -28,6 +28,8 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `margin`         | string   |               | Margins value using the css format without units. |
 | `margin-<top\|left\|bottom\|right>`         | integer   |               | Margins value without units. |
 | `name`         | string   |               | Optional name added as a CSS class, for styling multiple waybars. |
+| `exclusive`       | bool | `true` | Option to request an exclusive zone from the compositor. Disable this to allow drawing application windows underneath or on top of the bar.<br/>Disabled by default for `overlay` layer. |
+| `passthrough`     | bool | `false` | Option to pass any pointer events to the window under the bar.<br/>Intended to be used with either `top` or `overlay` layers and without exclusive zone.<br/>Enabled by default for `overlay` layer. |
 | `gtk-layer-shell` | bool | `true` | Option to disable the use of gtk-layer-shell for popups. Only functional if compiled with gtk-layer-shell support. |
 
 ## Module format

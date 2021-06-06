@@ -109,3 +109,10 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 <a href="https://raw.githubusercontent.com/qoheniac/config/main/waybar/screenshot.png"><img src="https://raw.githubusercontent.com/qoheniac/config/main/waybar/screenshot.png"/></a>
 
 [Configuration and style](https://github.com/qoheniac/config/tree/main/waybar)
+
+## dpgraham4401's configuration
+
+<a href="https://dpgraham4401.imgur.com/all/?third_party=1"><img src="https://i.imgur.com/POc09yf.png"/></a>
+
+Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/tree/macbook/.config/waybar) with swaynag power button 
+

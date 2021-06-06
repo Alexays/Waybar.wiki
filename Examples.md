@@ -112,7 +112,7 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 
 ## dpgraham4401's configuration
 
-<a href="https://dpgraham4401.imgur.com/all/?third_party=1"><img src="https://i.imgur.com/POc09yf.png"/></a>
+<a href="https://i.imgur.com/POc09yf.png"><img src="https://i.imgur.com/POc09yf.png"/></a>
 
 Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/tree/macbook/.config/waybar) with swaynag power button 
 

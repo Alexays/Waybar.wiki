@@ -200,6 +200,16 @@ Get all the scratchpad nodes. Shows the count as module text and the window clas
     "on-click-right": "exec swaymsg 'move scratchpad'"
 }
 ```
+A simpler version, that only shows the number of windows when there is at least one (hidden when there are 0). Shows no additional info on hover.
+```json
+"custom/scratchpad_indicator": {
+   "interval": 3,
+   "exec": "swaymsg -t get_tree | jq 'recurse(.nodes[]) | first(select(.name==\"__i3_scratch\")) | .floating_nodes | length | select(. >= 1)'",
+   "format": "{} ",
+   "on-click": "swaymsg 'scratchpad show'",
+   "on-click-right": "swaymsg 'move scratchpad'"
+},
+```
 
 ##### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))

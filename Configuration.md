@@ -31,6 +31,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `exclusive`       | bool | `true` | Option to request an exclusive zone from the compositor. Disable this to allow drawing application windows underneath or on top of the bar.<br/>Disabled by default for `overlay` layer. |
 | `passthrough`     | bool | `false` | Option to pass any pointer events to the window under the bar.<br/>Intended to be used with either `top` or `overlay` layers and without exclusive zone.<br/>Enabled by default for `overlay` layer. |
 | `gtk-layer-shell` | bool | `true` | Option to disable the use of gtk-layer-shell for popups. Only functional if compiled with gtk-layer-shell support. |
+| `include` | array |  | Paths to additional configuration files. In case of duplicate options, the including file's value takes precedence. Make sure to avoid circular imports. |
 
 ## Module format
 

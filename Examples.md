@@ -116,3 +116,8 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 
 Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/tree/macbook/.config/waybar) with swaynag power button 
 
+## pipshag's configuration
+
+<a href="https://raw.githubusercontent.com/Pipshag/dotfiles_nord/master/screenshot.png"><img src="https://raw.githubusercontent.com/Pipshag/dotfiles_nord/master/screenshot.png"></a>
+
+Based on Nord colors, trying to achieve a [simple interface with easy access](https://github.com/Pipshag/dotfiles_nord). Includes a script to show current CPU governor as an icon.

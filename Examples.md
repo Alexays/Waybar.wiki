@@ -120,4 +120,4 @@ Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/t
 
 <a href="https://raw.githubusercontent.com/Pipshag/dotfiles_nord/master/screenshot.png"><img src="https://raw.githubusercontent.com/Pipshag/dotfiles_nord/master/screenshot.png"></a>
 
-Based on Nord colors, trying to achieve a [simple interface with easy access](https://github.com/Pipshag/dotfiles_nord). Includes a script to show current CPU governor as an icon.
+Based on Nord colors, trying to achieve a [simple interface with easy access](https://github.com/Pipshag/dotfiles_nord). Includes script to show current CPU governor as an icon and another to monitor GPU and display GPU information.

@@ -131,6 +131,14 @@ window#waybar {
     color: white;
 }
 
+tooltip {
+  background: rgba(43, 48, 59, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: white;
+}
+
 #workspaces button {
     padding: 0 5px;
     background: transparent;

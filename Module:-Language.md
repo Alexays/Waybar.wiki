@@ -10,9 +10,10 @@ The `sway/language` module displays the current keyboard layout in Sway.
 | string | replacement |
 |--------|-------------|
 | `{}` | The same as `{short}`. |
-| `{short}` | Short name of layout (e.g. "en"). |
+| `{short}` | Short name of layout (e.g. "us"). |
+| `{shortDescription}` | Short description of layout (e.g. "en"). |
 | `{long}` | Long name of layout (e.g. "English (Dvorak)"). |
-| `{variant}` | Variant of layout (e.g. "Dvorak").. |
+| `{variant}` | Variant of layout (e.g. "dvorak").. |
 
 
 ## Example:

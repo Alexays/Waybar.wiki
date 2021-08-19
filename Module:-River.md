@@ -12,7 +12,7 @@ Addressed by `river/tags`
 
 | option           | typeof   | default | description |
 | ---------------- | -------  | ------- | ----------- |
-| `num-tags`       | integer  | `9`     | The number of tags that should be displayed.
+| `num-tags`       | integer  | `9`     | The number of tags that should be displayed. Max 32.
 | `tag-labels`     | array    |         | The label to display for each tag.
 
 #### Example:
@@ -27,5 +27,7 @@ Addressed by `river/tags`
 - `#tags button`
 - `#tags button.occupied`
 - `#tags button.focused`
+- `#tags button.urgent`
 
-Note that a tag can be both occupied and focused at the same time.
+Note that occupied/focused/urgent status may overlap. That is, a tag may be
+both occupied and focused at the same time.

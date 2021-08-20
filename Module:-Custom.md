@@ -89,8 +89,8 @@ Addressed by `custom/<name>`
     "format": "{icon}{}",
     "return-type": "json",
     "format-icons": {
-      "Playing": " ",
-      "Paused": " ",
+      "Playing": " ",
+      "Paused": " ",
     },
     "max-length":70,
     "exec": "playerctl metadata --format '{\"text\": \"{{title}}\", \"tooltip\": \"{{playerName}} : {{title}}\", \"alt\": \"{{status}}\", \"class\": \"{{status}}\"}' -F",

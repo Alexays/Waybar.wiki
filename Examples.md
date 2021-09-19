@@ -68,7 +68,7 @@ To match the font of the bar add `font pango:Cantarell 14px` to `sway/config` fi
 ## Begs's configuration
 ![screenshot](https://i.imgur.com/OL92FGs.png)
 Based on robertjk's configuration, supports multiple colorschemes via @define-color (currently Nord and Gruvbox, but adding a new one is trivial). Requires fonts Iosevka and Awesome 5.
-[Config and style](https://git.sr.ht/~begs/dotfiles/)
+[Config and style](https://git.sr.ht/~begs/dotfiles/tree/1c92a56187a56c8531f04dea17c5f96acd9e49c4/item/.config/waybar )
 
 ## carlosdss22 configuration:
 

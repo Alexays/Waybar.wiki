@@ -47,7 +47,7 @@ Addressed by `custom/<name>`
 
 #### Example:
 ##### Spotify:
-```
+```jsonc
 "custom/spotify": {
     "format": " {}",
     "escape": true,
@@ -60,78 +60,77 @@ Addressed by `custom/<name>`
 ```
 ##### mpd:
 
-```
-    "custom/mpd": {
-        "format": "♪ {}",
-        //"max-length": 15,
-        "interval": 10, 
-        "exec": "mpc current", 
-        "exec-if": "pgrep mpd",
-        "on-click": "mpc toggle",
-        "on-click-right": "sonata"
-    }   
+```jsonc
+"custom/mpd": {
+    "format": "♪ {}",
+    //"max-length": 15,
+    "interval": 10, 
+    "exec": "mpc current", 
+    "exec-if": "pgrep mpd",
+    "on-click": "mpc toggle",
+    "on-click-right": "sonata"
+}   
 ```
 ##### cmus:
-```
-    "custom/cmus": {
-        "format": "♪ {}",
-        //"max-length": 15,
-        "interval": 10,
-        "exec": "cmus-remote -C \"format_print '%a - %t'\"", // artist - title
-        "exec-if": "pgrep cmus",
-        "on-click": "cmus-remote -u",                        //toggle pause
-        "escape": true                                       //handle markup entities
-    }
+```jsonc
+"custom/cmus": {
+    "format": "♪ {}",
+    //"max-length": 15,
+    "interval": 10,
+    "exec": "cmus-remote -C \"format_print '%a - %t'\"", // artist - title
+    "exec-if": "pgrep cmus",
+    "on-click": "cmus-remote -u",                        //toggle pause
+    "escape": true                                       //handle markup entities
+}
 ```
 ##### MPRIS controller
-```
-  "custom/media": {
+```jsonc
+"custom/media": {
     "format": "{icon}{}",
     "return-type": "json",
     "format-icons": {
-      "Playing": " ",
-      "Paused": " ",
+        "Playing": " ",
+        "Paused": " ",
     },
     "max-length":70,
     "exec": "playerctl -a metadata --format '{\"text\": \"{{playerName}}: {{artist}} - {{markup_escape(title)}}\", \"tooltip\": \"{{playerName}} : {{markup_escape(title)}}\", \"alt\": \"{{status}}\", \"class\": \"{{status}}\"}' -F",
     "on-click": "playerctl play-pause",
-  },
-
+}
 ```
 
 ##### Pacman
-```
-    "custom/pacman": {
-        "format": "{}  ",
-        "interval": "once",
-        "exec": "pacman_packages",
-        "on-click": "update-system",
-        "signal": 8
-    }
-    //alternate
-    "custom/pacman": {
-        "format": "{}  ",
-        "interval": 3600,                     // every hour
-        "exec": "checkupdates | wc -l",       // # of updates
-        "exec-if": "exit 0",                  // always run; consider advanced run conditions
-        "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
-        "signal": 8
-    }
+```jsonc
+"custom/pacman": {
+    "format": "{}  ",
+    "interval": "once",
+    "exec": "pacman_packages",
+    "on-click": "update-system",
+    "signal": 8
+}
+//alternate
+"custom/pacman": {
+    "format": "{}  ",
+    "interval": 3600,                     // every hour
+    "exec": "checkupdates | wc -l",       // # of updates
+    "exec-if": "exit 0",                  // always run; consider advanced run conditions
+    "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
+    "signal": 8
+}
 ```
 You can use the signal and update the number of available packages with `pkill -RTMIN+8 waybar`.
 
 ##### DeaDBeeF
 
-```
-    "custom/deadbeef": {
-        "format": " {}",
-        "max-length": 50,    
-        "interval": 10,
-        "exec": "deadbeef --nowplaying-tf '{\"text\": \"%title%\", \"tooltip\":\"%artist% - %title%\", \"class\":\"$if(%isplaying%,playing,not-playing)\"}'",
-        "return-type": "json",
-        "exec-if": "pgrep deadbeef",
-        "on-click": "deadbeef --toggle-pause"
-    }
+```jsonc
+"custom/deadbeef": {
+    "format": " {}",
+    "max-length": 50,    
+    "interval": 10,
+    "exec": "deadbeef --nowplaying-tf '{\"text\": \"%title%\", \"tooltip\":\"%artist% - %title%\",\"class\":\"$if(%isplaying%,playing,not-playing)\"}'",
+    "return-type": "json",
+    "exec-if": "pgrep deadbeef",
+    "on-click": "deadbeef --toggle-pause"
+}
 ```
 
 
@@ -139,26 +138,26 @@ You can use the signal and update the number of available packages with `pkill -
 
 (the indicator is quite silly and only checks whether a tunnel exists or not) 
 
-```
-  "custom/vpn": {
+```jsonc
+"custom/vpn": {
     "format": "VPN ",
     "exec": "echo '{\"class\": \"connected\"}'",
     "exec-if": "test -d /proc/sys/net/ipv4/conf/tun0",
     "return-type": "json",
     "interval": 5
-  }
+}
 ```
 
 ##### Github notifications
 
-```json
-    "custom/github": {
-        "format": "{} ",
-        "return-type": "json",
-        "interval": 60,
-        "exec": "$HOME/.config/waybar/github.sh",
-        "on-click": "xdg-open https://github.com/notifications"
-    },
+```jsonc
+"custom/github": {
+    "format": "{} ",
+    "return-type": "json",
+    "interval": 60,
+    "exec": "$HOME/.config/waybar/github.sh",
+    "on-click": "xdg-open https://github.com/notifications"
+}
 ```
 1. Make sure [`jq`](https://stedolan.github.io/jq/) is installed.
 2. Create `notifications.token`, a personal access token, with `notifications` in scope at https://github.com/settings/tokens. 
@@ -177,11 +176,11 @@ fi
 
 ##### Weather
 
-```
-  "custom/weather": {
+```jsonc
+"custom/weather": {
     "exec": "curl 'https://wttr.in/?format=1'",
     "interval": 3600
-  }
+}
 ```
 
 ##### Sway Scratchpad Indicator:
@@ -190,7 +189,7 @@ Requires [`jq`](https://stedolan.github.io/jq/)
 
 Get all the scratchpad nodes. Shows the count as module text and the window class/name on hover.
 
-```json
+```jsonc
 "custom/scratchpad-indicator": {
     "interval": 3,
     "return-type": "json",
@@ -201,14 +200,14 @@ Get all the scratchpad nodes. Shows the count as module text and the window clas
 }
 ```
 A simpler version, that only shows the number of windows when there is at least one (hidden when there are 0). Shows no additional info on hover.
-```json
+```jsonc
 "custom/scratchpad_indicator": {
    "interval": 3,
    "exec": "swaymsg -t get_tree | jq 'recurse(.nodes[]) | first(select(.name==\"__i3_scratch\")) | .floating_nodes | length | select(. >= 1)'",
    "format": "{} ",
    "on-click": "swaymsg 'scratchpad show'",
    "on-click-right": "swaymsg 'move scratchpad'"
-},
+}
 ```
 
 ##### See also

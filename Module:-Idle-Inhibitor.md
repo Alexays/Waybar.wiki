@@ -26,14 +26,14 @@ Addressed by `idle_inhibitor`
 | `{icon}`     | Icon, as defined in `format-icons`. |
 
 #### Example:
-```
-    "idle_inhibitor": {
-        "format": "{icon}",
-        "format-icons": {
-            "activated": "",
-            "deactivated": ""
-        }
+```jsonc
+"idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+        "activated": "",
+        "deactivated": ""
     }
+}
 ```
 
 ### Style

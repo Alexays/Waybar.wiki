@@ -21,8 +21,8 @@ It's not a bug, the original issue [#60](https://github.com/Alexays/Waybar/issue
 But if you don't like the effect you can disable it by adding the following snippet to your `style.css`:
 ```css
 #workspaces button:hover {
-  box-shadow: inherit;
-  text-shadow: inherit;
+    box-shadow: inherit;
+    text-shadow: inherit;
 }
 ```
 

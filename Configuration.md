@@ -93,17 +93,17 @@ A minimal `config` file could look like this:
 ```json
 {
     "layer": "top",
-	"output": "eDP-1",
+    "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-	...
+    ...
 }
 ```
 ```json
 {
     "layer": "top",
-	"output": ["eDP-1", "VGA"],
+    "output": ["eDP-1", "VGA"],
     "modules-left": ["sway/workspaces", "sway/mode"],
-	...
+    ...
 }
 ```
 ### Configuration of multiple outputs
@@ -111,28 +111,28 @@ Don't specify an output to create multiple bars on the same screen
 ```json
 [{
     "layer": "top",
-	"output": "eDP-1",
+    "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-	...
+    ...
 }, {
-	"layer": "top",
-	"output": "VGA",
-     "modules-right": ["clock"],
-	...
+    "layer": "top",
+    "output": "VGA",
+    "modules-right": ["clock"],
+    ...
 }]
 ```
 You can also exclude specific output(s) by using exclamation mark, for example:
 ```json
 [{
     "layer": "top",
-	"output": "eDP-1",
+    "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-	...
+    ...
 }, {
-	"layer": "top",
-	"output": "!eDP-1",
-     "modules-right": ["clock"],
-	...
+    "layer": "top",
+    "output": "!eDP-1",
+    "modules-right": ["clock"],
+    ...
 }]
 ```
 This will show the first bar on eDP-1, and the second bar on every output expect eDP-1

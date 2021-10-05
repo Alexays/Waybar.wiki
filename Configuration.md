@@ -60,7 +60,7 @@ This could then look something like this *(this is an incomplete example)*:
 }
 ```
 To style in in ``styles.css`` use :
-```
+```css
 battery.bat2 {
     border-bottom: 2px solid #FFFFFF;
 }

@@ -57,7 +57,7 @@ Each module group can be styled individually with the following:
 ## Per-output styling
 
 The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,
-```
+```css
 * { font-size: 13px; }
 window.eDP-1 * { font-size: 10px; }
 ```
@@ -197,7 +197,7 @@ tooltip label {
 
 Gtk CSS has some global theme variables, and by using these instead of hardcoded values, Waybar will automatically follow your Gtk theme. An example:
 
-```
+```css
 window#waybar {
     background: @theme_base_color;
     border-bottom: 1px solid @unfocused_borders;
@@ -207,7 +207,7 @@ window#waybar {
 
 The Gtk theme variables can be further refined by using the `shade`, `mix`, and/or `alpha` modifiers. For example, if you want to make the bar 25 % lighter and 10 % transparent, you can style the background like this:
 
-```
+```css
 window#waybar {
     background: shade(alpha(@borders, 0.9), 1.25);
 }

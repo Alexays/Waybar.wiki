@@ -26,7 +26,7 @@ Addressed by `clock`
 For valid format options have a look [here](http://www.cplusplus.com/reference/ctime/strftime/).
 
 #### Example:
-```
+```jsonc
 "clock": {
     "interval": 60,
     "format": "{:%H:%M}",

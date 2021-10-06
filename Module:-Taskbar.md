@@ -36,7 +36,7 @@ Note: Like all format replacements in waybar, `{title:.15}` places a length limi
 | `fullscreen` | Toggle application's fullscreen state. |
 | `close` | Close the application. |
 ## Example:
-```
+```jsonc
 "wlr/taskbar": {
     "format": "{icon}",
     "icon-size": 14,
@@ -47,11 +47,10 @@ Note: Like all format replacements in waybar, `{title:.15}` places a length limi
 }
 ```
 # Style
-```
-#taskbar
-#taskbar button
-#taskbar button.active
-#taskbar button.minimized
-#taskbar button.maximized
-#taskbar button.fullscreen
-```
+
+- `#taskbar`
+- `#taskbar button`
+- `#taskbar button.active`
+- `#taskbar button.minimized`
+- `#taskbar button.maximized`
+- `#taskbar button.fullscreen`

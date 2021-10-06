@@ -17,7 +17,7 @@ The `sway/language` module displays the current keyboard layout in Sway.
 
 
 ## Example:
-```
+```jsonc
 "sway/language": {
     "format": "{}",
 },

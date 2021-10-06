@@ -50,7 +50,7 @@ For example if you want a second battery module, you can add `"battery#bat2"` to
 To configure the newly added module, you then also add a module configuration with the same name. 
 
 This could then look something like this *(this is an incomplete example)*:
-```json
+```jsonc
 "modules-right": ["battery", "battery#bat2"],
 "battery": {
     "bat": "BAT1"
@@ -69,7 +69,7 @@ battery.bat2 {
 ## Minimal config
 
 A minimal `config` file could look like this:
-```json
+```jsonc
 {
     "layer": "top",
     "modules-left": ["sway/workspaces", "sway/mode"],
@@ -90,56 +90,56 @@ A minimal `config` file could look like this:
 
 ## Multi output config
 ### Limit a configuration to some outputs
-```json
+```jsonc
 {
     "layer": "top",
     "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-    ...
+    //...
 }
 ```
-```json
+```jsonc
 {
     "layer": "top",
     "output": ["eDP-1", "VGA"],
     "modules-left": ["sway/workspaces", "sway/mode"],
-    ...
+    //...
 }
 ```
 ### Configuration of multiple outputs
 Don't specify an output to create multiple bars on the same screen
-```json
+```jsonc
 [{
     "layer": "top",
     "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-    ...
+    //...
 }, {
     "layer": "top",
     "output": "VGA",
     "modules-right": ["clock"],
-    ...
+    //...
 }]
 ```
 You can also exclude specific output(s) by using exclamation mark, for example:
-```json
+```jsonc
 [{
     "layer": "top",
     "output": "eDP-1",
     "modules-left": ["sway/workspaces", "sway/mode"],
-    ...
+    //...
 }, {
     "layer": "top",
     "output": "!eDP-1",
     "modules-right": ["clock"],
-    ...
+    //...
 }]
 ```
 This will show the first bar on eDP-1, and the second bar on every output expect eDP-1
 
 ### Rotating modules
 When positioning Waybar on the left or right side of the screen, sometimes it's useful to be able to rotate the contents of a module so the text runs vertically. This can be done using the "rotate" property of the module. Example:
-```json
+```jsonc
 {
     "clock": {
         "rotate": 90

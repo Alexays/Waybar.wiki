@@ -19,7 +19,7 @@ Addressed by `backlight`
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 
 #### Example:
-```
+```jsonc
 "backlight": {
     "device": "intel_backlight",
     "format": "{percent}% {icon}",

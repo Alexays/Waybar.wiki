@@ -71,7 +71,7 @@ The tooltip format can be changed similarly to the label format. The best fittin
     Or if you want to differentiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](#module-battery-config-format-custom).
 
 #### Example:
-```
+```jsonc
 "battery": {
     "bat": "BAT2",
     "interval": 60,

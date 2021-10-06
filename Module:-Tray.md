@@ -15,7 +15,7 @@ Addressed by `tray`
 
 #### Example:
 
-```
+```jsonc
 "tray": {
     "icon-size": 21,
     "spacing": 10

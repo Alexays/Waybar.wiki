@@ -61,7 +61,7 @@ First make sure to set a monospace font:
 }
 ```
 Then change the module format so that it stays at a fixed width. Waybar uses [fmt](https://github.com/fmtlib/fmt) for formatting so the following syntax is an example of how to set the CPU percentage to be at least 2 characters wide:
-```json
+```jsonc
 "format": "{usage:2}%"
 ```
 
@@ -82,12 +82,12 @@ exec waybar
 
 ## How can I temporarily hide the bars?
 You can toggle the visibility of the bars with:
-```
+```sh
 killall -SIGUSR1 waybar
 ```
 
 ## How can I reload the configuration without restarting waybar?
 ***Only works on waybar after version v0.9.5***
-```
+```sh
 killall -SIGUSR2 waybar
 ```

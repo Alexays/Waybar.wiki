@@ -27,7 +27,7 @@ Addressed by `sway/mode`
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 
 #### Example:
-```json
+```jsonc
 "sway/mode": {
     "format": " {}",
     "max-length": 50
@@ -70,7 +70,7 @@ An expression must match fully to trigger the replacement; if no expression matc
 Invalid expressions (e.g., mismatched parentheses) are ignored.
 
 #### Example:
-```json
+```jsonc
 "sway/window": {
     "format": "{}",
     "max-length": 50,
@@ -137,7 +137,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 
 #### Persistent workspaces:
 each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
-```
+```jsonc
 "sway/workspaces": {
     "persistent_workspaces": {
         "3": [], // Always show a workspace with name '3', on all outputs if it does not exists
@@ -151,7 +151,7 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 
 #### Example:
 
-```
+```jsonc
 "sway/workspaces": {
     "disable-scroll": true,
     "all-outputs": true,
@@ -188,7 +188,7 @@ The `language` module displays the keyboard layout in [sway](https://swaywm.org/
 Addressed by `sway/language`
 
 #### Example:
-```json
+```jsonc
 "sway/language": {
     "format": "{}",
     "max-length": 50

@@ -50,7 +50,7 @@ Addressed by `network`
 | `{icon}`              | Icon, as defined in `format-icons`. |
 
 #### Example:
-```
+```jsonc
 "network": {
     "interface": "wlp2s0",
     "format": "{ifname}",

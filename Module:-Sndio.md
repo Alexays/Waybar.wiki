@@ -29,7 +29,7 @@ Additionally, you can control the volume by scrolling *up* or *down* while the c
 
 #### Example:
 
-```
+```jsonc
 "sndio": {
     "format": "{raw_value} 🎜",
     "scroll-step": 3

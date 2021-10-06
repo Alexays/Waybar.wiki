@@ -29,7 +29,7 @@ Addressed by `memory`
 | `{avail}`      | Amount of available memory in GiB. |
 
 #### Examples:
-```
+```jsonc
 "memory": {
     "interval": 30,
     "format": "{}% ",
@@ -38,7 +38,7 @@ Addressed by `memory`
 ```
 
 Formatted memory values:
-```
+```jsonc
 "memory": {
     "interval": 30,
     "format": "{used:0.1f}G/{total:0.1f}G "

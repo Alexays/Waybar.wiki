@@ -54,7 +54,7 @@ The folowing strings for `format-icons` are supported. If they are found in the 
 
 #### Example:
 
-```
+```jsonc
 "pulseaudio": {
     "format": "{volume}% {icon}",
     "format-bluetooth": "{volume}% {icon}",

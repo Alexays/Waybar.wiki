@@ -31,7 +31,7 @@ Addressed by `disk`
 | `{free}`       | Amount of free disk space. |
 
 #### Examples:
-```
+```jsonc
 "disk": {
     "interval": 30,
     "format": "Only {percentage_free}% remaining on {path}",

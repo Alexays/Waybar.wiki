@@ -30,7 +30,7 @@ Addressed by `cpu`
 | `{min_frequency}`         | Current cpu min frequency (based on the core with the lowest frequency) in GHz. |
 
 #### Example:
-```
+```jsonc
 "cpu": {
     "interval": 10,
     "format": "{}% ",

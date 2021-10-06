@@ -34,13 +34,13 @@ Addressed by `temperature`
 | `{temperatureK}` | Temperature in Kelvin. |
 
 #### Example:
-```
+```jsonc
  "temperature": {
-	// "thermal-zone": 2,
-	// "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
-	// "critical-threshold": 80,
-	// "format-critical": "{temperatureC}°C ",
-	"format": "{temperatureC}°C "
+    // "thermal-zone": 2,
+    // "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+    // "critical-threshold": 80,
+    // "format-critical": "{temperatureC}°C ",
+    "format": "{temperatureC}°C "
 }
 ```
 

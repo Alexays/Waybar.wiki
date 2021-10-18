@@ -46,6 +46,27 @@ Addressed by `custom/<name>`
 | `{icon}` | An icon from 'format-icons' according to percentage. |
 
 #### Example:
+
+##### dunst:
+`~/.config/waybar/config`
+```jsonc
+"custom/dunst": {
+    "exec": "~/.config/waybar/scripts/dunst.sh",
+    "on-click": "dunstctl set-paused toggle",
+    "restart-interval": 1,
+}
+```
+`~/.config/waybar/scripts/dunst.sh`
+```bash
+#!/bin/bash
+
+COUNT=$(dunstctl count waiting)
+ENABLED=
+DISABLED=
+if [ $COUNT != 0 ]; then DISABLED=" $COUNT"; fi
+if dunstctl is-paused | grep -q "false" ; then echo $ENABLED; else echo $DISABLED; fi
+```
+
 ##### Spotify:
 ```jsonc
 "custom/spotify": {

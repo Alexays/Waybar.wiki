@@ -153,7 +153,6 @@ tooltip label {
 
 #mode, #clock, #battery {
     padding: 0 10px;
-    margin: 0 5px;
 }
 
 #mode {

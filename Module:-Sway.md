@@ -191,9 +191,18 @@ Addressed by `sway/language`
 ```jsonc
 "sway/language": {
     "format": "{}",
-    "max-length": 50
+}
+
+"sway/language": {
+    "format": "{short} {variant}",
 }
 ```
+
+| string       | replacement |
+| ------------ | ---- |
+| `short`      | Short name of layout (e.g. "en"). Equals to {}. |
+| `long`       | Long name of layout (e.g. "English (Dvorak)"). |
+| `variant`    | Variant of layout (e.g. "Dvorak"). |
 
 #### Style:
 - `#language`

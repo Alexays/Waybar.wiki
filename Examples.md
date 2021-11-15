@@ -123,6 +123,5 @@ Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/t
 Based on Nord colors, trying to achieve a [simple interface with easy access](https://github.com/Pipshag/dotfiles_nord). Includes script to show current CPU governor as an icon and another to monitor GPU and display GPU information.
 
 ## tim3dman's waybar
-![](https://x0.at/3qY8.png)
-![](https://x0.at/GzMH.png)
+![](https://github.com/tim3dman/.dotfiles/blob/main/Screenshots/screenshot_2021-11-15_22-25-02_641878534.png?raw=true)
 [waybar config, style.css and color.css](https://github.com/tim3dman/.dotfiles/tree/main/.config/waybar)

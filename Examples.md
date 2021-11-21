@@ -126,3 +126,8 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 
 [![](https://github.com/tim3dman/.dotfiles/blob/main/Screenshots/screenshot_2021-11-15_22-25-02_641878534.png)](https://github.com/tim3dman/.dotfiles/blob/main/Screenshots/screenshot_2021-11-15_22-25-02_641878534.png)
 [waybar config, style.css and color.css](https://github.com/tim3dman/.dotfiles/tree/main/.config/waybar)
+
+## chaibronz' waybar config [dwm style w/ sway theme]
+
+![](https://github.com/chaibronz/waybar_conf/blob/main/waybar_swaydwm.png)
+[Config](https://github.com/chaibronz/waybar_conf/blob/main/config_sway)  [Style](https://github.com/chaibronz/waybar_conf/blob/main/style_sway.css)

@@ -130,5 +130,5 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ## chaibronz' waybar config 
 
 ![](https://github.com/chaibronz/waybar_conf/blob/main/waybar_swaydwm.png)
-dwm bar style w/ sway colors
+<a dwm style bar w/ sway colors /a>
 [waybar config and style](https://github.com/chaibronz/waybar_conf)  

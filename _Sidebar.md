@@ -23,4 +23,5 @@
     - [Temperature](./Module:-Temperature)
     - [Tray](./Module:-Tray)
     - [Taskbar](./Module:-Taskbar)
+    - [Workspaces](./Module:-Workspaces)
 - [Writing Modules](./Writing-Modules)

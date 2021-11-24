@@ -1,6 +1,6 @@
 The `workspaces` module displays the currently used workspaces in wayland compositor.
 
-Note! It is require compositor to implement `ext_workspace_unstable_v1` wayland protocol.
+Note! It is require compositor to implement `ext_workspace_unstable_v1` wayland protocol (which is not merged yet).
 
 # Config
 | option | typeof | default | description |

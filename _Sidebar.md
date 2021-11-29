@@ -12,6 +12,7 @@
     - [Custom](./Module:-Custom)
     - [Disk](./Module:-Disk)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
+    - [Keyboard State](./Module:-Keyboard-State)
     - [Language](./Module:-Language)
     - [Memory](./Module:-Memory)
     - [MPD](./Module:-MPD)

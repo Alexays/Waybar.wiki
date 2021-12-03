@@ -132,3 +132,13 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ![](https://github.com/chaibronz/waybar_conf/blob/main/waybar_swaydwm.png)
 <a> dwm style bar w/ sway colors </a> <br>
 [config and style](https://github.com/chaibronz/waybar_conf)  
+
+## DN-debug's waybar config
+<a> used in Peux OS Sway </a> <br>
+![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/swayPost.png)
+
+
+<a> used in Peux OS Wayfire </a> <br>
+![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/wayfire_easyL.png)
+
+[config and style](https://github.com/DN-debug/waybar-examples) 

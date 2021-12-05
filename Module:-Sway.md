@@ -58,6 +58,7 @@ Addressed by `sway/window`
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
 | `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
+| `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
 
 #### Rewrite Rules:
 

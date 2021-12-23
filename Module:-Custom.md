@@ -70,11 +70,15 @@ if dunstctl is-paused | grep -q "false" ; then echo $ENABLED; else echo $DISABLE
 ##### Spotify:
 ```jsonc
 "custom/spotify": {
-    "format": " {}",
+    "format": "{icon} {}",
     "escape": true,
     "return-type": "json",
     "max-length": 40,
     "interval": 30, // Remove this if your script is endless and write in loop
+    "on-click": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.PlayPause",
+    "on-click-right": "killall spotify",
+    "on-scroll-up" : "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next",
+    "on-scroll-down" : "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Previous",
     "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null", // Script in resources/custom_modules folder
     "exec-if": "pgrep spotify"
 }

@@ -66,6 +66,22 @@ DISABLED=
 if [ $COUNT != 0 ]; then DISABLED=" $COUNT"; fi
 if dunstctl is-paused | grep -q "false" ; then echo $ENABLED; else echo $DISABLED; fi
 ```
+##### Generic MediaPlayer:
+Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
+```jsonc
+"custom/media": {
+    "format": "{icon} {}",
+    "escape": true,
+    "return-type": "json",
+    "max-length": 40,
+    "on-click": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.PlayPause",
+    "on-click-right": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Stop",
+    "smooth-scrolling-threshold": 10, // This value was tested using a trackpad, it should be lowered if using a mouse.
+    "on-scroll-up": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next",
+    "on-scroll-down": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Previous",
+    "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null", // Script in resources/custom_modules folder
+}
+```
 
 ##### Spotify:
 ```jsonc

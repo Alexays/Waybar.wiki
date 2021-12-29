@@ -74,11 +74,11 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "escape": true,
     "return-type": "json",
     "max-length": 40,
-    "on-click": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.PlayPause",
-    "on-click-right": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Stop",
+    "on-click": "playerctl play-pause",
+    "on-click-right": "playerctl stop",
     "smooth-scrolling-threshold": 10, // This value was tested using a trackpad, it should be lowered if using a mouse.
-    "on-scroll-up": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next",
-    "on-scroll-down": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.playerctld /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Previous",
+    "on-scroll-up": "playerctl next",
+    "on-scroll-down": "playerctl previous",
     "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null", // Script in resources/custom_modules folder
 }
 ```
@@ -91,11 +91,11 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "return-type": "json",
     "max-length": 40,
     "interval": 30, // Remove this if your script is endless and write in loop
-    "on-click": "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.PlayPause",
+    "on-click": "playerctl -p spotify play-pause",
     "on-click-right": "killall spotify",
     "smooth-scrolling-threshold": 10, // This value was tested using a trackpad, it should be lowered if using a mouse.
-    "on-scroll-up" : "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next",
-    "on-scroll-down" : "exec dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Previous",
+    "on-scroll-up" : "playerctl -p spotify next",
+    "on-scroll-down" : "playerctl -p spotify previous",
     "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null", // Script in resources/custom_modules folder
     "exec-if": "pgrep spotify"
 }

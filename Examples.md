@@ -141,4 +141,7 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 <a> used in Peux OS Wayfire </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/wayfire_easyL.png)
 
+<a> used in Peux OS River </a> <br>
+![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/postRiver.png)
+
 [config and style](https://github.com/DN-debug/waybar-examples) 

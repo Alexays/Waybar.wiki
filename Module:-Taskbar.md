@@ -14,6 +14,8 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 | `on-click-middle` | string | | The action which should be triggered when clicking on the applications button in the taskbar with the middle mouse button. |
 | `on-click-right` | string | | The action which should be triggered when clicking on the applications button in the taskbar with the right mouse button. |
 | `on-update` | string | | Command to execute when the module is updated. |
+| `ignore-list` | array[string] | | List of app_id/titles to be invisible. |
+| `app_ids-mapping` | object | | Dictionary of app_id to be replaced with. |
 
 ## Format replacements:
 | string | replacement |

@@ -21,7 +21,7 @@ Addressed by `clock`
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | true       | Option to enable tooltip on hover
-| `tooltip-format` | string  | `<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>` | Tooltip on hover
+| `tooltip-format` | string  | same as format | Tooltip on hover
 
 For valid format options have a look [here](http://www.cplusplus.com/reference/ctime/strftime/).
 

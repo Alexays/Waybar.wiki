@@ -22,7 +22,8 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 |--------|-------------|
 | `{icon}` | The icon of the application. |
 | `{title}` | The title of the application. |
-| `{app_id}` | The `app_id` (== application name) of the application. |
+| `{name}` | The name of the application. |
+| `{app_id}` | The `app_id` of the application. |
 | `{state}` | The state (minimized, maximized, active, fullscreen) of the application. |
 | `{short_state}` | The state represented as one character (minimized == m, maximized == M, active == A, fullscreen == F) of the application. |
 

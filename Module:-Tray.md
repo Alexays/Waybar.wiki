@@ -12,6 +12,7 @@ Addressed by `tray`
 | `show-passive-items`         | bool    | false   | Defines visibility of the tray icons with `Passive` status. |
 | `smooth-scrolling-threshold` | double  |         | Threshold to be used when scrolling. |
 | `spacing`   | integer |         | Defines the spacing between the tray icons. |
+| `reverse-direction`   | bool | false   | Defines if new app icons should be added in a reverse order. |
 
 #### Example:
 

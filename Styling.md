@@ -211,4 +211,4 @@ window#waybar {
 
 For a more complete example, see [this Waybar config](https://git.sr.ht/~troels/dotfiles/tree/master/.config/waybar/style.css).
 
-For a list of valid Gtk theme variables, check out [Gnome's stylesheet on Gitlab](https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-22/gtk/theme/Adwaita/_colors-public.scss).
+For a list of valid Gtk theme variables, check out [Gnome's stylesheet on Gitlab](https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss).

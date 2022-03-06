@@ -59,6 +59,7 @@ Addressed by `sway/window`
 | `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
 | `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
 | `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
+| `icon`           | bool    | `true`  | Option to disable application icon. |
 
 #### Rewrite Rules:
 

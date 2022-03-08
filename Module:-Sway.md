@@ -182,29 +182,4 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 - `#workspaces button#sway-workspace-${name}`  
 
 ## Language
-
-The `language` module displays the keyboard layout in [sway](https://swaywm.org/).
-
-### Config
-
-Addressed by `sway/language`
-
-#### Example:
-```jsonc
-"sway/language": {
-    "format": "{}",
-}
-
-"sway/language": {
-    "format": "{short} {variant}",
-}
-```
-
-| string       | replacement |
-| ------------ | ---- |
-| `short`      | Short name of layout (e.g. "en"). Equals to {}. |
-| `long`       | Long name of layout (e.g. "English (Dvorak)"). |
-| `variant`    | Variant of layout (e.g. "Dvorak"). |
-
-#### Style:
-- `#language`
+[sway/language](https://github.com/Alexays/Waybar/wiki/Module:-Language)

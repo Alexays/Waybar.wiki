@@ -14,13 +14,6 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 [Config, Style and Modules](https://github.com/Robinhuett/dotfiles/tree/master/.config/waybar)
 
-## Krathalan's configuration:
-
-<a href="https://gitlab.com/krathalan/waybar-modules/raw/3a652315f537ac957c37f08e55b5184da2b36cbd/mywaybar.jpg"><img src="https://gitlab.com/krathalan/waybar-modules/raw/3a652315f537ac957c37f08e55b5184da2b36cbd/mywaybar.jpg" title="source: gitlab.com" /></a>
-
-[Config and style](https://gitlab.com/snippets/1880686), as well as [custom VPN and battery modules](https://gitlab.com/krathalan/waybar-modules)
-
-
 ## genofire's configuration:
 
 ![Screenshot](https://user-images.githubusercontent.com/6905586/66072105-ae8cfe00-e554-11e9-92fc-cef8e2c40842.png)
@@ -89,12 +82,6 @@ Based on robertjk's configuration, supports multiple colorschemes via @define-co
 [Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)
 
 <a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>
-
-## wtl's configuration:
-
-<a href="https://i.imgur.com/Ryga5cf.png"><img src="https://i.imgur.com/Ryga5cf.png" /></a>
-
-[Configuration and style](https://git.sr.ht/~wtl/lib/tree/master/item/cfg/waybar)
 
 ## Joe's configuration:
 

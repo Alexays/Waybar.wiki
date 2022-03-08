@@ -23,6 +23,7 @@ The `sway/language` module displays the current keyboard layout in Sway.
 ```jsonc
 "sway/language": {
     "format": "{}",
+    "on-click": "swaymsg input type:keyboard xkb_switch_layout next",
 },
 
 "sway/language": {

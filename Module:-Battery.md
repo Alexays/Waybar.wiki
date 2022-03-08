@@ -8,7 +8,7 @@ Addressed by `battery`
 | ---------------- | ------- | ------------- | ----------- |
 | `bat`            | string  |               | The battery to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
 | `adapter`        | string  |               | The adapter to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
-| `design-capacity` | bool    | `true`       | Option to enable the use of the design capacity instead of the actual maximal capacity. Thus, even full, the battery may be at less than 100%. |
+| `design-capacity` | bool    | `false`       | Option to enable the use of the design capacity instead of the actual maximal capacity. Thus, even full, the battery may be at less than 100%. |
 | `full-at`        | integer  |               | Define the max percentage of the battery, useful for an old battery, e.g. 96 |
 | `interval`       | integer | 60            | The interval in which the information gets polled. |
 | `states`         | array   |               | A number of battery states which get activated on certain capacity levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |

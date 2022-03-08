@@ -3,6 +3,9 @@ The `sway/language` module displays the current keyboard layout in Sway.
 | option | typeof | default | description |
 |--------|:------:|:-------:|-------------|
 | `format` | string | `{}` | The format, how layout should be displayed. |
+| `on-click`       | string  |         | Command to execute when clicked on the module. |
+| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
+| `on-click-right` | string  |         | Command to execute when you right clicked on the module. |
 | `tooltip-format` | string | `{}` | The format, how layout should be displayed in tooltip. |
 | `tooltip` | bool | `true` | Option to disable tooltip on hovever. |
 

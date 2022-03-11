@@ -65,9 +65,7 @@ First, ensure you have the `otf-font-awesome` package installed. These are free 
 
 You can use Waybar by defining in your Sway config file:
 ```
-bar {
-    swaybar_command waybar
-}
+bar swaybar_command waybar
 ```
 
 or at the end of your sway config file

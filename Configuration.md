@@ -45,6 +45,17 @@ e.g.
 ```jsonc
 "format": "<span style=\"italic\">{}</span>"
 ```
+If you use a unicode in module format you can face with the case when waybar displays information in the wrong direction. It's a unicode specification. Some of the ligatures can have "right-to-left" associated directional property. See [Bidi algorithm basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics).
+```jsonc
+"format": {icon} {capacity}%",
+"format-icons": ["ﱉ","ﱊ","ﱌ","ﱍ","ﱋ"]
+```
+It can be handled by the using special attributes. In the example {icon} is wrapped by the left-to-right property.
+```jsonc
+"format": "&#x202b;{icon}&#x202c; {capacity}%",
+"format-icons": ["ﱉ","ﱊ","ﱌ","ﱍ","ﱋ"]
+```
+
 
 ## Multiple instances of a module
 

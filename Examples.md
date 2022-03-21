@@ -121,14 +121,20 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 [config and style](https://github.com/chaibronz/waybar_conf)  
 
 ## DN-debug's waybar config
-<a> used in Peux OS Sway </a> <br>
+<a> used in Peux OS Sway: </a> <br>
+
+<a> design1 </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/swayPost.png)
 
+<a> design2 </a> <br>
+![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/sway2.png)
 
-<a> used in Peux OS Wayfire </a> <br>
+
+<a> used in Peux OS Wayfire: </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/wayfire_easyL.png)
 
-<a> used in Peux OS River </a> <br>
+
+<a> used in Peux OS River: </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/postRiver.png)
 
 [config and style](https://github.com/DN-debug/waybar-examples) 

@@ -58,5 +58,6 @@ Additional to workspace name matching, the following `format-icons` can be set.
 - *#workspaces*
 - *#workspaces button*
 - *#workspaces button.focused*
+- *#workspaces button.visible*
 - *#workspaces button.urgent*
 - *#workspaces button.hidden*

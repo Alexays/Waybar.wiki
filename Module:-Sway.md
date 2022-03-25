@@ -88,6 +88,7 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
 
 - `#window`
 - `window#waybar.empty` When no windows is in the workspace
+- `#waybar.empty #window` When no active windows is in the workspace
 - `window#waybar.solo` When one window is in the workspace
 - `window#waybar.<app_id>` Where `app_id` is the app_id or `instance` name like (`chromium`) of the only window in the workspace 
 

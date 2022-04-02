@@ -137,4 +137,9 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 <a> used in Peux OS River: </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/postRiver.png)
 
-[config and style](https://github.com/DN-debug/waybar-examples) 
+[config and style](https://github.com/DN-debug/waybar-examples)
+
+## theCode-Breaker's configuration
+![](https://raw.githubusercontent.com/theCode-Breaker/riverwm/main/screenshots/waybar.png)
+
+[Config and Style](https://github.com/theCode-Breaker/riverwm/tree/main/waybar/river)

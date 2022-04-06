@@ -38,6 +38,29 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `id`      | string|  | `bar_id` for the Sway IPC. Use this if you need to override the value passed with the `-b bar_id` commandline argument for the specific bar instance. |
 | `include` | array |  | Paths to additional configuration files.<br/>Each file can contain a single object with any of the bar configuration options. In case of duplicate options, the first defined value takes precedence, i.e. including file -> first included file -> etc. Nested includes are permitted, but make sure to avoid circular imports.<br/>For a multi-bar config, the `include` directive affects only current bar configuration object. |
 
+## Module Config
+It's suggested do not mix config for the same mouse button.
+For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When triple click is triggered module will execute commands for `on-click`, `on-double-click`, `on-triple-click` sequentially because of Gdk provide such events. 
+
+| option           | typeof  | default      | description |
+| ---------------- | ------- | -------------| ----------- |
+|`on-click` |string | | Command to execute when you click on the module|
+|`on-double-click` |string | | Command to execute when you double click on the module|
+|`on-triple-click` |string | | Command to execute when you triple click on the module|
+|`on-click-middle` |string | | Command to execute when you middle clicked on the module using mousewheel|
+|`on-double-click-middle` |string | | Command to execute when you middle double click on the module using mousewheel|
+|`on-triple-click-middle` |string | | Command to execute when you middle triple click on the module using mousewheel|
+|`on-click-right` |string | | Command to execute when you right click on the module|
+|`on-double-click-right` |string | | Command to execute when you double right click on the module|
+|`on-triple-click-right` |string | | Command to execute when you triple right click on the module|
+|`on-click-backward` |string | | Command to execute when you click on the module using mouse backward button|
+|`on-double-click-backward` |string | | Command to execute when you double click on the module using mouse backward button|
+|`on-triple-click-backward` |string | | Command to execute when you triple click on the module using mouse backward button|
+|`on-click-forward` |string | | Command to execute when you click on the module using mouse forward button|
+|`on-double-click-forward` |string | | Command to execute when you double click on the module using mouse forward button|
+|`on-triple-click-forward` |string | | Command to execute when you triple click on the module using mouse forward button|
+
+
 ## Module format
 
 You can use [PangoMarkupFormat](https://developer.gnome.org/pango/stable/pango-Markup.html).

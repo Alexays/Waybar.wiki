@@ -51,6 +51,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
     "urgent": "",
     "active": "",
     "default": ""
+  }
 }
 ```
 # Style

@@ -3,7 +3,7 @@
 - [How can I generate a debug build?](#how-can-i-generate-a-debug-build)
 - [The icons from the default configuration aren't rendered](#the-icons-from-the-default-configuration-arent-rendered)
 - [How do I display text?](#how-do-i-display-text)
-- [How can I prevent modules from changing size?](#how-can-i-prevent-modules-from-changing-size)
+- [How can I prevent modules from changing size?](#how-can-i-prevent-modules-from-changing-size-aka-fixed-width-modules-and-monospace-fonts)
 - [How to use with Sway?](#how-to-use-with-sway)
 - [How can I temporarily hide the bars?](#how-can-I-temporarily-hide-the-bars)
 - [How can I reload the configuration without restarting waybar?](#how-can-I-reload-the-configuration-without-restarting-waybar)

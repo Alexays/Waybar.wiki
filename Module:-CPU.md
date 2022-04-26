@@ -24,18 +24,28 @@ Addressed by `cpu`
 | string             | replacement |
 | ------------------ | ----------- |
 | `{load}`         | Current cpu load. |
-| `{usage}`         | Current cpu usage. |
+| `{usage}`         | Current cpu usage (% view). |
+| `{usageN}`         | _Nth_ cpu core usage (% view). |
+| `{icon}`         | Current cpu usage (icon view). |
+| `{iconN}`         | _Nth_ cpu core usage (icon view). |
 | `{avg_frequency}`         | Current cpu average frequency (based on all cores) in GHz. |
 | `{max_frequency}`         | Current cpu max frequency (based on the core with the highest frequency) in GHz. |
 | `{min_frequency}`         | Current cpu min frequency (based on the core with the lowest frequency) in GHz. |
 
-#### Example:
+#### Examples:
 ```jsonc
 "cpu": {
     "interval": 10,
     "format": "{}% ",
     "max-length": 10
 }
+```
+
+```jsonc
+"cpu": {
+     "format": "{icon0} {icon1} {icon2} {icon3} {icon4} {icon5} {icon6} {icon7}",
+     "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+},
 ```
 
 ### Style

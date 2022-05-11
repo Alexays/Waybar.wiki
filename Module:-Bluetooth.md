@@ -46,6 +46,22 @@ Addressed by `bluetooth`
 | `{device_alias}` | Alias of the displayed device. |
 | `{device_enumerate}` | Show a list of all connected devices, each on a seperate line. Define the format of each device with the `tooltip-format-enumerate-connected` and/or `tooltip-format-enumerate-connected-battery` config options. Can only be used in the tooltip related format options. |
 
+#### Experimental battery percentage feature:
+At the time of writing, the experimental features of BlueZ need to be turned on, for the battery percentage options listed below to work.
+
+##### Experimental format replacements
+| string                | replacement |
+| ----------------------| ----------- |
+| `{device_battery_percentage}` | Battery percentage of the displayed device if available. Use only in the config options defined below. |
+
+##### Experimental configuration
+
+| option            | typeof  | default             | description |
+| ----------------- | ------- | ------------------- | ----------- |
+| `format-connected-battery` | string |    | This format is used when the displayed device provides its battery percentage. |
+| `tooltip-format-connected-battery` | string |    | This format is used when the displayed device provides its battery percentage. |
+| `tooltip-format-enumerate-connected-battery` | string |    | This format is used to define how each connected device with a battery should be displayed within the `device_enumerate` format replacement option. When this config option is not defined, it will fall back on the `tooltip-format-enumerate-connected` config option. |
+
 
 #### Examples:
 

@@ -1,12 +1,32 @@
+The `bluetooth` module displays information about a bluetooth controller and its connections.
+
 ### Config
 
-Addressed by `upower`
+Addressed by `bluetooth`
 
 | option            | typeof  | default             | description |
 | ----------------- | ------- | ------------------- | ----------- |
-| `controller`      | string  | -                   | Use the controller with the defined alias. Otherwise a random controller is used. Recommended to define when there is more than 1 controller available to the system. |
+| `controller`      | string  |                    | Use the controller with the defined alias. Otherwise a random controller is used. Recommended to define when there is more than 1 controller available to the system. |
+| `format-device-preference`      | array  |                    | A ranking of bluetooth devices, addressed by their alias. The order is from `first displayed` to `last displayed`. If this config option is not defined or none of the devices in the list are connected, it will fall back to showing the last connected device. |
+| `format`      | string  | ` {status}`                   | The format, how information should be displayed. This format is used when other formats aren't specified. |
+| `format-disabled`      | string  |                    | This format is used when the displayed controller is disabled. |
+| `format-off`      | string  |                    | This format is used when the displayed controller is turned off. |
+| `format-on`      | string  |                    | This format is used when the displayed controller is turned on with no devices connected. |
+| `format-connected`      | string  |                    | This format is used when the displayed controller is connected to at least 1 device. |
+| `rotate`      | integer  |                    | Positive value to rotate the text label. |
 | ``      |   | -                   | . |
 | ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+| ``      |   | -                   | . |
+
 
 
 #### Format replacements:

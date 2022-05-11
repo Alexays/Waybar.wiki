@@ -7,6 +7,7 @@
 - Modules:
     - [Backlight](./Module:-Backlight)
     - [Battery](./Module:-Battery)
+    - [Bluetooth](./Module:-Bluetooth)
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)

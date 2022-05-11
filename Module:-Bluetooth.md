@@ -6,35 +6,46 @@ Addressed by `bluetooth`
 
 | option            | typeof  | default             | description |
 | ----------------- | ------- | ------------------- | ----------- |
-| `controller`      | string  |                    | Use the controller with the defined alias. Otherwise a random controller is used. Recommended to define when there is more than 1 controller available to the system. |
-| `format-device-preference`      | array  |                    | A ranking of bluetooth devices, addressed by their alias. The order is from `first displayed` to `last displayed`. If this config option is not defined or none of the devices in the list are connected, it will fall back to showing the last connected device. |
-| `format`      | string  | ` {status}`                   | The format, how information should be displayed. This format is used when other formats aren't specified. |
-| `format-disabled`      | string  |                    | This format is used when the displayed controller is disabled. |
-| `format-off`      | string  |                    | This format is used when the displayed controller is turned off. |
-| `format-on`      | string  |                    | This format is used when the displayed controller is turned on with no devices connected. |
-| `format-connected`      | string  |                    | This format is used when the displayed controller is connected to at least 1 device. |
-| `rotate`      | integer  |                    | Positive value to rotate the text label. |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-| ``      |   | -                   | . |
-
+| `controller` | string |    | Use the controller with the defined alias. Otherwise a random controller is used. Recommended to define when there is more than 1 controller available to the system. |
+| `format-device-preference` | array |    | A ranking of bluetooth devices, addressed by their alias. The order is from `first displayed` to `last displayed`. If this config option is not defined or none of the devices in the list are connected, it will fall back to showing the last connected device. |
+| `format` | string | ` {status}` | The format, how information should be displayed. This format is used when other formats aren't specified.
+| `format-disabled` | string |    | This format is used when the displayed controller is disabled. |
+| `format-off` | string |    | This format is used when the displayed controller is turned off. |
+| `format-on` | string |    | This format is used when the displayed controller is turned on with no devices connected. |
+| `format-connected` | string |    | This format is used when the displayed controller is connected to at least 1 device. |
+| `rotate` | integer |    | Positive value to rotate the text label. |
+| `max-length` | integer |    | The maximum length in character the module should display. |
+| `min-length` | integer |    | The minimum length in characters the module should take up. |
+| `align` | float |    | The alignment of the text, where 0 is left-aligned and 1 is right-aligned. If the module is rotated, it will follow the flow of the text. |
+| `on-click` | string |    | Command to execute when clicked on the module. |
+| `on-click-middle` | string |    | Command to execute when middle-clicked on the module using mousewheel. |
+| `on-click-right` | string |    | Command to execute when you right clicked on the module. |
+| `on-scroll-up` | string |    | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string |    | Command to execute when scrolling down on the module. |
+| `smooth-scrolling-threshold` | double |    | Threshold to be used when scrolling. |
+| `tooltip` | bool | `true` | Option to disable tooltip on hover. |
+| `tooltip-format` | string |    | The format, how information should be displayed in the tooltip. This format is used when other formats aren't specified. |
+| `tooltip-format-disabled` | string |    | This format is used when the displayed controller is disabled. |
+| `tooltip-format-off` | string |    | This format is used when the displayed controller is turned off. |
+| `tooltip-format-on` | string |    | This format is used when the displayed controller is turned on with no devices connected. |
+| `tooltip-format-connected` | string |    | This format is used when the displayed controller is connected to at least 1 device. |
+| `tooltip-format-enumerate-connected` | string |    | This format is used to define how each connected device should be displayed within the `device_enumerate` format replacement in the tooltip menu. |
 
 
 #### Format replacements:
 
 | string                | replacement |
 | ----------------------| ----------- |
-| `{status}`        | . |
-| `{status}`        | . |
+| `{status}` | Status of the bluetooth device. |
+| `{num_connections}` | Number of connections the displayed controller has. |
+| `{controller_address}` | Address of the displayed controller. |
+| `{controller_address_type}` | Address type of the displayed controller. |
+| `{controller_alias}` | Alias of the displayed controller. |
+| `{device_address}` | Address of the displayed device. |
+| `{device_address_type}` | Address type of the displayed device. |
+| `{device_alias}` | Alias of the displayed device. |
+| `{device_enumerate}` | Show a list of all connected devices, each on a seperate line. Define the format of each device with the `tooltip-format-enumerate-connected` and/or `tooltip-format-enumerate-connected-battery` config options. Can only be used in the tooltip related format options. |
+
 
 #### Examples:
 

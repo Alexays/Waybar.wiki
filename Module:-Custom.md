@@ -252,6 +252,29 @@ A simpler version, that only shows the number of windows when there is at least 
 }
 ```
 
+##### Sway output scaling toggle
+
+```jsonc
+"custom/output-scale": {
+    "format": "{icon} {}",
+    "return-type": "json",
+    "format-icons": { // These are FontAwesome 4 icons. Update them as needed.
+        "scale": " \uf0b2",
+        "noscale": "\uf066"
+    },
+    "exec-on-event": true,
+    "interval": "once",
+    "exec": "( swaymsg -r -t get_outputs | jq '.[0].scale' | xargs test 1 == ) && echo '{\"alt\": \"noscale\"}' || echo '{\"alt\":\"scale\"}'",
+    "exec-if": "sleep 0.1", // Give enough time for `sway output` command changes to propagate so we can read them in the next `exec`
+    "on-click": "( swaymsg -r -t get_outputs | jq '.[0].scale' | xargs test 1 = ) && swaymsg output DP-1 scale 1.4 || swaymsg output DP-1 scale 1"
+}
+```
+
+1. Change the desired scaling parameter in `on-click` configuration.
+2. Update the correct output from `DP-1` to the one you have.
+3. Change the index `[0]` in `exec` and `on-click` if you have more than one output, and need to adjust non-zero output.
+
+
 ##### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))

@@ -12,6 +12,7 @@
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)
     - [Disk](./Module:-Disk)
+    - [Gamemode](./Module:-Gamemode)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Keyboard State](./Module:-Keyboard-State)
     - [Language](./Module:-Language)

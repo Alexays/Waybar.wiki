@@ -7,7 +7,7 @@ Addressed by `clock`
 | option           | typeof  | default    | description |
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
-| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See [the date library's formatting page](https://howardhinnant.github.io/date/date.html#to_stream_formatting) for details. |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options below. |
 | `today-format`   | string  | `<b><u>{}</u></b>` | The formatting of today's date in the {calendar} |
 | `format-calendar`| string  |            | The format, how the {calendar} should be displayed |
 | `format-calendar-weekdays`| string |    | The format, how the weekdays(SU-SA) in {calendar} should be displayed |
@@ -27,7 +27,7 @@ Addressed by `clock`
 | `tooltip`        | bool    | true       | Option to enable tooltip on hover
 | `tooltip-format` | string  | same as format | Tooltip on hover
 
-For valid format options have a look [here](http://www.cplusplus.com/reference/ctime/strftime/).
+For valid format options have a look [here](https://fmt.dev/latest/syntax.html#chrono-specs).
 
 #### Example:
 1. General

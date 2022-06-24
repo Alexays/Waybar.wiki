@@ -1,5 +1,7 @@
 ### Config
 
+Module for [FeralInteractive/gamemode](https://github.com/FeralInteractive/gamemode).
+
 Addressed by `gamemode`
 
 | option             | typeof  | default                  | description |

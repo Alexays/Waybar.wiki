@@ -20,6 +20,22 @@ Addressed by `keyboard-state`
 | `{name}` | Caps, Num, or Scroll.               |
 | `{icon}` | Icon, as defined in `format-icons`. |
 
+### Name replacements example
+```
+"keyboard-state": {
+    "numlock": true,
+    "capslock": true,
+    "format": {
+        "numlock": "N {icon}",
+        "capslock": "C {icon}"                                                                                                                                                       
+    },
+    "format-icons": {
+        "locked": "",
+        "unlocked": ""
+    }
+}
+```
+
 ### Icons
 The following format-icons can be set.
 | string   | note                                                                     |

@@ -47,6 +47,7 @@ Addressed by `mpd`
 | `{albumArtist}`    | The artist of the current album |
 | `{album}`          | The album of the current song |
 | `{title}`          | The title of the current song |
+| `{filename}`       | The filename of the current song (with extension) |
 | `{date}`           | The date of the current song |
 | `{volume}`         | The current volume in percent |
 | `{elapsedTime}`    | The current position of the current song. To format as a date/time (see example configuration) |

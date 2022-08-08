@@ -143,3 +143,8 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ![](https://raw.githubusercontent.com/theCode-Breaker/riverwm/main/screenshots/waybar.png)
 
 [Config and Style](https://github.com/theCode-Breaker/riverwm/tree/main/waybar/river)
+
+## lgaboury's configuration
+![2022-08-08T18:26:52,227829187-05:00](https://user-images.githubusercontent.com/50297059/183531572-cc998bc9-52cc-4842-879b-16488b853b41.png)
+
+[Install script and configuration](https://github.com/lgaboury/Sway-Waybar-Install-Script)

@@ -50,8 +50,7 @@ Addressed by `hyprland/language`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
-| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins 
-with "AT Translated set..."
+| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "AT Translated set..."
 | `format-<lang>`  | string  |         | Provide an alternative name to display per language where <lang> is the language of your choosing. Can be passed multiple times with multiple languages as shown by the example below.| 
 
 #### Example:

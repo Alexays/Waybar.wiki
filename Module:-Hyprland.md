@@ -41,7 +41,7 @@ Addressed by `hyprland/window`
 
 ## Language
 
-The `language` module displays the currently selected language for [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
+The `language` module displays the currently selected keyboard language (layout) for [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
 
 ### Configuration
 

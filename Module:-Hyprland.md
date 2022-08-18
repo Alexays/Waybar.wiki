@@ -1,20 +1,19 @@
 - [Window](#window)
+- [Language](#language)
 
 ***
 
 ## Window
 
-The window module displays the title of the currently focused window of [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
+The `window` module displays the title of the currently focused window of [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
 
 ### Configuration
 
 Addressed by `hyprland/window`
 
-
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
-
 
 #### Example:
 
@@ -30,8 +29,46 @@ Addressed by `hyprland/window`
 
 #### Example:
 
-```
+```css
 #window {
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+```
+
+*** 
+
+## Language
+
+The `language` module displays the currently selected language for [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
+
+### Configuration
+
+Addressed by `hyprland/language`
+
+| option           | typeof  | default | description |
+| ---------------- | ------- | ------- | ----------- |
+| `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
+| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "AT Translated set..."
+
+#### Example:
+
+```json
+"hyprland/language": {
+    "format": "Lang: {}"
+    "keyboard-name": "AT Translated Set 2 keyboard"
+}
+```
+
+### Style
+
+- *#language*
+
+#### Example:
+
+```css
+#language {
     border-radius: 20px;
     padding-left: 10px;
     padding-right: 10px;

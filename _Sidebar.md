@@ -13,6 +13,7 @@
     - [Custom](./Module:-Custom)
     - [Disk](./Module:-Disk)
     - [Gamemode](./Module:-Gamemode)
+    - [Hyprland](./Module:-Hyprland
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Keyboard State](./Module:-Keyboard-State)
     - [Language](./Module:-Language)

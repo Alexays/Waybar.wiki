@@ -82,7 +82,7 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
 #### Example:
 ```jsonc
 "sway/window": {
-    "format": "{}",
+    "format": "{title}",
     "max-length": 50,
     "rewrite": {
        "(.*) - Mozilla Firefox": "🌎 $1",

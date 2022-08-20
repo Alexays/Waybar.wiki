@@ -48,7 +48,7 @@ Addressed by `sway/window`
 
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
-| `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `format`         | string  | `{title}`    | The format, how information should be displayed. |
 | `rotate`         | integer | 	       | Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
@@ -60,6 +60,14 @@ Addressed by `sway/window`
 | `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
 | `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
 | `icon`           | bool    | `false`  | Option to disable application icon. |
+
+#### Format Replacements:
+
+| string     | replacement                       |
+| ---------- | --------------------------------- |
+| `{title}`  | The title of the focused window.  |
+| `{app_id}` | The app_id of the focused window. |
+| `{shell}`  | The shell of the focused window. It's 'xwayland' when the window is running through xwayland, otherwise it's 'xdg-shell'. |
 
 #### Rewrite Rules:
 

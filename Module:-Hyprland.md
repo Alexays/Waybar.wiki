@@ -57,9 +57,9 @@ Addressed by `hyprland/language`
 
 ```json
 "hyprland/language": {
-    "format": "Lang: {}"
-    "format-us": "AMERICA, HELL YEAH!"
-    "format-tr": "As bayrakları"
+    "format": "Lang: {}",
+    "format-us": "AMERICA, HELL YEAH!",
+    "format-tr": "As bayrakları",
     "keyboard-name": "AT Translated Set 2 keyboard"
 }
 ```

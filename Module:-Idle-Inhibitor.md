@@ -17,6 +17,8 @@ Addressed by `idle_inhibitor`
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
+| `tooltip-format-activated` | string | `{status}` | This format is used when the inhibit is activated. |
+| `tooltip-format-deactivated` | string | `{status}` | This format is used when the inhibit is deactivated. |
 | `timeout` | double  | `0`              | Time in minutes to automatically deactivate. |
 
 #### Format replacements:

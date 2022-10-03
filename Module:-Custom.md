@@ -140,6 +140,40 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
 }
 ```
 
+##### Pipewire:
+Uses Wireplumber
+
+`~/.config/waybar/config`
+```jsonc
+"custom/pipewire": {
+    "tooltip": false,
+    "max-length": 6,
+    "signal": 8,
+    "restart-interval": 0,
+    "exec": "$HOME/.config/waybar/scripts/pipewire.sh"
+}
+```
+`~/.config/waybar/scripts/pipewire.sh`
+```bash
+##!/bin/bash
+
+volume=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | \
+    sed 's/Volume: //' | \
+    xargs -I {} $SHELL -c 'printf "%0.0f\n" "{} * 100"')
+
+if [ ! case $volume in *MUTED* ] || [ $volume -ne 0 ]; then 
+    if [[ $volume -gt 50 ]]; then
+        echo " $volume%"
+    elif [[ $volume -gt 25 ]]; then
+        echo " $volume%"
+    elif [[ $volume -gt 0 ]]; then
+        echo " $volume%"
+    fi
+else
+    echo ""
+fi
+```
+
 ##### Pacman
 ```jsonc
 "custom/pacman": {

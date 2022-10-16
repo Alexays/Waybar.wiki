@@ -45,7 +45,14 @@ Addressed by `custom/<name>`
 | `{percentage}` | Percentage which can be set via a json return-type. |
 | `{icon}` | An icon from 'format-icons' according to percentage. |
 
-#### Example:
+### Style
+
+- `#custom-<name>`
+- `#custom-<name>.<class>`
+  - `<class>` can be set by the script. For more information see [`return-type`](#module-custom-config-return-type)
+
+
+#### Examples:
 
 ##### dunst:
 `~/.config/waybar/config`
@@ -313,15 +320,10 @@ A simpler version, that only shows the number of windows when there is at least 
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))
 * [Weather with detailed forecast](https://gist.github.com/bjesus/f8db49e1434433f78e5200dc403d58a3) (using [wttr.in](https://github.com/chubin/wttr.in))
-* [Another Weather module](https://gist.github.com/Surendrajat/ff3876fd2166dd86fb71180f4e9342d7) (using https://weather.com)
+* [Another Weather module](https://gist.github.com/Surendrajat/ff3876fd2166dd86fb71180f4e9342d7) (using [weather.com](https://weather.com))
 * [External screen brightness](https://gist.github.com/nicodebo/297c1e134256ea24abf02a485ce41420) (using [ddcutil](https://github.com/rockowitz/ddcutil))
 * [Reminders](https://gist.github.com/nicodebo/181f5135af9585e6f2c0fd05533b8004) (using [remind](https://www.roaringpenguin.com/wiki/index.php/Remind))
 * [WireGuard](https://github.com/HarHarLinks/wireguard-rofi-waybar) (using NetworkManager/nmcli)
 * [GPU usage monitor](https://www.reddit.com/r/swaywm/comments/ncjpfz/how_to_add_gpu_usage_to_waybar/) (using data from `/sys/class/hwmon/`)
 * [UPower](https://github.com/thuck/supower) (Customizable energy/battery information using UPower dbus (battery, bluetooth, line-power etc))
 
-### Style
-
-- `#custom-<name>`
-- `#custom-<name>.<class>`
-  - `<class>` can be set by the script. For more information see [`return-type`](#module-custom-config-return-type)

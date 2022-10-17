@@ -11,15 +11,17 @@ The `window` module displays the title of the currently focused window of [Hyprl
 
 Addressed by `hyprland/window`
 
-| option           | typeof  | default | description |
-| ---------------- | ------- | ------- | ----------- |
-| `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
+| option             | typeof  | default | description |
+| ------------------ | ------- | ------- | ----------- |
+| `format`           | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
+| `separate-outputs` | bool    | false   | Show the active window of the monitor the bar belongs to, instead of the focused window. |
 
 #### Example:
 
 ```json
 "hyprland/window": {
-    "format": "👉 {}"
+    "format": "👉 {}",
+    "separate-outputs": true
 }
 ```
 

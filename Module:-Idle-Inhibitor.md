@@ -19,6 +19,7 @@ Addressed by `idle_inhibitor`
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 | `tooltip-format-activated` | string | `{status}` | This format is used when the inhibit is activated. |
 | `tooltip-format-deactivated` | string | `{status}` | This format is used when the inhibit is deactivated. |
+| `start-activated` | bool   | `false`       | Whether the inhibit should be activated when starting waybar. |  
 | `timeout` | double  | `0`              | Time in minutes to automatically deactivate. |
 
 #### Format replacements:

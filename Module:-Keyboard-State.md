@@ -6,7 +6,7 @@ You must be a member of the input group to use this module.
 Addressed by `keyboard-state`
 | option         | typeof        | default                                          | description |
 |----------------|---------------|--------------------------------------------------|-------------|
-| `interval`     | integer       | `1`                                              | The interval, in seconds, to poll the keyboard state. |
+| `interval`     | integer       | `1`                                              | Deprecated, this module uses event loop now, the interval has no effect. <br> The interval, in seconds, to poll the keyboard state. |
 | `format`       | string/object | `"{name} {icon}"`                                | The format, how information should be displayed. If a string, the same format is used for all keyboard states. If an object, the fields "numlock", "capslock", and "scrolllock" each specify the format for the corresponding state. Any unspecified states use the default format. |
 | `format-icons` | object        | `{"locked": "locked", "unlocked": "unlocked"}` | Based on the keyboard state, the corresponding icon gets selected. The same set of icons is used for number, caps, and scroll lock, but the icon is selected from the set independently for each. See `icons`. |
 | `numlock`      | bool          | `false`                                        | Display the number lock state. |

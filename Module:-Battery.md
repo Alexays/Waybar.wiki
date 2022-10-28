@@ -56,6 +56,7 @@ The tooltip format can be changed similarly to the label format. The best fittin
 | string       | replacement |
 | ------------ | ----------- |
 | `{capacity}` | Capacity in percentage |
+| `{power}`    | Power draw in watts |
 | `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
 | `{timeTo}`   | Either an estimate of time until full or empty, or "Full", "Plugged" or "Empty" depending on the current battery status |
 

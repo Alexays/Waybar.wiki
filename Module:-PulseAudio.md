@@ -72,7 +72,8 @@ The folowing strings for `format-icons` are supported. If they are found in the 
         "default": ["", ""]
     },
     "scroll-step": 1,
-    "on-click": "pavucontrol"
+    "on-click": "pavucontrol",
+    "ignored-sinks": ["Easy Effects Sink"]
 }
 ```
 

@@ -340,6 +340,19 @@ A simpler version, that only shows the number of windows when there is at least 
 3. Change the index `[0]` in `exec` and `on-click` if you have more than one output, and need to adjust non-zero output.
 
 
+##### Display current Pulseaudio sink and cycle between sinks on click
+
+```jsonc
+"custom/pulseaudio-cycle": {
+    "return-type": "json",
+    "exec-on-event": true,
+    "interval": "5s",
+    "exec": "pactl --format=json list sinks | jq -cM --unbuffered \"map(select(.name == \\\"$(pactl get-default-sink)\\\"))[0].properties | {text:(.\\\"media.name\\\" // .\\\"alsa.name\\\" // .\\\"node.name\\\")}\"",
+    "exec-if": "sleep 0.1", // Give enough time for `pactl get-default-sink` to update
+    "on-click": "pactl --format=json list sinks short | jq -cM --unbuffered \"[.[].name] | .[((index(\\\"$(pactl get-default-sink)\\\")+1)%length)]\" | xargs pactl set-default-sink"
+}
+```
+
 ##### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))

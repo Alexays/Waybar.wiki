@@ -30,4 +30,5 @@
     - [Taskbar](./Module:-Taskbar)
     - [UPower](./Module:-UPower)
     - [Workspaces](./Module:-Workspaces)
+    - [User](./Module:-User)
 - [Writing Modules](./Writing-Modules)

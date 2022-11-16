@@ -12,7 +12,8 @@ Addressed by `user`
 | `height`              | integer | 30                         | Avatar height                                        |
 | `width`               | integer | 30                         | Avatar width                                         |
 | `icon`                | bool    | false                      | Option to enable avatar icon                         |
-
+| `open-on-click`       | bool    | true                       | Option to enable path opening                        |
+| `open-path`           | string  | `$HOME`                    | folder path                                          |
 #### Format replacements:
 
 | string                | replacement                  |

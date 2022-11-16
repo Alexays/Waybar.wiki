@@ -151,3 +151,8 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ![2022-08-08T18:26:52,227829187-05:00](https://user-images.githubusercontent.com/50297059/183531572-cc998bc9-52cc-4842-879b-16488b853b41.png)
 
 [Install script and configuration](https://github.com/lgaboury/Sway-Waybar-Install-Script)
+
+## archttila's configuration:
+![scrn-2022-11-16-08-51-53](https://user-images.githubusercontent.com/1567493/202119932-8b60f74d-9fb6-483a-97ce-5e520099cd76.png)
+
+[Config](https://github.com/hajosattila/dotfiles/blob/main/config) and [Styles](https://github.com/hajosattila/dotfiles/blob/main/style.css). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)

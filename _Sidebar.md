@@ -29,6 +29,7 @@
     - [Tray](./Module:-Tray)
     - [Taskbar](./Module:-Taskbar)
     - [UPower](./Module:-UPower)
+    - [WirePlumber](./Module:-WirePlumber)
     - [Workspaces](./Module:-Workspaces)
     - [User](./Module:-User)
 - [Writing Modules](./Writing-Modules)

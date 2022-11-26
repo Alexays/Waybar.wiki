@@ -33,6 +33,18 @@ The `wireplumber` module displays the current volume reported by WirePlumber.
 }
 ```
 
+With icon support:
+
+```jsonc
+"wireplumber": {
+    "format": "{volume}% {icon}",
+    "format-muted": "",
+    "on-click": "helvum",
+    "format-icons": ["", "", ""]
+}
+```
+
+
 ### Style
 
 - `#wireplumber`

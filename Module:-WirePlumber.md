@@ -27,7 +27,7 @@ The `wireplumber` module displays the current volume reported by WirePlumber.
 
 ```jsonc
 "wireplumber": {
-    "format": "{volume}% {icon}",
+    "format": "{volume}%",
     "format-muted": "",
     "on-click": "helvum"
 }

@@ -16,7 +16,8 @@ The `sway/language` module displays the current keyboard layout in Sway.
 | `{short}` | Short name of layout (e.g. "us"). |
 | `{shortDescription}` | Short description of layout (e.g. "en"). |
 | `{long}` | Long name of layout (e.g. "English (Dvorak)"). |
-| `{variant}` | Variant of layout (e.g. "dvorak").. |
+| `{variant}` | Variant of layout (e.g. "dvorak"). |
+| `{flag}` | Flag of the country. |
 
 
 ## Example:
@@ -33,6 +34,6 @@ The `sway/language` module displays the current keyboard layout in Sway.
 ```
 
 # Style
-```
-#language
-```
+
+- `#language`
+- `#language.<short>`

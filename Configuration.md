@@ -45,12 +45,12 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 
 | option           | typeof  | default      | description |
 | ---------------- | ------- | -------------| ----------- |
-|`on-click` |string | | Command to execute when you click on the module|
-|`on-double-click` |string | | Command to execute when you double click on the module|
-|`on-triple-click` |string | | Command to execute when you triple click on the module|
-|`on-click-middle` |string | | Command to execute when you middle clicked on the module using mousewheel|
-|`on-double-click-middle` |string | | Command to execute when you middle double click on the module using mousewheel|
-|`on-triple-click-middle` |string | | Command to execute when you middle triple click on the module using mousewheel|
+|`on-click` |string | | Command to execute when you left click on the module|
+|`on-double-click` |string | | Command to execute when you double left click on the module|
+|`on-triple-click` |string | | Command to execute when you triple left click on the module|
+|`on-click-middle` |string | | Command to execute when you middle click on the module using mousewheel|
+|`on-double-click-middle` |string | | Command to execute when you double middle click on the module using mousewheel|
+|`on-triple-click-middle` |string | | Command to execute when you triple middle click on the module using mousewheel|
 |`on-click-right` |string | | Command to execute when you right click on the module|
 |`on-double-click-right` |string | | Command to execute when you double right click on the module|
 |`on-triple-click-right` |string | | Command to execute when you triple right click on the module|

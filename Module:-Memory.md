@@ -18,6 +18,7 @@ Addressed by `memory`
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
+| `tooltip-format` | string  | `{used:0.1f}GiB used` | Format of the text to display in the tooltip |
 
 #### Format replacements:
 

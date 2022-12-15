@@ -17,15 +17,16 @@ Addressed by `clock`
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |
 | `locale`         | string  |            | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format. |
 | `max-length`     | integer |            | The maximum length in character the module should display. |
-| `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `rotate`         | integer | 		  | Positive value to rotate the text label. |
 | `on-click`       | string  |            | Command to execute when clicked on the module. |
 | `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip`        | bool    | true       | Option to enable tooltip on hover
-| `tooltip-format` | string  | same as format | Tooltip on hover
+| `tooltip`        | bool    | true       | Option to enable tooltip on hover |
+| `tooltip-format` | string  | same as format | Tooltip on hover |
+| `calendar`| integer |      | Value to scroll months forward/backward. Can be negative. Is configured under `on-scroll` option |
 
 For valid format options have a look [here](https://fmt.dev/latest/syntax.html#chrono-specs).
 

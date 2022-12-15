@@ -52,6 +52,7 @@ For valid format options have a look [here](https://fmt.dev/latest/syntax.html#c
                      }
 }
 ```
+![ps_2022-12-15-11_00_17](https://user-images.githubusercontent.com/23121044/207804918-561cc5d0-669c-49a9-be1c-b3e8134a483a.png)
 
 ### Style
 

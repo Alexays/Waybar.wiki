@@ -10,8 +10,8 @@ Addressed by `clock`
 | `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options below. |
 | `today-format`   | string  | `<b><u>{}</u></b>` | The formatting of today's date in the {calendar} |
 | `format-calendar`| string  |            | The format, how the {calendar} should be displayed |
-| `format-calendar-weekdays`| string | `{:%V}\|{:%U}`   | The format, how the weekdays(SU-SA) in {calendar} should be displayed. When weekday format is not provided then is used default format: '{:%V}' when week starts with Monday, '{:%U}' otherwise |
-| `format-calendar-weeks`| string |       | The format, how the week numbers in {calendar} should be displayed |
+| `format-calendar-weekdays`| string |    | The format, how the weekdays(SU-SA) in {calendar} should be displayed |
+| `format-calendar-weeks`| string | `{:%V}\|{:%U}` | The format, how the week numbers in {calendar} should be displayed. When weekday format is not provided then is used default format: '{:%V}' when week starts with Monday, '{:%U}' otherwise |
 | `calendar-weeks-pos` | string | left,right | The position where week numbers should be displayed. Disabled when is empty |
 | `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |

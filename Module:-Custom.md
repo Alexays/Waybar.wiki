@@ -377,7 +377,7 @@ A simpler version, that only shows the number of windows when there is at least 
     "return-type": "json",
     "exec-on-event": true,
     "interval": "5s",
-    "exec": "pactl --format=json list sinks | jq -cM --unbuffered \"map(select(.name == \\\"$(pactl get-default-sink)\\\"))[0].properties | {text:(.\\\"media.name\\\" // .\\\"alsa.name\\\" // .\\\"node.name\\\")}\"",
+    "exec" "pactl --format=json list sinks | jq -cM --unbuffered \"map(select(.name == \\\"$(pactl get-default-sink)\\\"))[0].properties | [.\\\"media.name\\\",.\\\"alsa.name\\\",.\\\"node.nick\\\",.\\\"alsa.long_card_name\\\"] | map(select(length>0))[0] | {text:.}\"",
     "exec-if": "sleep 0.1", // Give enough time for `pactl get-default-sink` to update
     "on-click": "pactl --format=json list sinks short | jq -cM --unbuffered \"[.[].name] | .[((index(\\\"$(pactl get-default-sink)\\\")+1)%length)]\" | xargs pactl set-default-sink"
 }

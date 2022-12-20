@@ -52,7 +52,7 @@ Addressed by `hyprland/language`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current layout's full name is displayed.|
-| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "AT Translated set..."
+| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "at-translated-set..."
 | `format-<lang>`  | string  |         | Provide an alternative name to display per language where <lang> is the language of your choosing. Can be passed multiple times with multiple languages as shown by the example below.| 
 
 #### Example:
@@ -60,9 +60,9 @@ Addressed by `hyprland/language`
 ```json
 "hyprland/language": {
     "format": "Lang: {}",
-    "format-us": "AMERICA, HELL YEAH!",
+    "format-en": "AMERICA, HELL YEAH!",
     "format-tr": "As bayrakları",
-    "keyboard-name": "AT Translated Set 2 keyboard"
+    "keyboard-name": "at-translated-set-2-keyboard"
 }
 ```
 

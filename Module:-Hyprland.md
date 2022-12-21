@@ -105,7 +105,7 @@ Addressed by `hyprland/submap`
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 
 #### Example:
-```jsonc
+```json
 "hyprland/submap": {
     "format": "✌️ {}",
     "max-length": 8,

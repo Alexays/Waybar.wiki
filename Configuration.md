@@ -187,3 +187,53 @@ When positioning Waybar on the left or right side of the screen, sometimes it's 
 }
 ```
 Valid options for the "rotate" property are: 0, 90, 180 and 270.
+
+
+### Share options for multiple bars
+You probably want to share the same formatting and properties for repeated modules across bars. Put the shared configuration in another file, say, `default-modules.json`:
+```jsonc
+{
+	"clock": {
+		"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+		"format": "{:%F %T}",
+		"format-alt": "{:%F %T}",
+		"interval": 1
+	},
+
+}
+```
+and just import it from `config`:
+```jsonc
+[{
+	"layer": "top",
+	"position": "bottom",
+	"output": ["DP-1"],
+
+	"include": [
+		"~/.config/waybar/default-modules.json",
+	],
+	"modules-right": [
+		"clock",
+		"temperature",
+	]
+},
+{
+	"layer": "top",
+	"position": "bottom",
+	"output": ["HDMI-1"],
+
+	"include": [
+		"~/.config/waybar/default-modules.json",
+	],
+	"modules-right": [
+		"clock",
+	]
+
+	"clock": {
+		"on-click": "do_something",
+	}
+},
+]
+```
+
+As you can see, you can add custom properties on top of the defaults. Local options get appended to the defaults. They override the default ones, if they already exist.

@@ -156,3 +156,9 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ![scrn-2022-11-16-08-51-53](https://user-images.githubusercontent.com/1567493/202119932-8b60f74d-9fb6-483a-97ce-5e520099cd76.png)
 
 [Config](https://github.com/hajosattila/dotfiles/blob/main/config) and [Styles](https://github.com/hajosattila/dotfiles/blob/main/style.css). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
+
+
+## slithery0's configuration (gruvbox style)
+![image](https://user-images.githubusercontent.com/39809189/211110334-99d5414f-58db-4153-8d9f-b35f6c8670b7.png)
+[Config and Style](https://github.com/slithery0/dots-backup/tree/main/home/rukh/.config/waybar)
+

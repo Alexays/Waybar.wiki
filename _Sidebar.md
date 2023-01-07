@@ -20,6 +20,7 @@
     - [Language](./Module:-Language)
     - [Memory](./Module:-Memory)
     - [MPD](./Module:-MPD)
+    - [MPRIS](./Module:-MPRIS)
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
     - [Sndio](./Module:-Sndio)

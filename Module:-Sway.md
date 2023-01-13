@@ -123,6 +123,63 @@ Please note that the window module applies the additional css classes listed abo
 
 Also, switching layouts does not change the style unless the focus is changed. At this point, sway does not provide events for layout switching and the module does not poll.
 
+#### Example
+```css
+window#waybar {
+  background-color: #990000;
+}
+
+window#waybar.empty {
+  background-color: transparent;
+}
+
+window#waybar.empty #window {
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+/*  background-color: rgba(66,66,66,0.5); */ /* transparent */
+  background-color: transparent;
+}
+
+window#waybar.solo #window {
+    padding-left: 5px;
+    padding-right: 5px;
+    color: #eee8d5; /* base2 */
+    background-color: #073642; /*base02*/
+}
+
+window#waybar.floating #window {
+    padding-left: 5px;
+    padding-right: 5px;
+    color: #eee8d5; /* base2 */
+    background-color: #b58900; /*yellow*/
+}
+
+window#waybar.tiled #window {
+    padding-left: 5px;
+    padding-right: 5px;
+    color: #eee8d5; /* base2 */
+    background-color: #cb4b16; /* orange */
+
+}
+window#waybar.stacked #window {
+    padding-left: 5px;
+    padding-right: 5px;
+    color: #eee8d5; /* base2 */
+    background: #2aa196; /*cyan*/
+}
+window#waybar.tabbed #window {
+    padding-left: 5px;
+    padding-right: 5px;
+    color: #eee8d5; /* base2 */
+    background: #859900; /*green*/
+}
+
+window#waybar.code {
+    background-color: #007ACC;
+}
+```
+
 ## Workspaces
 
 The `workspaces` module displays the currently used workspaces in [sway](https://swaywm.org/).

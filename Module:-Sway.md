@@ -81,7 +81,7 @@ An expression must match fully to trigger the replacement; if no expression matc
 
 Invalid expressions (e.g., mismatched parentheses) are ignored.
 
-#### Example:
+#### Example 1:
 ```jsonc
 "sway/window": {
     "format": "{title}",
@@ -91,6 +91,20 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
        "(.*) - vim": " $1",
        "(.*) - zsh": " [$1]"
     }
+}
+```
+#### Example 2:
+```jsonc
+"sway/window": {
+    "format": "{}",
+    "max-length": 50,
+    "all-outputs" : true,
+    "offscreen-css" : true,
+    "offscreen-css-text": "(inactive)",
+    "rewrite": {
+        "(.*) - Mozilla Firefox": " $1",
+        "(.*) - fish": "> [$1]"
+    },
 }
 ```
 

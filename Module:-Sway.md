@@ -59,6 +59,8 @@ Addressed by `sway/window`
 | `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
 | `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
 | `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
+| `offscreen-css`  | bool    | `false` | Only effective when all-outputs is true. Adds style according to present windows on unfocused outputs instead of showing the focused window and style. |
+| `offscreen-css-text` | bool    |         | Only effective when both all-outputs and offscreen-css are true. On screens currently not focused, show the given text along with that workspaces styles. |
 | `icon`           | bool    | `false`  | Option to disable application icon. |
 
 #### Format Replacements:
@@ -95,12 +97,17 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
 ### Style
 
 - `#window`
-- `window#waybar.empty` When no windows is in the workspace
-- `#waybar.empty #window` When no active windows is in the workspace
-- `window#waybar.solo` When one window is in the workspace
+- `window#waybar.empty` When no windows are in the workspace, or screen is not focused and `offscreen-css` option is not set
+- `window#waybar.solo` When one tiled window is in the workspace
+- `window#waybar.floating` When there are only floating windows in the workspace
+- `window#waybar.stacked` When there is more than one window in the workspace and the workspace layout is stacked
+- `window#waybar.tabbed` When there is more than one window in the workspace and the workspace layout is tabbed
+- `window#waybar.tiled` When there is more than one window in the workspace and the workspace layout is splith or splitv
 - `window#waybar.<app_id>` Where `app_id` is the app_id or `instance` name like (`chromium`) of the only window in the workspace 
 
-Please note that the window module applies additional css classes (currently empty, solo, app_id) to the whole waybar rather than the module widgets. The whole waybar is an element with the name "window" and the id "waybar", whereas the window module itself is an element with the name "label" and the id "window". For better insight regarding css hierarchy, consider [GTK_DEBUG](https://github.com/Alexays/Waybar/wiki/Styling#interactive-styling).
+Please note that the window module applies the additional css classes listed above to the whole waybar rather than the module widgets. The whole waybar is an element with the name "window" and the id "waybar", whereas the window module itself is an element with the name "label" and the id "window". So in most instances, you probably want to apply formatting to `window#waybar.<stylename> #window`. For better insight regarding css hierarchy, consider [GTK_DEBUG](https://github.com/Alexays/Waybar/wiki/Styling#interactive-styling).
+
+Also, switching layouts does not change the style unless the focus is changed. At this point, sway does not provide events for layout switching and the module does not poll.
 
 ## Workspaces
 

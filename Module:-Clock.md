@@ -8,11 +8,6 @@ Addressed by `clock`
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
 | `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options below. |
-| `today-format`   | string  | `<b><u>{}</u></b>` | The formatting of today's date in the {calendar} |
-| `format-calendar`| string  |            | The format, how the {calendar} should be displayed |
-| `format-calendar-weekdays`| string |    | The format, how the weekdays(SU-SA) in {calendar} should be displayed |
-| `format-calendar-weeks`| string | `{:%V}\|{:%U}` | The format, how the week numbers in {calendar} should be displayed. When weekday format is not provided then is used default format: '{:%V}' when week starts with Monday, '{:%U}' otherwise |
-| `calendar-weeks-pos` | string | left,right | The position where week numbers should be displayed. Disabled when is empty |
 | `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |
 | `locale`         | string  |            | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format. |
@@ -26,9 +21,30 @@ Addressed by `clock`
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | true       | Option to enable tooltip on hover |
 | `tooltip-format` | string  | same as format | Tooltip on hover |
-| `calendar`| integer |      | Value to scroll months forward/backward. Can be negative. Is configured under `on-scroll` option |
 
 For valid format options have a look [here](https://fmt.dev/latest/syntax.html#chrono-specs).
+
+Addressed by `clock: calendar`
+| option           | typeof  | default    | description |
+| ---------------- | ------- | ---------- | ----------- |
+| `mode`           | string  | month      | Calendar view mode. Possible values: year\|month|
+| `mode-mon-col`   | integer | 3          | Relevant for `mode=year`. Count of months per row|
+| `weeks-pos`      | integer |            | The position where week numbers should be displayed. Disabled when is empty. Possible values: left\|right|
+| `on-scroll`      | integer | 1          | Value to scroll months/years forward/backward. Can be negative. Is configured under `on-scroll` option|
+
+Addressed by `clock: calendar: format`
+| option           | typeof  | default    | description |
+| ---------------- | ------- | ---------- | ----------- |
+| `months`         | string  |            | Format is applied to months header(January, February,...etc.) |
+| `days`           | string  |            | Format is applied to days |
+| `weeks`          | string  | `{:%U}`    | Format is applied to week numbers. When weekday format is not provided then is used default format: '{:%W}' when week starts with Monday, '{:%U}' otherwise |
+| `weekdays`       | string  |            | Format is applied to weeks header(Su,Mo,...etc.) |
+| `today`          | string  | `<b><u>{}</u></b>` | Format is applied to Today |
+
+### Actions
+| string           | action  |
+| ---------------- | ------- |
+| `mode`           | Switch calendar mode between year/month |
 
 #### Example:
 1. General
@@ -41,18 +57,28 @@ For valid format options have a look [here](https://fmt.dev/latest/syntax.html#c
 ```
 2. Calendar
 ```jsonc
-"clock": {
-        "calendar-weeks-pos": "right",
-        "today-format": "<span color='#ff6699'><b><u>{}</u></b></span>",
-        "format-calendar": "<span color='#ecc6d9'><b>{}</b></span>",
-        "format-calendar-weeks": "<span color='#99ffdd'><b>W{:%U}</b></span>",
-        "format-calendar-weekdays": "<span color='#ffcc66'><b>{}</b></span>",
-        "on-scroll": {
-                    "calendar": 1
-                     }
-}
+    "clock": {
+        "format": "{:%H:%M}  ",
+        "format-alt": "{:%A, %B %d, %Y (%R)}  ",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+                    "mode"          : "year",
+                    "mode-mon-col"  : 3,
+                    "weeks-pos"     : "right",
+                    "on-scroll"     : 1,
+                    "on-click-right": "mode",
+                    "format": {
+                              "months":     "<span color='#ffead3'><b>{}</b></span>",
+                              "days":       "<span color='#ecc6d9'><b>{}</b></span>",
+                              "weeks":      "<span color='#99ffdd'><b>W{}</b></span>",
+                              "weekdays":   "<span color='#ffcc66'><b>{}</b></span>",
+                              "today":      "<span color='#ff6699'><b><u>{}</u></b></span>"
+                              }
+                    }
+    },
 ```
-![ps_2022-12-15-11_00_17](https://user-images.githubusercontent.com/23121044/207804918-561cc5d0-669c-49a9-be1c-b3e8134a483a.png)
+![ps_2023-01-18-00_25_51](https://user-images.githubusercontent.com/23121044/214266306-ab5bb01f-f4cb-4af4-9696-55ff53ea0867.png)
+
 
 ### Style
 

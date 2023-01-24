@@ -18,11 +18,7 @@ Addressed by `image`
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 
-### Style
-
-- `#image`
-
-#### Examples
+#### Examples:
 
 ```
 "image#album-art": {
@@ -32,3 +28,8 @@ Addressed by `image`
 	"on-click": "mpc toggle"
 }
 ```
+
+### Style
+
+- `#image`
+

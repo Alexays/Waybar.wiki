@@ -15,6 +15,7 @@
     - [Gamemode](./Module:-Gamemode)
     - [Hyprland](./Module:-Hyprland)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
+    - [Image](./Module:-Image)
     - [JACK](./Module:-JACK)
     - [Keyboard State](./Module:-Keyboard-State)
     - [Language](./Module:-Language)

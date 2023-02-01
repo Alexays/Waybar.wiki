@@ -6,7 +6,8 @@ Addressed by `image`
 
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
-| `path` | string | | The absolute path to the image | 
+| `path` | string | | The absolute path to the image |
+| `exec` | string | | The path to the script, which should return image path file. It will only execute if the path is not set | 
 | `size` | integer | | The width/height to render the image |
 | `interval`       | integer |         | The interval (in seconds) in which the information gets polled |
 | `signal`         | integer |         | The signal number used to update the module. The number is valid between 1 and  N,  where  `SIGRTMIN+N` = `SIGRTMAX`. |
@@ -27,6 +28,26 @@ Addressed by `image`
 	"interval": 5,
 	"on-click": "mpc toggle"
 }
+```
+#### Example with exec
+```
+"image/album-art": {
+     "exec":"~/.config/waybar/custom/spotify/album_art.sh",
+     "size": 32,
+     "interval": 30,  
+}
+```
+#### Script album_art.sh
+```
+#!/bin/bash
+album_art=$(playerctl -p spotify metadata mpris:artUrl)
+if [[ -z $album_art ]] 
+then
+   # spotify is dead, we should die to.
+   exit
+fi
+curl -s  "${album_art}" --output "/tmp/cover.jpeg"
+echo "/tmp/cover.jpeg"
 ```
 
 ### Style

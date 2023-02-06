@@ -82,3 +82,4 @@ The folowing strings for `format-icons` are supported. If they are found in the 
 - `#pulseaudio`
 - `#pulseaudio.bluetooth`
 - `#pulseaudio.muted`
+- `#pulseaudio.source-muted`

@@ -1,5 +1,6 @@
 Which Distro are you using?
 
+- [Alpine](#alpine)
 - [Arch](#arch)
 - [Fedora](#fedora)
 - [Fedora Silverblue](#fedora-silverblue)
@@ -8,6 +9,14 @@ Which Distro are you using?
 - [Ubuntu](#ubuntu)
 - [Void](#void)
 - [Other](#other)
+
+## Alpine
+
+Since Alpine v3.11, you can install the [`waybar` package](https://pkgs.alpinelinux.org/packages?name=waybar&branch=edge&repo=&arch=&maintainer=) from the `community` repository. As a superuser, type:
+
+```sh
+apk add waybar
+```
 
 ## Arch
 

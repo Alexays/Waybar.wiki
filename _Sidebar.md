@@ -34,5 +34,5 @@
     - [WirePlumber](./Module:-WirePlumber)
     - [Workspaces](./Module:-Workspaces)
     - [User](./Module:-User)
-    - [Gammastep](./Module:_Gammastep)
+    - [Gammastep](./Module:-Gammastep)
 - [Writing Modules](./Writing-Modules)

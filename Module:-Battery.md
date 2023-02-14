@@ -13,7 +13,7 @@ Addressed by `battery`
 | `interval`       | integer | 60            | The interval in which the information gets polled. |
 | `states`         | array   |               | A number of battery states which get activated on certain capacity levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `format`         | string  | `{capacity}%` | The format, how the time should be displayed. |
-| `format-time`         | string  | `{H} h {M} min` | The format of the estimate of time until full or empty. |
+| `format-time`         | string  | `{H} h {M} min` | The format of the estimate of time until full or empty. Use `{m}` for zero-padded minutes. |
 | `format-icons`   | array/object   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
 | `max-length`     | integer |               | The maximum length in character the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |

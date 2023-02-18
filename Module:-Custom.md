@@ -394,3 +394,4 @@ A simpler version, that only shows the number of windows when there is at least 
 * [GPU usage monitor](https://www.reddit.com/r/swaywm/comments/ncjpfz/how_to_add_gpu_usage_to_waybar/) (using data from `/sys/class/hwmon/`)
 * [UPower](https://github.com/thuck/supower) (Customizable energy/battery information using UPower dbus (battery, bluetooth, line-power etc))
 * [Screenrecorder](https://gist.github.com/raffaem/bb9c35c6aab663efd7a0400c33d248a1) (record your screen into a file)
+* [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)

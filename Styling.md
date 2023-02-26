@@ -62,7 +62,7 @@ will set the default font size of all elements to 13px unless overridden later o
 
 ## Interactive styling
 
-GTK is used to apply styles and works with [a limited subset of CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html).
+GTK is used to apply styles and works with [a limited subset of CSS](https://docs.gtk.org/gtk3/css-properties.html).
 
 You can use `env GTK_DEBUG=interactive waybar` to inspect objects and find their CSS classes, experiment with live CSS styles, and lookup the current value of CSS properties.
 

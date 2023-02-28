@@ -1,5 +1,11 @@
 The `clock` module displays the current date and time.
 
+There are two Clock implementations:
+1. Clock. Fully consistent with what is written below. Conditions for using(any point):
+> 1. C++20 with __cpp_concepts >= 201907  (gcc >=13)
+> 2. [date.h](https://github.com/HowardHinnant/date) is installed
+2. SimpleClock. Provides only date time functionality. That's it. Conditions for using: False the first point.
+
 ### Config
 
 Addressed by `clock`

@@ -84,14 +84,14 @@ Addressed by `clock: calendar: format`
                               "weeks":      "<span color='#99ffdd'><b>W{}</b></span>",
                               "weekdays":   "<span color='#ffcc66'><b>{}</b></span>",
                               "today":      "<span color='#ff6699'><b><u>{}</u></b></span>"
-                              },
-                    "actions": {
-                               "on-click-right": "mode",
-                               "on-click-forward": "tz_up",
-                               "on-click-backward": "tz_down",
-                               "on-scroll-up": "shift_up",
-                               "on-scroll-down": "shift_down"
-                                }
+                              }
+                    },
+        "actions":  {
+                    "on-click-right": "mode",
+                    "on-click-forward": "tz_up",
+                    "on-click-backward": "tz_down",
+                    "on-scroll-up": "shift_up",
+                    "on-scroll-down": "shift_down"
                     }
     },
 ```
@@ -134,14 +134,14 @@ Example of working config
                               "weeks":      "<span color='#99ffdd'><b>W{}</b></span>",
                               "weekdays":   "<span color='#ffcc66'><b>{}</b></span>",
                               "today":      "<span color='#ff6699'><b><u>{}</u></b></span>"
-                              },
-                    "actions": {
-                               "on-click-right": "mode",
-                               "on-click-forward": "tz_up",
-                               "on-click-backward": "tz_down",
-                               "on-scroll-up": "shift_up",
-                               "on-scroll-down": "shift_down"
-                                }
+                              }
+                    },
+        "actions":  {
+                    "on-click-right": "mode",
+                    "on-click-forward": "tz_up",
+                    "on-click-backward": "tz_down",
+                    "on-scroll-up": "shift_up",
+                    "on-scroll-down": "shift_down"
                     }
     },
 ```

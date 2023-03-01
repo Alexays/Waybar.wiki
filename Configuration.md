@@ -61,6 +61,17 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 |`on-double-click-forward` |string | | Command to execute when you double click on the module using mouse forward button|
 |`on-triple-click-forward` |string | | Command to execute when you triple click on the module using mouse forward button|
 
+## Module actions config
+It is possible to specify module actions(if module supports them) under "actions" block. Supported actions are described at module definition pages.
+Example:
+```json
+"clock": {
+    "actions": {"on-click-right": "mode",
+                "on-scroll-up": "shift_up",
+                "on-scroll-down": "shift_down"
+               }
+}
+```
 
 ## Module format
 

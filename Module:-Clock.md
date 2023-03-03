@@ -96,7 +96,15 @@ Addressed by `clock: calendar: format`
     },
 ```
 ![ps_2023-01-18-00_25_51](https://user-images.githubusercontent.com/23121044/214266306-ab5bb01f-f4cb-4af4-9696-55ff53ea0867.png)
-
+3. Full date on hover
+```jsonc
+"clock": {
+    "interval": 60,
+    "tooltip": true,
+    "format": "{:%H.%M}",
+    "tooltip-format": "{:%Y-%m-%d}",
+}
+```
 
 ### Style
 

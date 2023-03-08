@@ -28,8 +28,8 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | `{title}` | The title of the current track |
 | `{length}` | Length of the track, formatted as HH:MM:SS |
 | `{dynamic}` | Use `{artist}`, `{album}`, `{title}` and `{length}`, automatically omit empty values |
-| `{player-icon}` | Chooses an icon from `player-icons` based on `{player}` |
-| `{status-icon}` | Chooses an icon from `status-icons` based on `{status}` |
+| `{player_icon}` | Chooses an icon from `player-icons` based on `{player}` |
+| `{status_icon}` | Chooses an icon from `status-icons` based on `{status}` |
 
 ### Example
 

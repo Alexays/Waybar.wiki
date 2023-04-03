@@ -57,7 +57,7 @@ Addressed by `sway/window`
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
-| `rewrite`        | object  | `{}`    | Rules to rewrite window title. See **rewrite rules**. |
+| `rewrite`        | object  | `{}`    | Rules to rewrite the module format output. See **rewrite rules**. |
 | `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
 | `offscreen-css`  | bool    | `false` | Only effective when all-outputs is true. Adds style according to present windows on unfocused outputs instead of showing the focused window and style. |
 | `offscreen-css-text` | bool    |         | Only effective when both all-outputs and offscreen-css are true. On screens currently not focused, show the given text along with that workspaces styles. |
@@ -77,7 +77,7 @@ Addressed by `sway/window`
 
 Regular expression and replacement follow [ECMAScript rules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet) ([formal definition](https://tc39.es/ecma262/#sec-regexp-regular-expression-objects)).
 
-An expression must match fully to trigger the replacement; if no expression matches, the title is left unchanged.
+An expression must match fully to trigger the replacement; if no expression matches, the format output is left unchanged.
 
 Invalid expressions (e.g., mismatched parentheses) are ignored.
 

@@ -132,6 +132,8 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 <a> design2 </a> <br>
 ![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/sway2.png)
 
+<a> design3 </a> <br>
+![](https://github.com/DN-debug/waybar-examples/blob/main/screenshot/swbar.png)
 
 <a> used in Peux OS Wayfire: </a> <br>
 <a> design1 </a> <br>

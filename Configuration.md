@@ -248,3 +248,42 @@ and just import it from `config`:
 ```
 
 As you can see, you can add custom properties on top of the defaults. Local options get appended to the defaults. They override the default ones, if they already exist.
+
+## Styling Multiple Bars
+Using "name" field you can call it from the style.css file, like this:
+(config file)
+```
+{
+  "name": "bar1"
+   // desired settings
+} 
+```
+(config2 file)
+```
+{ 
+ "name": "bar2"
+ // desired settings
+} 
+``` 
+In your style.css, you may want to call like this:
+```
+bar1 { 
+  font-family: Arimo Nerd Font;
+  font-size: 16px;
+} 
+bar2 {
+  font-family: Roboto;
+  font-size: 16px;
+} 
+```
+
+If your bars share the same modules, you can specify like this:
+```
+window.bar1#waybar { 
+  background-color: rgba(10, 9, 10, 0.87);
+} 
+
+window.bar2#waybar {
+  background-color: transparent;
+} 
+```

@@ -24,3 +24,6 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `waves`            | bool  |    false           | Disables or enables the so-called "Monstercat smoothing" with of without "waves" |
 | `noise_reduction`            | double  |    0.77           | Range between 0 - 1. The raw visualization is very noisy, this factor adjust the integral and gravity filters to keep the signal smooth. 1 - will be very slow and smooth, 0 -  will be fast but noisy |
 | `input_delay`            | int  |    2           | Sets the delay before fetching audio source thread start working. On author machine Waybar starts much faster then pipewire audio server, and without a little delay cava module fails due to pipewire is not ready |
+| `ascii_max_range`            | int  |    7           | It's impossible to set it directly. The value is dictated by the number of icons in the array `format-icons`|
+| `data_format`            | string  |    asci           | It's impossible to set it. Waybar sets it to = asci for internal needs |
+| `raw_target`            | string  |    /dev/stdout           | It's impossible to set it. Waybar sets it to = /dev/stdout for internal needs |

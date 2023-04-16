@@ -27,3 +27,34 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `ascii_max_range`            | int  |    7           | It's impossible to set it directly. The value is dictated by the number of icons in the array `format-icons`|
 | `data_format`            | string  |    asci           | It's impossible to set it. Waybar sets it to = asci for internal needs |
 | `raw_target`            | string  |    /dev/stdout           | It's impossible to set it. Waybar sets it to = /dev/stdout for internal needs |
+
+### Actions
+| string           | action  |
+| ---------------- | ------- |
+| `mode`           | Switch main cava thread and fetching audio source thread from/to pause/resume |
+
+#### Example:
+```jsonc
+"cava": {
+//        "cava_config": "$XDG_CONFIG_HOME/cava/cava.conf",
+        "framerate": 60,
+        "autosens": 1,
+        "sensitivity": 100,
+        "bars": 14,
+        "lower_cutoff_freq": 50,
+        "higher_cutoff_freq": 10000,
+        "method": "pulse",
+        "source": "auto",
+        "stereo": true,
+        "reverse": false,
+        "bar_delimiter": 0,
+        "monstercat": false,
+        "waves": false,
+        "noise_reduction": 0.77,
+        "input_delay": 2,
+        "format-icons" : ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█" ],
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```

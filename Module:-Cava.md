@@ -45,8 +45,14 @@ fftw3
 * waybar is starting but cava module doesn't react on the music.
   - In such case for at first need to make sure usual cava application is working as well
   - If so, need to comment all configuration options. Uncomment `cava_config` and provide the path to the working cava config
+  - You might set too huge or too small `input_delay`. Try to setup to 4 seconds, restart waybar and check again 4 seconds past. Usual even on weak machines it should be enough
+  - You might accidentally switched action `mode` to pause mode
 
-#### Example:
+### Rising issues
+For clear understanding: this module is a cava API's consumer. So for any bugs related to cava engine you should contact to [Cava upstream](https://github.com/karlstav/cava) with the one Exception. Cava upstream doesn't provide cava as a shared library. For that this module author made a fork [libcava](https://github.com/LukashonakV/cava). So the order is 1) cava upstream 2)libcava upstream.
+In case when cava releases new version and you're wanna get it in such case it should be rise and issue to [libcava](https://github.com/LukashonakV/cava) with title [Bump]x.x.x where x.x.x is cava release version.
+
+### Example:
 ```jsonc
 "cava": {
 //        "cava_config": "$XDG_CONFIG_HOME/cava/cava.conf",

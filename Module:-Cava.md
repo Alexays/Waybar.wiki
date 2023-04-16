@@ -28,6 +28,12 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `data_format`            | string  |    asci           | It's impossible to set it. Waybar sets it to = asci for internal needs |
 | `raw_target`            | string  |    /dev/stdout           | It's impossible to set it. Waybar sets it to = /dev/stdout for internal needs |
 
+***
+Configuration can be provided as:
+1. The only cava configuration file which is provided through `cava_config`. The rest configuration can be skiped
+2. Without cava configuration file. In such case cava should be configured through provided list of the configuration option
+3. Mix. When provided both And cava configuration file And configuration options. In such case waybar applies configuration file first the overrides particular options by the provided list of configuration options
+
 ### Actions
 | string           | action  |
 | ---------------- | ------- |

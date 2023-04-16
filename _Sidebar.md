@@ -8,6 +8,7 @@
     - [Backlight](./Module:-Backlight)
     - [Battery](./Module:-Battery)
     - [Bluetooth](./Module:-Bluetooth)
+    - [Cava](./Module:-Cava)
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)

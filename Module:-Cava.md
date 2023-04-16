@@ -33,6 +33,19 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | ---------------- | ------- |
 | `mode`           | Switch main cava thread and fetching audio source thread from/to pause/resume |
 
+### Additional dependencies
+
+```
+iniparser
+fftw3
+```
+
+### Solving issues
+* on start Waybar throws an exception "error while loading shared libraries: libcava.so: cannot open shared object file: No such file or diretory". It might happen when libcava for some reason hasn't been registered in the system. `sudo ldconfig` should help
+* waybar is starting but cava module doesn't react on the music.
+  - In such case for at first need to make sure usual cava application is working as well
+  - If so, need to comment all configuration options. Uncomment `cava_config` and provide the path to the working cava config
+
 #### Example:
 ```jsonc
 "cava": {
@@ -58,3 +71,6 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
                    }
     },
 ```
+https://user-images.githubusercontent.com/23121044/232342152-640171fc-8977-462d-ac0d-0f8fd7c69774.mp4
+
+

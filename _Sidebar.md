@@ -13,6 +13,7 @@
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)
     - [Disk](./Module:-Disk)
+    - [DWL](./Module:-Dwl)
     - [Gamemode](./Module:-Gamemode)
     - [Hyprland](./Module:-Hyprland)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)

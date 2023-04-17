@@ -40,7 +40,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `close` | Close the workspace. |
 
 ## Persistent workspaces:
-each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
+Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
 "wlr/workspaces": {
     "persistent_workspaces": {

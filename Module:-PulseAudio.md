@@ -26,6 +26,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `tooltip-format`| string | `{desc}` | Tooltip on hover. |
 | `max-volume` | integer | 100 | The maximum volume that can be set, in percentage. |
 | `ignored-sinks` | array |       | List of sinks to ignore, by description.<br>Use `pactl list sinks` to find the correct description. |
+| `reverse-scrolling` | integer | | If set to `1`, moving the mouse wheel up will increase the volume (the default is to decrease) and moving the mouse wheel down will decrease the volume. |
 
 #### Format replacements:
 

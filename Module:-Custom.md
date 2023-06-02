@@ -423,3 +423,4 @@ A simpler version, that only shows the number of windows when there is at least 
 * [Screenrecorder](https://gist.github.com/raffaem/bb9c35c6aab663efd7a0400c33d248a1) (record your screen into a file)
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
 * [Pacman and AUR updates](https://github.com/L11R/waybar-updates)
+* [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)

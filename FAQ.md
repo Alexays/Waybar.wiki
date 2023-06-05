@@ -7,6 +7,8 @@
 - [How to use with Sway?](#how-to-use-with-sway)
 - [How can I temporarily hide the bars?](#how-can-I-temporarily-hide-the-bars)
 - [How can I reload the configuration without restarting waybar?](#how-can-I-reload-the-configuration-without-restarting-waybar)
+- [Workspace buttons are too wide with some GTK themes](#workspace-buttons-are-too-wide-with-some-gtk-themes)
+
 
 ***
 

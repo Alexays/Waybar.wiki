@@ -105,3 +105,15 @@ killall -SIGUSR1 waybar
 ```sh
 killall -SIGUSR2 waybar
 ```
+
+## Workspace buttons are too wide with some GTK themes
+
+![](https://user-images.githubusercontent.com/27376783/47964799-26019700-e03f-11e8-8b0f-1dd4862b6241.png)
+
+In certain GTK themes, the button.text-button.flat element's min-width property is assigned a large value. You can override it in waybar's `style.css`
+
+```css
+#workspaces button {
+  min-width: 20px;
+}
+```

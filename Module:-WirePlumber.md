@@ -36,7 +36,9 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 "wireplumber": {
     "format": "{volume}%",
     "format-muted": "",
-    "on-click": "helvum"
+    "on-click": "helvum",
+    "max-volume": 150,
+    "scroll-step": 0.2
 }
 ```
 
@@ -47,9 +49,7 @@ With icon support:
     "format": "{volume}% {icon}",
     "format-muted": "",
     "on-click": "helvum",
-    "format-icons": ["", "", ""],
-    "max-volume": 150,
-    "scroll-step": 0.2
+    "format-icons": ["", "", ""]
 }
 ```
 

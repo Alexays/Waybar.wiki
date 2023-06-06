@@ -1,5 +1,7 @@
 The `wireplumber` module displays the current volume reported by WirePlumber.
 
+Additionally you can control the volume by scrolling *up* or *down* while the cursor is over the module.
+
 ### Config
 
 | option             | typeof  | default     | description |

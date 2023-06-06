@@ -6,7 +6,7 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `cava_config`            | string  |               | Path where cava configuration file is placed to |
-| `framerate`            | integer  |    60           | Frames per second. Is used as a replacement for `interval` |
+| `framerate`            | integer  |    30           | Frames per second. Is used as a replacement for `interval` |
 | `autosens`            | integer  |    1           | Will attempt to decrease sensitivity if the bars peak  |
 | `sensitivity`            | integer  |    100           | Manual sensitivity in % |
 | `bars`            | integer  |    12           | The number of bars |

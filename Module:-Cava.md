@@ -62,7 +62,7 @@ In case when cava releases new version and you're wanna get it, in such case it 
 ```jsonc
 "cava": {
 //        "cava_config": "$XDG_CONFIG_HOME/cava/cava.conf",
-        "framerate": 60,
+        "framerate": 30,
         "autosens": 1,
         "sensitivity": 100,
         "bars": 14,

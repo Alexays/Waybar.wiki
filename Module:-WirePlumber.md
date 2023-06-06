@@ -47,7 +47,9 @@ With icon support:
     "format": "{volume}% {icon}",
     "format-muted": "",
     "on-click": "helvum",
-    "format-icons": ["", "", ""]
+    "format-icons": ["", "", ""],
+    "max-volume": 150,
+    "scroll-step": 0.2
 }
 ```
 

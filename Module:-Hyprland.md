@@ -28,15 +28,34 @@ Addressed by `hyprland/window`
 
 ### Style
 
-- *#window*
+- `#window`
+- `#window.empty` When no windows are in the workspace
+
+The following classes can apply styles to *the entire Waybar* (see [the Sway module's page](https://github.com/Alexays/Waybar/wiki/Module:-Sway#style-1) for more info):
+- `window#waybar.empty` When no windows are in the workspace
+- `window#waybar.solo` When one tiled window is in the workspace (floating windows may be present)
+- `window#waybar.floating` When there are only floating windows in the workspace
+- `window#waybar.fullscreen` When there is a fullscreen window in the workspace; useful with Hyprland's `fullscreen, 1` mode
+- `window#waybar.<app_id>` Where `<app_id>` is the application ID aka `class` (e.g. `chromium`) of the only window in the workspace 
 
 #### Example:
 
+This will change the color of the entire bar when either Chromium or kitty occupy the screen.
 ```css
 #window {
     border-radius: 20px;
     padding-left: 10px;
     padding-right: 10px;
+}
+
+window#waybar.kitty {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+window#waybar.chromium {
+    background-color: #eeeeee;
+    color: #000000;
 }
 ```
 

@@ -213,6 +213,7 @@ Addressed by `sway/workspaces`
 | `{name}`  | Number stripped from workspace value at colon e.g. "13:NAME" |
 | `{icon}`  | Icon, as defined in `format-icons`. |
 | `{index}` | Index of the workspace |
+| `{output}` | Output where the workspace is located. |
 
 <a name="module-workspaces-config-icons"></a>
 

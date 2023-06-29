@@ -50,7 +50,7 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
     }
 }
 ```
-n.b.: This corrently doesn't work if `all-outputs` is true.
+n.b.: This currently doesn't work if `all-outputs` is true.
 
 ## Example:
 ```jsonc

@@ -17,7 +17,8 @@ Addressed by `backlight`
 | `on-scroll-up`               | string  |              | Command to execute when scrolling up on the module. This replaces the default behaviour of brightness control. |
 | `on-scroll-down`             | string  |              | Command to execute when scrolling down on the module. This replaces the default behaviour of brightness control. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `reverse-scrolling`          | bool    |              | Option to reverse the scroll direction. |
+| `reverse-scrolling`          | bool    | false        | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc)  |
+| `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `scroll-step`                | float   | 1.0          | The speed in which to change the brightness when scrolling. |
 
 #### Example:

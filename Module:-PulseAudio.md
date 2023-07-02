@@ -19,14 +19,15 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `on-click`         | string  |             | Command to execute when clicked on the module. |
 | `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
-| `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default beaviour of volume control. |
-| `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default beaviour of volume control. |
+| `on-scroll-up`     | string  |             | Command to execute when scrolling up on the module.<br>This replaces the default behaviour of volume control. |
+| `on-scroll-down`   | string  |             | Command to execute when scrolling down on the module.<br>This replaces the default behaviour of volume control. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 | `tooltip-format`| string | `{desc}` | Tooltip on hover. |
 | `max-volume` | integer | 100 | The maximum volume that can be set, in percentage. |
 | `ignored-sinks` | array |       | List of sinks to ignore, by description.<br>Use `pactl list sinks` to find the correct description. |
-| `reverse-scrolling` | integer | | If set to `1`, moving the mouse wheel up will increase the volume (the default is to decrease) and moving the mouse wheel down will decrease the volume. |
+| `reverse-scrolling` | bool | false | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc) |
+| `reverse-mouse-scrolling` | bool | false | Option to reverse the scroll direction for mice |
 
 #### Format replacements:
 

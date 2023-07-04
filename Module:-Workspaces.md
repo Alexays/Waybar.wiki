@@ -1,4 +1,4 @@
-The `workspaces` module displays the currently used workspaces in wayland compositor.
+The `workspaces` module displays the current active workspaces in your Wayland compositor.
 
 Note: To use this module, your compositor has to implement the `ext_workspace_unstable_v1` Wayland protocol (which is not merged yet).
 

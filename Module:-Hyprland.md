@@ -1,6 +1,64 @@
+- [Workspaces](#workspaces)
 - [Window](#window)
 - [Language](#language)
 - [Submap](#submap)
+
+***
+
+## Workspaces
+
+The `workspaces` module displays the currently used workspaces in hyprland compositor.
+
+### Configuration
+
+Addressed by `hyprland/workspaces`
+
+| option             | typeof  | default | description |
+| ------------------ | ------- | ------- | ----------- |
+| `format`           | string  | `{id}`    | The format, how information should be displayed.|
+| `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)
+
+#### Format replacements:
+| string | replacement |
+|--------|-------------|
+| `{name}` | Name of workspace assigned by compositor. |
+| `{icon}` | Icon, as defined in *format-icons*. |
+
+
+<a name="module-hyprland-configuration-icons"></a>
+
+#### Icons:
+
+Additional to workspace name matching, the following `format-icons` can be set.
+
+| port name    | note |
+| ------------ | ---- |
+| `default`    | Will be shown, when no string matches is found. |
+| `active`    | Will be shown, when workspace is active |
+
+
+#### Example:
+
+```json
+"hyprland/workspaces": {
+	"format": "{id}: {icon}",
+	"format-icons": {
+		"1": "",
+		"2": "",
+		"3": "",
+		"4": "",
+		"5": "",
+		"active": "",
+		"default": ""
+	},
+}
+```
+
+### Style
+
+- *#workspaces*
+- *#workspaces button*
+- *#workspaces button.active*
 
 ***
 

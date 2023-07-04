@@ -74,7 +74,7 @@ n.b.: This currently doesn't work if `all-outputs` is true.
 
 - *#workspaces*
 - *#workspaces button*
-- *#workspaces button.focused* (use `#workspaces button.active` if using Hyprland)
+- *#workspaces button.active*
 - *#workspaces button.visible*
 - *#workspaces button.urgent*
 - *#workspaces button.persistent*

@@ -18,6 +18,16 @@ Addressed by `image`
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
+| `tooltip` | bool | `true` | Option to enable tooltip on hover. |
+
+#### Script Output
+
+Similar to the **custom** module, output values of the script is **newline** separated.
+The following is the output format:
+
+```
+$path\n$tooltip
+```
 
 #### Examples:
 

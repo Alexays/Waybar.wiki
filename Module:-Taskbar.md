@@ -16,6 +16,7 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 | `on-update` | string | | Command to execute when the module is updated. |
 | `ignore-list` | array[string] | | List of app_id/titles to be invisible. |
 | `app_ids-mapping` | object | | Dictionary of app_id to be replaced with. |
+| `rewrite` | object | | Rules to rewrite the module format output. See **rewrite rules**. |
 
 ## Format replacements:
 | string | replacement |
@@ -38,6 +39,17 @@ Note: Like all format replacements in waybar, `{title:.15}` places a length limi
 | `maximize` | Toggle application's maximized state. |
 | `fullscreen` | Toggle application's fullscreen state. |
 | `close` | Close the application. |
+
+## Rewrite Rules:
+
+`rewrite` is an object where keys are regular expressions and values are rewrite rules if the expression matches. Rules may contain references to captures of the expression.
+
+Regular expression and replacement follow [ECMAScript rules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet) ([formal definition](https://tc39.es/ecma262/#sec-regexp-regular-expression-objects)).
+
+An expression must match fully to trigger the replacement; if no expression matches, the format output is left unchanged.
+
+Invalid expressions (e.g., mismatched parentheses) are ignored.
+
 ## Example:
 ```jsonc
 "wlr/taskbar": {
@@ -52,6 +64,10 @@ Note: Like all format replacements in waybar, `{title:.15}` places a length limi
     ],
     "app_ids-mapping": {
       "firefoxdeveloperedition": "firefox-developer-edition"
+    },
+    "rewrite": {
+        "Firefox Web Browser": "Firefox",
+        "Foot Server": "Terminal"
     }
 }
 ```

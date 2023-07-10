@@ -72,9 +72,19 @@ Addressed by `hyprland/window`
 
 | option             | typeof  | default | description |
 | ------------------ | ------- | ------- | ----------- |
-| `format`           | string  | `{}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
+| `format`           | string  | `{title}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
 | `rewrite`          | object  | `{}`    | Rules to rewrite the module format output. The rules are identical to [those for `sway/window`](https://github.com/Alexays/Waybar/wiki/Module:-Sway#rewrite-rules). |
 | `separate-outputs` | bool    | false   | Show the active window of the monitor the bar belongs to, instead of the focused window. |
+
+#### Format Replacements:
+See the output of "hyprctl clients" for examples
+
+| string           | replacement                              |
+| ---------------- | ---------------------------------------- |
+| `{title}`        | The current title of the focused window. |
+| `{initialTitle}` | The initial title of the focused window. |
+| `{class}`        | The current class of the focused window. |
+| `{initialClass}` | The initial class of the focused window. |
 
 #### Example:
 

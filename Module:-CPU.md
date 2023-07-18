@@ -53,7 +53,7 @@ Using [PangoMarkupFormat](https://github.com/Alexays/Waybar/wiki/Configuration#m
 ```jsonc
 "cpu": {
      "interval": 1,
-     "format": "{icon0}{icon1}{icon2}{icon3}{icon4}{icon5}{icon6}{icon7}{icon8}{icon9}{icon10}{icon11}{icon12}{icon13}{icon14}{icon15}",
+     "format": "{icon0}{icon1}{icon2}{icon3}{icon4}{icon5}{icon6}{icon7}",
      "format-icons": [
           "<span color='#69ff94'>▁</span>", // green
           "<span color='#2aa9ff'>▂</span>", // blue

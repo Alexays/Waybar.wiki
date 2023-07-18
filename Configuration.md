@@ -76,7 +76,7 @@ Example:
 
 ## Module format
 
-You can use [PangoMarkupFormat](https://developer.gnome.org/pango/stable/pango-Markup.html).
+You can use [PangoMarkupFormat](https://docs.gtk.org/Pango/pango_markup.html#pango-markup).
 e.g.
 ```jsonc
 "format": "<span style=\"italic\">{}</span>"

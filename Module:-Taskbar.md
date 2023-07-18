@@ -10,6 +10,7 @@ The `wlr/taskbar` module can be used to add a taskbar based on the foreign-tople
 | `tooltip` | bool | `true` | If set to `false` no tooltip will be shown. |
 | `tooltip-format` | string | `{title}` | The format, how information in the tooltip should be displayed for applications. |
 | `active-first` | bool | `false` | If set to true, always reorder the tasks in the taskbar so that the currently active one is first. Otherwise don't reorder. |
+| `sort-by-app-id` | bool | `false` | If set to true, group tasks by their app_id. Cannot be used with ’active‐first’. |
 | `on-click` | string | | The action which should be triggered when clicking on the applications button in the taskbar with the left mouse button. |
 | `on-click-middle` | string | | The action which should be triggered when clicking on the applications button in the taskbar with the middle mouse button. |
 | `on-click-right` | string | | The action which should be triggered when clicking on the applications button in the taskbar with the right mouse button. |

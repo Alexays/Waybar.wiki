@@ -8,7 +8,7 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `cava_config`            | string  |               | Path where cava configuration file is placed to |
 | `framerate`            | integer  |    30           | Frames per second. Is used as a replacement for `interval` |
 | `autosens`            | integer  |    1           | Will attempt to decrease sensitivity if the bars peak  |
-| `sensitivity`            | integer  |    100           | Manual sensitivity in % |
+| `sensitivity`            | integer  |    100           | Manual sensitivity in %. It's recommended to be omitted when `autosens` = 1 |
 | `bars`            | integer  |    12           | The number of bars |
 | `lower_cutoff_freq`            | long integer  |    50           | Lower cutoff frequencies for lowest bars the bandwidth of the visualizer |
 | `higher_cutoff_freq`            | long integer  |    10000           | Higher cutoff frequencies for highest bars the bandwidth of the visualizer |

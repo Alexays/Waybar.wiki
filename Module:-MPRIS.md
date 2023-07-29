@@ -9,6 +9,8 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | `interval` | integer | | Refresh MPRIS information on a timer.
 | `format` | string | `{player} ({status}) {dynamic}` | The text format.
 | `format-[status]` | string | | The status-specific text format.
+| `tooltip-format` | string | | Format of the default tooltip.
+| `tooltip-format-[status]` | string | | Format of the tooltip when `[status]` is one of `playing`, `paused`, or `stopped`.
 | `on-click` | string | play-pause | Overwrite default action toggles.
 | `on-middle-click` | string | previous track | Overwrite default action toggles.
 | `on-right-click` | string | next track | Overwrite default action toggles.

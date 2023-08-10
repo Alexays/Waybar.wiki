@@ -28,6 +28,7 @@ Addressed by `upower`
      "hide-if-empty": true,
      "tooltip": true,
      "tooltip-spacing": 20
+}
 
 "upower": {
      "native-path": "/org/bluez/hci0/dev_D4_AE_41_38_D0_EF",
@@ -35,6 +36,7 @@ Addressed by `upower`
      "hide-if-empty": true,
      "tooltip": true,
      "tooltip-spacing": 20
+}
 
 "upower": {
      "native-path": "battery_sony_controller_battery_d0o27o88o32ofcoee",

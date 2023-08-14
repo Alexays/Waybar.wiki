@@ -47,18 +47,23 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 | option           | typeof  | default      | description |
 | ---------------- | ------- | -------------| ----------- |
 |`on-click` |string | | Command to execute when you left click on the module|
+|`on-click-release` |string | | Command to execute when you release left button on module|
 |`on-double-click` |string | | Command to execute when you double left click on the module|
 |`on-triple-click` |string | | Command to execute when you triple left click on the module|
 |`on-click-middle` |string | | Command to execute when you middle click on the module using mousewheel|
+|`on-click-middle-release` |string | | Command to execute when you release mousewheel button on the module|
 |`on-double-click-middle` |string | | Command to execute when you double middle click on the module using mousewheel|
 |`on-triple-click-middle` |string | | Command to execute when you triple middle click on the module using mousewheel|
 |`on-click-right` |string | | Command to execute when you right click on the module|
+|`on-click-right-release` |string | | Command to execute when you release right button on the module|
 |`on-double-click-right` |string | | Command to execute when you double right click on the module|
 |`on-triple-click-right` |string | | Command to execute when you triple right click on the module|
 |`on-click-backward` |string | | Command to execute when you click on the module using mouse backward button|
+|`on-click-backward-release` |string | | Command to execute when you release mouse backward button on the module|
 |`on-double-click-backward` |string | | Command to execute when you double click on the module using mouse backward button|
 |`on-triple-click-backward` |string | | Command to execute when you triple click on the module using mouse backward button|
 |`on-click-forward` |string | | Command to execute when you click on the module using mouse forward button|
+|`on-click-forward-release` |string | | Command to execute when you release mouse forward button on the module using|
 |`on-double-click-forward` |string | | Command to execute when you double click on the module using mouse forward button|
 |`on-triple-click-forward` |string | | Command to execute when you triple click on the module using mouse forward button|
 

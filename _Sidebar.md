@@ -15,6 +15,7 @@
     - [Disk](./Module:-Disk)
     - [DWL](./Module:-Dwl)
     - [Gamemode](./Module:-Gamemode)
+    - [Group](./Module:-Group)
     - [Hyprland](./Module:-Hyprland)
     - [Idle Inhibitor](./Module:-Idle-Inhibitor)
     - [Image](./Module:-Image)

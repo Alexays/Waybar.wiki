@@ -16,7 +16,9 @@ Addressed by `hyprland/workspaces`
 | option             | typeof  | default | description |
 | ------------------ | ------- | ------- | ----------- |
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
-| `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)
+| `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
+| `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
+| `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 
 #### Format replacements:
 | string | replacement |

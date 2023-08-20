@@ -13,6 +13,7 @@ Addressed by `keyboard-state`
 | `capslock`     | bool          | `false`                                        | Display the caps lock state. |
 | `scrolllock`   | bool          | `false`                                        | Display the scroll lock state. |
 | `device-path`  | string        | chooses first valid input device               | Which libevdev input device to show the state of. Libevdev devices can be found in /dev/input. The device should support number lock, caps lock, and scroll lock events. |
+| `binding-keys` | array         | [58, 69, 70]                                   | Customize the key to trigger this module, the key number can be find in `/usr/include/linux/input-event-codes.h` or running `sudo libinput debug-events --show-keycodes`. |
 
 ### Format replacements
 | string   | replacement                         |

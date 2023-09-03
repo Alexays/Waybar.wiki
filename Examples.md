@@ -4,7 +4,7 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ## sephid86's configuration:
 
-<a href="https://edgio.clien.net/F01/14417308/384590625e2ac2.png?scale=width[1280],options[limit]"><img src="https://edgio.clien.net/F01/14417308/384590625e2ac2.png?scale=width[1280],options[limit]"/></a>
+<a href="https://edgio.clien.net/F01/14417308/384590625e2ac2.png?scale=width[1280],options[limit]"><img src="https://edgio.clien.net/F01/14417308/384590625e2ac2.png"/></a>
 
 [Config and Style](https://github.com/sephid86/archas/tree/master/skel/.config/waybar)
 

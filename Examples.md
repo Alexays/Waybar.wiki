@@ -2,6 +2,12 @@ Post your example configurations!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
+## sephid86's configuration:
+
+<a href="https://edgio.clien.net/F01/14417308/384590625e2ac2.png?scale=width[1280],options[limit]"><img src="https://edgio.clien.net/F01/14417308/384590625e2ac2.png?scale=width[1280],options[limit]"/></a>
+
+[Config and Style](https://github.com/sephid86/archas/tree/master/skel/.config/waybar)
+
 ## cjbassi's configuration:
 
 <a href="https://i.imgur.com/Qbj43Uz.png"><img src="https://i.imgur.com/Qbj43Uz.png" title="source: imgur.com" /></a>

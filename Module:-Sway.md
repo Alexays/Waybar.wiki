@@ -222,12 +222,15 @@ Addressed by `sway/workspaces`
 
 Additional to workspace name matching, the following `format-icons` can be set.
 
-| port name    | note |
-| ------------ | ---- |
-| `default`    | Will be shown, when no string matches is found. |
-| `urgent`     | Will be shown, when workspace is flagged as urgent|
-| `focused`    | Will be shown, when workspace is focused |
-| `persistent` | Will be shown, when workspace is persistent one. |
+| port name            | note |
+| -------------------- | ---- |
+| `default`            | Will be shown, when no string matches is found. |
+| `urgent`             | Will be shown, when workspace is flagged as urgent|
+| `focused`            | Will be shown, when workspace is focused |
+| `persistent`         | Will be shown, when workspace is persistent one. |
+
+If you don't want these additional icons to override your matched workspace icon for some workspaces, then you can list such workspaces in the
+`high-priority-named` list (like `"high-priority-named": ["1", "2", "3"]`)
 
 #### Persistent workspaces:
 each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
@@ -258,7 +261,8 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
         "5": "",
         "urgent": "",
         "focused": "",
-        "default": ""
+        "default": "",
+        "high-priority-named": ["1", "2"]
     }
 }
 ```

@@ -19,6 +19,7 @@ Addressed by `hyprland/workspaces`
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
+| `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 
 #### Format replacements:
 | string | replacement |
@@ -40,6 +41,41 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `special`    | Will be shown on non-active special workspaces |
 | `persistent` | Will be shown on non-active persistent workspaces |
 
+## Persistent workspaces:
+Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
+```jsonc
+"hyprland/workspaces": {
+    "persistent_workspaces": {
+             "*": 5, // 5 workspaces by default on every monitor
+             "HDMI-A-1": 3 // but only three on HDMI-A-1
+       }
+}
+```
+
+```jsonc
+"hyprland/workspaces": {
+    "persistent_workspaces": {
+      "1": [
+        "DP-3" // workspace 1 shown on DP-3
+      ],
+      "2": [
+        "DP-1" // workspace 2 shown on DP-1
+      ],
+      "3": [
+        "DP-1" // workspace 3 shown on DP-1
+      ],
+    }
+}
+```
+
+```jsonc
+"hyprland/workspaces": {
+   "persistent_workspaces": {
+      "DP-3": [ 1 ], // workspace 1 shown on DP-3
+      "DP-1": [ 2, 3 ], // workspaces 2 and 3 shown on DP-1
+    }
+}
+```
 
 #### Example:
 
@@ -61,58 +97,6 @@ Additional to workspace name matching, the following `format-icons` can be set.
        }
 }
 ```
-<details>
-
-<summary>Alternative persistent_workspaces</summary>
-
-```jsonc
-"hyprland/workspaces": {
-    "all-outputs": false,
-    "format": "{icon}",
-    "format-icons": {
-      "1": "",
-      "2": "",
-      "3": "",
-      "urgent": "",
-      "default": "",
-      "persistent": "persistent",
-      "empty": "empty"
-    },
-    "persistent_workspaces": {
-      "1": [
-        "DP-3"
-      ],
-      "2": [
-        "DP-1"
-      ],
-      "3": [
-        "DP-1"
-      ],
-    }
-  },
-```
-
-```jsonc
-"hyprland/workspaces": {
-    "all-outputs": false,
-    "format": "{icon}",
-    "format-icons": {
-      "1": "",
-      "2": "",
-      "3": "",
-      "urgent": "",
-      "default": "",
-      "persistent": "persistent",
-      "empty": "empty"
-    },
-    "persistent_workspaces": {
-      "DP-3": [ 1 ],
-      "DP-1": [ 2, 3 ],
-    }
-  },
-```
-
-</details>
 
 ### Style
 

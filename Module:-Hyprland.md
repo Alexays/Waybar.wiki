@@ -103,8 +103,10 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 - *#workspaces*
 - *#workspaces button*
 - *#workspaces button.active*
+- *#workspaces button.empty*
 - *#workspaces button.persistent*
 - *#workspaces button.special*
+- *#workspaces button.visible*
 
 ***
 

@@ -15,18 +15,19 @@ Addressed by `hyprland/workspaces`
 
 | option             | typeof  | default | description |
 | ------------------ | ------- | ------- | ----------- |
+| `active-only`      | bool    | `false` | If set to true only active workspace will be shown on bar. Unless a workspace is persistent, visible, or special. Otherwise all workspace groups are shown.|
+| `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
-| `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
-| `active-only`      | bool    | `false` | If set to true only active workspace will be shown on bar. Unless a workspace is persistent, visible, or special. Otherwise all workspace groups are shown.|
-| `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
+| `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
+
 
 #### Format replacements:
 | string | replacement |
 |--------|-------------|
-| `{name}` | Name of workspace assigned by compositor. |
 | `{icon}` | Icon, as defined in *format-icons*. |
+| `{name}` | Name of workspace assigned by compositor. |
 
 
 <a name="module-hyprland-configuration-icons"></a>
@@ -37,10 +38,10 @@ Additional to workspace name matching, the following `format-icons` can be set.
 
 | port name    | note |
 | ------------ | ---- |
-| `default`    | Will be shown when no string matches is found. |
 | `active`     | Will be shown when workspace is active |
-| `special`    | Will be shown on non-active special workspaces |
+| `default`    | Will be shown when no string matches is found. |
 | `persistent` | Will be shown on non-active persistent workspaces |
+| `special`    | Will be shown on non-active special workspaces |
 
 ## Persistent workspaces:
 Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
@@ -130,10 +131,10 @@ See the output of "hyprctl clients" for examples
 
 | string           | replacement                              |
 | ---------------- | ---------------------------------------- |
-| `{title}`        | The current title of the focused window. |
-| `{initialTitle}` | The initial title of the focused window. |
 | `{class}`        | The current class of the focused window. |
 | `{initialClass}` | The initial class of the focused window. |
+| `{initialTitle}` | The initial title of the focused window. |
+| `{title}`        | The current title of the focused window. |
 
 #### Example:
 
@@ -195,8 +196,9 @@ Addressed by `hyprland/language`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current layout's full name is displayed.|
-| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "at-translated-set..."
 | `format-<lang>`  | string  |         | Provide an alternative name to display per language where <lang> is the language of your choosing. Can be passed multiple times with multiple languages as shown by the example below.| 
+| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "at-translated-set..."|
+
 
 #### Example:
 
@@ -236,13 +238,13 @@ Addressed by `hyprland/submap`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `format`         | string  | `{}`    | The format, how information should be displayed. On {} the currently active submap is displayed. |
-| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `on-click`       | string  |         | Command to execute when clicked on the module. |
 | `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
 | `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
+| `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 

@@ -18,6 +18,7 @@ Addressed by `hyprland/workspaces`
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
+| `active-only`      | bool    | `false` | If set to true only active workspace will be shown on bar. Unless a workspace is persistent, visible, or special. Otherwise all workspace groups are shown.|
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 

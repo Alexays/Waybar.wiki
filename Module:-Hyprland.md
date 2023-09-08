@@ -110,6 +110,16 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 - *#workspaces button.special*
 - *#workspaces button.visible*
 
+#### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.
+
+#### Example: 
+
+This order makes it so that my priority of styling is special cases override the norm. If you wanted to include persistent in here, I'd throw it in before empty, personally. 
+
+![image](https://github.com/Alexays/Waybar/assets/1778670/6421e9ce-50be-4086-8045-688338d5fbe7)
+
+![image](https://github.com/Alexays/Waybar/assets/1778670/48c58198-aae4-42ac-802a-33b1e3db5e33)
+
 ***
 
 ## Window

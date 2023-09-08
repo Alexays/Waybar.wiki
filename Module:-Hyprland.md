@@ -42,7 +42,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `default`    | Will be shown when no string matches is found. |
 | `persistent` | Will be shown on non-active persistent workspaces |
 | `special`    | Will be shown on non-active special workspaces |
-| `special`    | Will be shown on non-active urgent workspaces |
+| `urgent`    | Will be shown on non-active urgent workspaces |
 
 ## Persistent workspaces:
 Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs

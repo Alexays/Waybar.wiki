@@ -52,9 +52,27 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 ```
 n.b.: This currently doesn't work if `all-outputs` is true.
 
-## Example:
+## Example for sway:
 ```jsonc
 "wlr/workspaces": {
+  "format": "{icon}",
+  "on-click": "activate",
+  "format-icons": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "urgent": "",
+    "active": "",
+    "default": ""
+  },
+  "sort-by-number": true
+}
+```
+## Example for hyprland:
+```jsonc
+"hyprland/workspaces": {
   "format": "{icon}",
   "on-click": "activate",
   "format-icons": {

@@ -19,7 +19,7 @@ Addressed by `hyprland/workspaces`
 | `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
-| `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
+| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 
 
@@ -49,7 +49,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
 "hyprland/workspaces": {
-    "persistent_workspaces": {
+    "persistent-workspaces": {
              "*": 5, // 5 workspaces by default on every monitor
              "HDMI-A-1": 3 // but only three on HDMI-A-1
        }
@@ -58,7 +58,7 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 
 ```jsonc
 "hyprland/workspaces": {
-    "persistent_workspaces": {
+    "persistent-workspaces": {
       "1": [
         "DP-3" // workspace 1 shown on DP-3
       ],
@@ -74,7 +74,7 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 
 ```jsonc
 "hyprland/workspaces": {
-   "persistent_workspaces": {
+   "persistent-workspaces": {
       "DP-3": [ 1 ], // workspace 1 shown on DP-3
       "DP-1": [ 2, 3 ], // workspaces 2 and 3 shown on DP-1
     }
@@ -95,7 +95,7 @@ Each entry of `persistent_workspace` names a workspace that should always be sho
 		"active": "",
 		"default": ""
 	},
-       "persistent_workspaces": {
+       "persistent-workspaces": {
              "*": 5, // 5 workspaces by default on every monitor
              "HDMI-A-1": 3 // but only three on HDMI-A-1
        }

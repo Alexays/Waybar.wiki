@@ -201,7 +201,7 @@ Addressed by `sway/workspaces`
 | `enable-bar-scroll` | bool | `false` | If set to `false`, you can't scroll to cycle throughout workspaces from the entire bar.<br>If set to `true` this behaviour is enabled. |
 | `disable-markup` | bool    | `false`  | If set to `true`, button label will escape pango markup. |
 | `current-only` | bool | `false` | If set to `true`. Only focused workspaces will be shown. |
-| `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant |
+| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant |
 | `numeric-first` | bool | `false` | If set to `true`, workspaces with a name that starts with a number are displayed in front of workspaces that do not start with a number. |
 | `disable-auto-back-and-forth` | bool | `false` | Whether to disable `workspace_auto_back_and_forth` when clicking on workspaces. If this is set to `true`, clicking on a workspace you are already on won't do anything, even if `workspace_auto_back_and_forth` is enabled in the Sway configuration. |
 | `warp-on-scroll` | bool | `true` | If set to `false`, waybar will ephemerally disable mouse_warping (see `man 5 sway`) while using the scroll wheel to switch workspaces |
@@ -236,7 +236,7 @@ If you don't want these additional icons to override your matched workspace icon
 each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
 "sway/workspaces": {
-    "persistent_workspaces": {
+    "persistent-workspaces": {
         "3": [], // Always show a workspace with name '3', on all outputs if it does not exists
         "4": ["eDP-1"], // Always show a workspace with name '4', on output 'eDP-1' if it does not exists
         "5": ["eDP-1", "DP-2"] // Always show a workspace with name '5', on outputs 'eDP-1' and 'DP-2' if it does not exists

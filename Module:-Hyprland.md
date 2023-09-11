@@ -21,6 +21,7 @@ Addressed by `hyprland/workspaces`
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
+| `sort-by` | string | `DEFAULT` | If set to number, workspaces will sort by number. If set to name, workspaces will sort by name. If set to id, workspaces will sort by id.	If none of those, workspaces will sort with default behavior. 	
 
 
 #### Format replacements:

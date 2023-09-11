@@ -21,7 +21,7 @@ Addressed by `hyprland/workspaces`
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
-| `sort-by` | string | `DEFAULT` | If set to number, workspaces will sort by number. If set to name, workspaces will sort by name. If set to id, workspaces will sort by id.	If none of those, workspaces will sort with default behavior. 	
+| `sort-by` | string | `DEFAULT` | How to sort workspaces |
 
 
 #### Format replacements:
@@ -45,6 +45,18 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `persistent` | Will be shown on non-active persistent workspaces |
 | `special`    | Will be shown on non-active special workspaces |
 | `urgent`    | Will be shown on non-active urgent workspaces |
+
+#### Sort:
+
+How to sort workspaces.
+
+| name    | note |
+| ------------ | ---- |
+| `default`    | Default hyprland/workspaces sorting algorithm with custom prioritization |
+| `id` | Sort workspaces by id |
+| `name` | Sort workspaces by name |
+| `number`     | Sort workspaces by number |
+
 
 ## Persistent workspaces:
 Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs

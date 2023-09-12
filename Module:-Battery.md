@@ -25,6 +25,7 @@ Addressed by `battery`
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 | `tooltip-format` | string  | `{timeTo}` | The tooltip format. |
+| `bat-compatibility` | bool | `false` | Option to enable battery compatibility if not detected. |
 
 #### Format replacements:
 

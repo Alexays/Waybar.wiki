@@ -3,13 +3,13 @@
 
 #### States:
 
-- Every entry (*state*) consits of a `<name>` (typeof: `string`) and a `<value>` (typeof: `integer`).
+- Every entry (*state*) consists of a `<name>` (typeof: `string`) and a `<value>` (typeof: `integer`).
   - The `<value>` determines the percentage value above which a state is applied, except for the battery and pulseaudio modules, for which it is activated *below* the given value.
-  - The state can be adressed as a CSS class in the `style.css`. The name of the CSS class is the `<name>` of the state.
+  - The state can be addressed as a CSS class in the `style.css`. The name of the CSS class is the `<name>` of the state.
     Each class gets activated when the current capacity is equal or below the configured `<value>`.
   - Also each state can have its own `format`.
     Those can be configured via `format-<name>`.
-    Or if you want to differntiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](#module-battery-config-format-custom).
+    Or if you want to differentiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](#module-battery-config-format-custom).
 
 #### Example:
 ```

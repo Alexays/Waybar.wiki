@@ -22,6 +22,9 @@ Addressed by `hyprland/workspaces`
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `sort-by` | string | `DEFAULT` | How to sort workspaces |
+| `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes and map to a new representation. Mapping `firefox` → ` `, for example.
+| `window-rewrite-default` | string | `?` | The default representation to be used when a window does not match any rules configured in `window-rewrite`.
+| `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
 
 
 #### Format replacements:
@@ -29,7 +32,7 @@ Addressed by `hyprland/workspaces`
 |--------|-------------|
 | `{icon}` | Icon, as defined in *format-icons*. |
 | `{name}` | Name of workspace assigned by compositor. |
-
+| `{windows}` | All windows representations (ex. window icons) as configured by the user, separated by whichever separator the user configured. |
 
 <a name="module-hyprland-configuration-icons"></a>
 
@@ -57,6 +60,33 @@ How to sort workspaces.
 | `name` | Sort workspaces by name |
 | `number`     | Sort workspaces by number |
 
+<a name="module-hyprland-window-rewrite-example"></a>
+
+#### Window Rewrite Example
+
+```json
+"hyprland/workspaces": {
+  "format": "<sub>{icon}</sub>\n{windows}",
+  "format-window-separator": "\n",
+  "window-rewrite-default": "",
+  "window-rewrite": {
+    "firefox": "",
+    "foot": "",
+    "code": "󰨞",
+    ...
+  },
+  ...
+}
+```
+
+<details>
+
+<summary>Screenshot</summary>
+
+![](https://user-images.githubusercontent.com/25804378/270065881-acef7b73-e528-4648-82c1-ba70ea9f7804.png)
+
+
+</details>
 
 ## Persistent workspaces:
 Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs

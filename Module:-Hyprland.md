@@ -25,6 +25,7 @@ Addressed by `hyprland/workspaces`
 | `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes and map to a new representation. Mapping `firefox` → ` `, for example.
 | `window-rewrite-default` | string | `?` | The default representation to be used when a window does not match any rules configured in `window-rewrite`.
 | `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
+| `ignore-workspaces` | array | empty | An array of regexes to match against workspace names. If there's a match, the workspace will be ignored and won't be shown in your bar.
 
 
 #### Format replacements:

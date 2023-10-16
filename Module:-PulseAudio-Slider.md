@@ -10,6 +10,9 @@ The volume can be controlled by dragging the slider accross the bar, or clicking
 | `max` | int | 100 | The maximum volume value the slider should display and set. |
 | `orientation` | string | `horizontal` | The orientation of the slider. Can be either `horizontal` or `vertical`. |
 
+> [!NOTE]
+> As well as the JSON configuration, the slider modules are special in the sense that they **require** styling to work. Read more about it [here](https://github.com/Alexays/Waybar/wiki/FAQ#slider-looks-small). The TL;DR is that yoou **need** to set `min-width` and/or `min-height` (depending on whether your slider is vertical or not) for it to display correctly. That's a GTK detail, not an issue with Waybar.
+
 ## EXAMPLES
 
 ```json

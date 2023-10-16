@@ -6,6 +6,7 @@
 - [FAQ](./FAQ)
 - Modules:
     - [Backlight](./Module:-Backlight)
+    - [Backlight/Slider](./Module:-Backlight-Slider)
     - [Battery](./Module:-Battery)
     - [Bluetooth](./Module:-Bluetooth)
     - [Cava](./Module:-Cava)
@@ -27,6 +28,7 @@
     - [MPRIS](./Module:-MPRIS)
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
+    - [PulseAudio/Slider](./Module:-PulseAudio-Slider)
     - [Sndio](./Module:-Sndio)
     - [River](./Module:-River)
     - [Sway](./Module:-Sway)

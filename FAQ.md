@@ -124,4 +124,13 @@ In certain GTK themes, the button.text-button.flat element's min-width property 
 
 ## My Slider doesn't show/looks small/doesn't work properly
 
-Like all widgets in GTK, its width and height is determined in CSS. However, in a surprising turn, it's ever more important that you style your slider widget, otherwise its width and height will be *close to* 0, and it won't work properly when dragging around.
+Like all widgets in GTK, its width and height is determined in CSS. However, in a surprising turn, it's ever more important that you style your slider widget, otherwise its width and height will be *close to* 0, and it won't work properly when dragging around. It's worth noting that only the `trough` CSS Node actually requires any minimum height or width.
+
+Try this if you're experiencing issues with sliders:
+
+```css
+#pulseaudio-slider trough, #backlight-slider trough {
+    min-height: 10px;
+    min-width: 80px;
+}
+```

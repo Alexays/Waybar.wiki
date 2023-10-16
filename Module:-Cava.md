@@ -13,6 +13,7 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `lower_cutoff_freq`            | long integer  |    50           | Lower cutoff frequencies for lowest bars the bandwidth of the visualizer |
 | `higher_cutoff_freq`            | long integer  |    10000           | Higher cutoff frequencies for highest bars the bandwidth of the visualizer |
 | `sleep_timer`            | integer  |    5           | Seconds with no input before cava main thread goes to sleep mode |
+| `hide_on_silence`  | bool  | false  | Hides the widget if no input is present (after sleep_timer elapsed)  |
 | `method`            | string  |    pulse           | Audio capturing method. Possible methods are: pipewire, pulse, alsa, fifo, sndio or shmem |
 | `source`            | string  |    auto           | See cava configuration |
 | `sample_rate`            | long integer  |    44100           | See cava configuration |

@@ -8,6 +8,7 @@
 - [How can I temporarily hide the bars?](#how-can-I-temporarily-hide-the-bars)
 - [How can I reload the configuration without restarting waybar?](#how-can-I-reload-the-configuration-without-restarting-waybar)
 - [Workspace buttons are too wide with some GTK themes](#workspace-buttons-are-too-wide-with-some-gtk-themes)
+- [My Slider doesn't show/looks small/doesn't work properly](#slider-looks-small)
 
 
 ***
@@ -119,3 +120,8 @@ In certain GTK themes, the button.text-button.flat element's min-width property 
   min-width: 20px;
 }
 ```
+<a name="slider-looks-small"></a>
+
+## My Slider doesn't show/looks small/doesn't work properly
+
+Like all widgets in GTK, its width and height is determined in CSS. However, in a surprising turn, it's ever more important that you style your slider widget, otherwise its width and height will be *close to* 0, and it won't work properly when dragging around.

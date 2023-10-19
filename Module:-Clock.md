@@ -35,7 +35,7 @@ Addressed by `clock: calendar`
 | ---------------- | ------- | ---------- | ----------- |
 | `mode`           | string  | month      | Calendar view mode. Possible values: year\|month|
 | `mode-mon-col`   | integer | 3          | Relevant for `mode=year`. Count of months per row|
-| `weeks-pos`      | integer |            | The position where week numbers should be displayed. Disabled when is empty. Possible values: left\|right|
+| `weeks-pos`      | string  |            | The position where week numbers should be displayed. Disabled when is empty. Possible values: left\|right|
 | `on-scroll`      | integer | 1          | Value to scroll months/years forward/backward. Can be negative. Is configured under `on-scroll` option|
 
 Addressed by `clock: calendar: format`

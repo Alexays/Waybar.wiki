@@ -80,3 +80,4 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
 - `#taskbar button.minimized`
 - `#taskbar button.maximized`
 - `#taskbar button.fullscreen`
+- `#taskbar.empty`

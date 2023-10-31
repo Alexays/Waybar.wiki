@@ -48,7 +48,13 @@ fftw3
 ```
 
 ### Solving issues
-* on start Waybar throws an exception "error while loading shared libraries: libcava.so: cannot open shared object file: No such file or diretory". It might happen when libcava for some reason hasn't been registered in the system. `sudo ldconfig` should help
+* on start Waybar throws an exception "error while loading shared libraries: libcava.so: cannot open shared object file: No such file or directory".
+  - It might happen when libcava for some reason hasn't been registered in the system. `sudo ldconfig` should help
+  - Waybar with cava dependency is installed into /usr/local. In order to solve issue here:
+    1. Drop local cava library. `sudo rm -rfv /usr/local/include/cava`, `sudo rm -rfv /usr/local/lib64/pkgconfig/cava.pc`, `sudo rm -rfv /usr/local/lib64/libcava.so`
+    1. Setup prefix where waybar should be installed. `meson configure build -Dprefix="/usr"`
+    1. Do build waybar. `make`
+    1. Install waybar into the system. `sudo meson install -C build`
 * waybar is starting but cava module doesn't react on the music.
   - In such case for at first need to make sure usual cava application is working as well
   - If so, need to comment all configuration options. Uncomment `cava_config` and provide the path to the working cava config

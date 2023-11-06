@@ -95,5 +95,6 @@ n.b.: This currently doesn't work if `all-outputs` is true.
 - *#workspaces button.active*
 - *#workspaces button.visible*
 - *#workspaces button.urgent*
+- *#workspaces button.empty*
 - *#workspaces button.persistent*
 - *#workspaces button.hidden*

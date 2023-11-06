@@ -29,6 +29,7 @@
     - [Network](./Module:-Network)
     - [PulseAudio](./Module:-PulseAudio)
     - [PulseAudio/Slider](./Module:-PulseAudio-Slider)
+    - [Privacy](./Module:-Privacy)
     - [Sndio](./Module:-Sndio)
     - [River](./Module:-River)
     - [Sway](./Module:-Sway)

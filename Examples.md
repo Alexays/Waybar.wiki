@@ -168,4 +168,18 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 
 [Config](https://github.com/hajosattila/dotfiles/blob/main/config) and [Styles](https://github.com/hajosattila/dotfiles/blob/main/style.css). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
 
+## bwc9876's configuration:
+Top Bar
+![Top Bar](https://github.com/Alexays/Waybar/assets/25644444/0bf15abc-9953-437d-a6fa-62a7003fbad2)
+
+Bottom Bar
+![Bottom Bar](https://github.com/Alexays/Waybar/assets/25644444/f9c48a62-42c6-44a8-8c5f-cb30e04f391e)
+
+[Waybar Folder](https://github.com/Bwc9876/nix-conf/tree/main/res/waybar)
+
+The icon theme used for the taskbar is [Candy Icons](https://github.com/EliverLara/candy-icons).  
+Requires a [nerd font](https://www.nerdfonts.com/#home) to render all the icons.  
+Also requires KDE Connect for the custom-kdeconnect module.  
+
+
 

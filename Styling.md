@@ -13,9 +13,7 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/9y9w0r/sway_first_rice_on_my_super_old_macbook_air/
  - https://www.reddit.com/r/unixporn/comments/a2c9kl/sway_in_the_wild/
  - https://www.reddit.com/r/unixporn/comments/a7nv6h/sway_getting_ready_for_production/
- - https://www.reddit.com/r/unixporn/comments/aa9xcf/sway_let_me_solarize_you/
  - https://www.reddit.com/r/unixporn/comments/ac2pez/swaywaybarsway_with_kitty_awesome/
- - https://www.reddit.com/r/unixporn/comments/b50nhy/sway_waybar_in_vertical_mode/
  - https://www.reddit.com/r/unixporn/comments/bmtfgd/sway_been_a_while/
  - https://www.reddit.com/r/unixporn/comments/crkjqm/sway_space_gruvbox/
  - https://www.reddit.com/r/unixporn/comments/crmfhl/swayrepost_due_to_a_privacy_issue_arch_linux_sway/
@@ -25,7 +23,6 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/cyevtf/sway_my_new_rice/
  - https://www.reddit.com/r/unixporn/comments/cydh34/sway_update_base16dracula/
  - https://www.reddit.com/r/unixporn/comments/cz5vmp/sway_solarized_light_desktop/
- - https://www.reddit.com/r/unixporn/comments/cz93xa/sway_gruvbox_dark_waybar_with_qbittorrent_stats/
  - https://www.reddit.com/r/unixporn/comments/d0fuc1/sway_mario_plays_the_blues/
  - https://www.reddit.com/r/unixporn/comments/d0lxbf/sway_symbolic_links_save_lives_pywal_mako/
 
@@ -209,6 +206,5 @@ window#waybar {
 }
 ```
 
-For a more complete example, see [this Waybar config](https://git.sr.ht/~troels/dotfiles/tree/master/.config/waybar/style.css).
 
 For a list of valid Gtk theme variables, check out [Gnome's stylesheet on Gitlab](https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss).

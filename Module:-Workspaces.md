@@ -12,7 +12,7 @@ Note: To use this module, your compositor has to implement the `ext_workspace_un
 | `sort-by-number` | bool | `false` | 	If set to true, workspace names will be sorted numerically. Takes presedence over any other sort-by option. |
 | `all-outputs`         | bool  | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown. |
 | `active-only`         | bool  | `false` | If set to true only active or urgent workspaces will be shown. |
-| `persistent_workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
+| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
 
 ## Format replacements:
 | string | replacement |
@@ -40,10 +40,10 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | `close` | Close the workspace. |
 
 ## Persistent workspaces:
-Each entry of `persistent_workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
+Each entry of `persistent-workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
 "wlr/workspaces": {
-    "persistent_workspaces": {
+    "persistent-workspaces": {
         "3": [], // Always show a workspace with name '3', on all outputs if it does not exists
         "4": ["eDP-1"], // Always show a workspace with name '4', on output 'eDP-1' if it does not exists
         "5": ["eDP-1", "DP-2"] // Always show a workspace with name '5', on outputs 'eDP-1' and 'DP-2' if it does not exists

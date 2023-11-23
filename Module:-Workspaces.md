@@ -13,7 +13,7 @@ Note: To use this module, your compositor has to implement the `ext_workspace_un
 | `all-outputs`         | bool  | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown. |
 | `active-only`         | bool  | `false` | If set to true only active or urgent workspaces will be shown. |
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
-| `persistent_workspaces` | json (see below) | empty | Deprecated: same functionality as `persistent_workspaces`. |
+| `persistent_workspaces` | json (see below) | empty | Deprecated: same functionality as `persistent-workspaces`. |
 
 ## Format replacements:
 | string | replacement |

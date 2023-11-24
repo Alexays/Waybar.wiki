@@ -427,4 +427,5 @@ A simpler version, that only shows the number of windows when there is at least 
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
 * [Pacman and AUR updates](https://github.com/L11R/waybar-updates)
 * [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)
+* [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
 

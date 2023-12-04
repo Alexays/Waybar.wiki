@@ -12,6 +12,7 @@ Addressed by `upower`
 | `tooltip`         | bool    | true                | Option to disable tooltip on hover. |
 | `tooltip-spacing` | integer | 4                   | Defines the spacing between the tooltip device name and device battery status. |
 | `tooltip-padding` | integer | 4                   | Defines the spacing between the tooltip window edge and the tooltip content. |
+| `show-icon`       | bool    | true                | Option to disable battery icon. |
 
 #### Format replacements:
 
@@ -41,6 +42,13 @@ Addressed by `upower`
 "upower": {
      "native-path": "battery_sony_controller_battery_d0o27o88o32ofcoee",
      "icon-size": 20,
+     "hide-if-empty": true,
+     "tooltip": true,
+     "tooltip-spacing": 20
+}
+
+"upower": {
+     "show-icon": false,
      "hide-if-empty": true,
      "tooltip": true,
      "tooltip-spacing": 20

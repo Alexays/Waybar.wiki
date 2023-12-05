@@ -9,6 +9,7 @@ Addressed by `upower`
 | `format`          | string  | {percentage}        | The text format. |
 | `format-alt`      | string  | {percentage} {time} | The text format when toggled. |
 | `hide-if-empty`   | bool    | true                | Defines visibility of the module if no devices can be found. |
+| `on-click`        | string  |                     | Command to execute when clicked on the module. |
 | `tooltip`         | bool    | true                | Option to disable tooltip on hover. |
 | `tooltip-spacing` | integer | 4                   | Defines the spacing between the tooltip device name and device battery status. |
 | `tooltip-padding` | integer | 4                   | Defines the spacing between the tooltip window edge and the tooltip content. |

@@ -21,7 +21,7 @@ The drawer configuration makes the group show only the first module by default, 
 
 <summary>Config used in GIF</summary>
 
-```json
+```jsonc
 "group/group-power": {
     "orientation": "inherit",
     "drawer": {

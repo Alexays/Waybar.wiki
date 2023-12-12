@@ -37,15 +37,7 @@ Addressed by `custom/<name>`
 
 `class` is a CSS class, to apply different styles in `style.css`
 
-#### Format replacements:
-
-| string             | replacement |
-| ------------------ | ----------- |
-| `{}` | Output of the script. |
-| `{percentage}` | Percentage which can be set via a json return-type. |
-| `{icon}` | An icon from 'format-icons' according to percentage. |
-
-#### Continuous script
+#### Continuous script:
 
 The `exec` script may be continuous (i.e. contain some kind of infinite loop). The display will be updated for each new line of data on stdout (following the chosen [`return-type`](#module-custom-config-return-type)).
 
@@ -63,16 +55,23 @@ loop do
 end
 ```
 
-#### Style
+#### Format replacements:
+
+| string             | replacement |
+| ------------------ | ----------- |
+| `{}` | Output of the script. |
+| `{percentage}` | Percentage which can be set via a json return-type. |
+| `{icon}` | An icon from 'format-icons' according to percentage. |
+
+### Style
 
 - `#custom-<name>`
 - `#custom-<name>.<class>`
   - `<class>` can be set by the script. For more information see [`return-type`](#module-custom-config-return-type)
 
+### Examples:
 
-#### Examples:
-
-##### dunst:
+#### dunst:
 `~/.config/waybar/config`
 ```jsonc
 "custom/dunst": {
@@ -118,7 +117,7 @@ dbus-monitor path='/org/freedesktop/Notifications',interface='org.freedesktop.DB
   done
 ```
 
-##### Generic MediaPlayer:
+#### Generic MediaPlayer:
 Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
 ```jsonc
 "custom/media": {
@@ -135,7 +134,7 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
 }
 ```
 
-##### Spotify:
+#### Spotify:
 ```jsonc
 "custom/spotify": {
     "format": "{icon} {}",
@@ -152,7 +151,7 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "exec-if": "pgrep spotify"
 }
 ```
-##### mpd:
+#### mpd:
 
 ```jsonc
 "custom/mpd": {
@@ -165,7 +164,7 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "on-click-right": "sonata"
 }   
 ```
-##### cmus:
+#### cmus:
 ```jsonc
 "custom/cmus": {
     "format": "♪ {}",
@@ -177,7 +176,7 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "escape": true                                       //handle markup entities
 }
 ```
-##### MPRIS controller
+#### MPRIS controller
 ```jsonc
 "custom/media": {
     "format": "{icon}{}",
@@ -192,7 +191,7 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
 }
 ```
 
-##### Pipewire:
+#### Pipewire:
 Uses Wireplumber
 
 `~/.config/waybar/config`
@@ -253,7 +252,7 @@ done
 exit 0
 ```
 
-##### Pacman
+#### Pacman
 ```jsonc
 "custom/pacman": {
     "format": "{}  ",
@@ -274,7 +273,7 @@ exit 0
 ```
 You can use the signal and update the number of available packages with `pkill -RTMIN+8 waybar`.
 
-##### DeaDBeeF
+#### DeaDBeeF
 
 ```jsonc
 "custom/deadbeef": {
@@ -289,7 +288,7 @@ You can use the signal and update the number of available packages with `pkill -
 ```
 
 
-##### VPN indicator
+#### VPN indicator
 
 (the indicator is quite silly and only checks whether a tunnel exists or not) 
 
@@ -303,7 +302,7 @@ You can use the signal and update the number of available packages with `pkill -
 }
 ```
 
-##### Github notifications
+#### Github notifications
 
 ```jsonc
 "custom/github": {
@@ -329,7 +328,7 @@ if [[ "$count" != "0" ]]; then
 fi
 ```
 
-##### Weather
+#### Weather
 
 Replace `Berlin+Germany` with your own city.
 
@@ -365,7 +364,7 @@ done
 echo "{\"text\":\"error\", \"tooltip\":\"error\"}"
 ```
 
-##### Sway Scratchpad Indicator:
+#### Sway Scratchpad Indicator:
 
 Requires [`jq`](https://stedolan.github.io/jq/)
 
@@ -392,7 +391,7 @@ A simpler version, that only shows the number of windows when there is at least 
 }
 ```
 
-##### Sway output scaling toggle
+#### Sway output scaling toggle
 
 ```jsonc
 "custom/output-scale": {
@@ -415,7 +414,7 @@ A simpler version, that only shows the number of windows when there is at least 
 3. Change the index `[0]` in `exec` and `on-click` if you have more than one output, and need to adjust non-zero output.
 
 
-##### Display current Pulseaudio sink and cycle between sinks on click
+#### Display current Pulseaudio sink and cycle between sinks on click
 
 ```jsonc
 "custom/pulseaudio-cycle": {
@@ -428,7 +427,7 @@ A simpler version, that only shows the number of windows when there is at least 
 }
 ```
 
-##### See also
+#### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))
 * [Weather with detailed forecast](https://github.com/bjesus/wttrbar) (using [wttr.in](https://github.com/chubin/wttr.in))

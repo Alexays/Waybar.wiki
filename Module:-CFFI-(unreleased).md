@@ -4,9 +4,9 @@ The `cffi` module gives full control of a GTK widget to a third-party dynamic li
 
 Addressed by `cffi/<name>`
 
-| option           | typeof  | default | description |
-| ---------------- | ------- | ------- | ----------- |
-| `module_path`           | string  |                    |         | The path to the dynamic library to load to control the widget. |
+|     option    | typeof | default |                          description                           |
+|---------------|--------|---------|----------------------------------------------------------------|
+| `module_path` | string |         | The path to the dynamic library to load to control the widget. |
 
 Some additional configuration may be required depending on the cffi dynamic library being used.
 

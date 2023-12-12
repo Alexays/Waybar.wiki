@@ -50,11 +50,22 @@ Addressed by `river/tags`
 | `num-tags`       | integer  | `9`     | The number of tags that should be displayed. Max 32.
 | `tag-labels`     | array    |         | The label to display for each tag.
 | `disable-click`  | bool     | `false` | If set to false, you can left click to set focused tag. Right click to toggle tag focus. If set to true this behaviour is disabled.
+| `set-tags`       | array    |         | The tags to set when left clicking on the corresponding label.
+| `toggle-tags`    | array    |         | The tags to toggle when right clicking on the corresponding label.
+
 
 #### Example:
+This enables 5 tags and to support sticky tag (tag 32) set-tags is set with the 32 bit true so it will always be selected. 
 ```json
 "river/tags": {
-    "num-tags": 5
+    "num-tags": 5,
+    "set-tags": [
+      2147483649,
+      2147483650,
+      2147483652,
+      2147483656,
+      2147483664
+    ]
 }
 ```
 

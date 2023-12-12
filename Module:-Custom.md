@@ -45,7 +45,25 @@ Addressed by `custom/<name>`
 | `{percentage}` | Percentage which can be set via a json return-type. |
 | `{icon}` | An icon from 'format-icons' according to percentage. |
 
-### Style
+#### Continuous script
+
+The `exec` script may be continuous (i.e. contain some kind of infinite loop). The display will be updated for each new line of data on stdout (following the chosen [`return-type`](#module-custom-config-return-type)).
+
+The `interval` option does not work with continuous script (no need to call it several times… as it will continuously run). However you might want to set the `restart-interval` to start again the script if it stops after some time.
+
+Be warned that some technologies use a buffer for their output. If your module displays nothing even if your script is working as expected, the output might be hold temporarily in a buffer. Look for the correct way to flush the output buffer for your language of choice.
+
+For example, in ruby you can do the following thing:
+
+```ruby
+loop do
+  puts { text: 'My module text', class: 'class', … }.to_json
+  $stdout.flush
+  sleep 5
+end
+```
+
+#### Style
 
 - `#custom-<name>`
 - `#custom-<name>.<class>`

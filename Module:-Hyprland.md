@@ -22,7 +22,7 @@ Addressed by `hyprland/workspaces`
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `sort-by` | string | `DEFAULT` | How to sort workspaces |
-| `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes and map to a new representation. Mapping `firefox` → ` `, for example.
+| `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes (and/or titles, [see below](#module-hyprland-window-rewrite) and map to a new representation. Mapping `firefox` → ` `, for example.
 | `window-rewrite-default` | string | `?` | The default representation to be used when a window does not match any rules configured in `window-rewrite`.
 | `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
 | `ignore-workspaces` | array | empty | An array of regexes to match against workspace names. If there's a match, the workspace will be ignored and won't be shown in your bar.
@@ -34,6 +34,25 @@ Addressed by `hyprland/workspaces`
 | `{icon}` | Icon, as defined in *format-icons*. |
 | `{name}` | Name of workspace assigned by compositor. |
 | `{windows}` | All windows representations (ex. window icons) as configured by the user, separated by whichever separator the user configured. |
+
+<a name="module-hyprland-window-rewrite"></a>
+
+#### Window Rewrite Rules
+
+The rules are regexes that may match against class, title, or both in order to fine tune window representation. In order to understand them, let's break the possible rules in 4 categories:
+
+| How it appears in config | Category |
+| --- | --- |
+| `something` | Vague |
+| `class<something>` | Class-only |
+| `title<something>` | Title-only |
+| `class<something1> title<something2>` | Hybrid |
+
+When a user's config only contains "vague" rules, they will be used to match against windows **classes**. This is both for backwards compatibility and performance reasons: this feature originally supported only classes, since they *usually* don't change during a program's lifetime. When the title config was introduced, matching preivously existing rules to both classes and titles wound cause a whole lot of "wrong" matches, so it's disabled by default. Additionally, matching against the title requires listening to window title changes via Hyprland's IPC, which is not necessary when not in use. 
+
+When the config contains **at least one** "title-only" or "hybrid" rewrite rule, then all of the "vague" rules will match against **both class and title**. Though confusing at first, this is in place to allow users to define vague rules, where it doesn't matter whether the class or title matched.
+
+Examples that use all 4 categories are available [below](#module-hyprland-window-rewrite-example).
 
 <a name="module-hyprland-configuration-icons"></a>
 
@@ -71,11 +90,12 @@ How to sort workspaces.
   "format-window-separator": "\n",
   "window-rewrite-default": "",
   "window-rewrite": {
-    "firefox": "",
-    "foot": "",
+    "title<.*youtube.*>": "", // Windows whose titles contain "youtube"
+    "class<firefox>": "", // Windows whose classes are "firefox"
+    "class<firefox> title<.*github.*>": "", // Windows whose class is "firefox" and title contains "github". Note that "class" always comes first.
+    "foot": "", // Windows that contain "foot" in either class or title. For optimization reasons, it will only match against a title if at least one other window explicitly matches against a title.
     "code": "󰨞",
-    ...
-  },
+	},
   ...
 }
 ```

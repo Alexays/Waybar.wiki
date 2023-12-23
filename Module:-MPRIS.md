@@ -12,8 +12,8 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | `tooltip-format` | string | | Format of the default tooltip.
 | `tooltip-format-[status]` | string | | Format of the tooltip when `[status]` is one of `playing`, `paused`, or `stopped`.
 | `on-click` | string | play-pause | Overwrite default action toggles.
-| `on-middle-click` | string | previous track | Overwrite default action toggles.
-| `on-right-click` | string | next track | Overwrite default action toggles.
+| `on-click-middle` | string | previous track | Overwrite default action toggles.
+| `on-click-right` | string | next track | Overwrite default action toggles.
 | `player-icons` | map[string]string | | Allows setting `{player-icon}` based on player-name property.
 | `status-icons` | map[string]string | | Allows setting `{status-icon}` based on player status (`playing`, `paused`, `stopped`).
 | `dynamic-order` | list[string] | `["title", "artist", "album", "position", "length"]` | Choose the order of items in `{dynamic}`, separated by `{dynamic-separator}`. If `position` and `length` are present and adjacent (in order), they will appear in the format `<small>[{position}/{length}]</small>`.

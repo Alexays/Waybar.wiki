@@ -4,6 +4,7 @@ Which Distro are you using?
 - [Arch](#arch)
 - [Fedora](#fedora)
 - [Fedora Silverblue](#fedora-silverblue)
+- [FreeBSD](freebsd)
 - [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
 - [Ubuntu](#ubuntu)
@@ -45,6 +46,12 @@ A customised ostree image could be prepared already including Waybar. You can do
 ## Gentoo
 
 On Gentoo, the package is in the official repositories. Install with `emerge -a waybar`. Note that all versions are currently unstable, so you will have to accept keywords for it.
+
+## FreeBSD
+You may also need to run `pkg add pavucontrol` for volume control if not yet installed. 
+```sh
+pkg add waybar
+```
 
 ## openSUSE
 

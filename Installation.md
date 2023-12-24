@@ -48,9 +48,9 @@ A customised ostree image could be prepared already including Waybar. You can do
 On Gentoo, the package is in the official repositories. Install with `emerge -a waybar`. Note that all versions are currently unstable, so you will have to accept keywords for it.
 
 ## FreeBSD
-You may also need to run `pkg add pavucontrol` for volume control if not yet installed. 
+You may also need to run `pkg install pavucontrol` for volume control if not yet installed. 
 ```sh
-pkg add waybar
+pkg install waybar
 ```
 
 ## openSUSE

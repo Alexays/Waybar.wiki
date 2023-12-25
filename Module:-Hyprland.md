@@ -228,7 +228,6 @@ See the output of "hyprctl clients" for examples
 ### Style
 
 - `#window`
-- `#window.empty` When no windows are in the workspace
 
 The following classes can apply styles to *the entire Waybar* (see [the Sway module's page](https://github.com/Alexays/Waybar/wiki/Module:-Sway#style-1) for more info):
 - `window#waybar.empty` When no windows are in the workspace
@@ -256,6 +255,11 @@ window#waybar.kitty {
 window#waybar.chromium {
     background-color: #eeeeee;
     color: #000000;
+}
+
+/* make window module transparent when no windows present */
+window#waybar.empty #window {
+    background-color: transparent;
 }
 ```
 

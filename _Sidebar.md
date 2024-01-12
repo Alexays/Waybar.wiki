@@ -31,6 +31,7 @@
     - [PulseAudio/Slider](./Module:-PulseAudio-Slider)
     - [Privacy](./Module:-Privacy)
     - [Sndio](./Module:-Sndio)
+    - [Systemd failed units](./Module:-Systemd-failed-units)
     - [River](./Module:-River)
     - [Sway](./Module:-Sway)
     - [Temperature](./Module:-Temperature)

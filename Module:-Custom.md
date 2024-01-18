@@ -449,4 +449,4 @@ A simpler version, that only shows the number of windows when there is at least 
 * [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)
 * [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
 * [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip and notifications)
-
+* [waybar-stopwatch](https://github.com/raffaem/waybar-stopwatch)

@@ -97,3 +97,8 @@ The tooltip format can be changed similarly to the label format. The best fittin
   - `<state>` can be defined in the `config`. For more information see [`states`](#module-battery-config-states)
 - `#battery.<status>.<state>`
   - Combination of both `<status>` and `<state>`.
+
+The following classes can apply styles to _the entire Waybar_:
+
+- `window#waybar.battery-<state>`
+  - `<state>` can be defined in the `config`, as previously mentioned.

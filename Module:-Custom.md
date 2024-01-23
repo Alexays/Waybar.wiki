@@ -76,7 +76,7 @@ end
 If your module is self-looping, and it doesn't even show up in the bar, check that:
 
 1. Its configuration do __not__ include an `interval` parameter
-2. Output to stdout is not buffered (see [https://github.com/Alexays/Waybar/discussions/2358](#2358))
+2. Output to stdout is not buffered (see [#2358](https://github.com/Alexays/Waybar/discussions/2358))
 
 ### Examples:
 

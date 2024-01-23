@@ -437,9 +437,6 @@ A simpler version, that only shows the number of windows when there is at least 
 ```
 
 #### See also
-* jbirnick's [waybar-timer](https://github.com/jbirnick/waybar-timer) (interactive)
-* ponas-niekas's [waybar-timer](https://github.com/ponas-niekas/waybar-timer)
-* [Todoist](https://github.com/jbirnick/waybar-todoist)
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))
 * [Weather with detailed forecast](https://github.com/bjesus/wttrbar) (using [wttr.in](https://github.com/chubin/wttr.in))
@@ -459,3 +456,6 @@ A simpler version, that only shows the number of windows when there is at least 
 * [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
 * [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip and notifications)
 * [waybar-stopwatch](https://github.com/raffaem/waybar-stopwatch)
+* ponas-niekas's [waybar-timer](https://github.com/ponas-niekas/waybar-timer)
+* jbirnick's [waybar-timer](https://github.com/jbirnick/waybar-timer) (interactive)
+* [Todoist](https://github.com/jbirnick/waybar-todoist)

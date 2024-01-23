@@ -63,4 +63,5 @@ echo "/tmp/cover.jpeg"
 ### Style
 
 - `#image`
+- `#image.empty`
 

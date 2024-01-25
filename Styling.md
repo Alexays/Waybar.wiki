@@ -180,11 +180,21 @@ tooltip label {
     color: white;
     animation-name: blink;
     animation-duration: 0.5s;
-    animation-timing-function: linear;
+    animation-timing-function: steps(12);
     animation-iteration-count: infinite;
     animation-direction: alternate;
 }
 ```
+
+## Reduce CPU usage in animation
+
+`animation-timing-function` can be used with `steps()` instead of `linear` to reduce CPU usage. Like this:
+
+```
+    animation-timing-function: steps(12);
+```
+
+Higher the value of steps used, smoother the animation will be and more the cpu usage.
 
 ## Making Waybar follow the Gtk theme
 

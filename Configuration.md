@@ -39,6 +39,7 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `ipc`     |  bool | `false` | Option to subscribe to the Sway IPC bar configuration and visibility events and control waybar with `swaymsg bar` commands.<br />Requires `bar_id` value from sway configuration to be either passed with the `-b` commandline argument or specified with the `id` option.<br />See [#1244](https://github.com/Alexays/Waybar/pull/1244) for the documentation and configuration examples. |
 | `id`      | string|  | `bar_id` for the Sway IPC. Use this if you need to override the value passed with the `-b bar_id` commandline argument for the specific bar instance. |
 | `include` | array |  | Paths to additional configuration files.<br/>Each file can contain a single object with any of the bar configuration options. In case of duplicate options, the first defined value takes precedence, i.e. including file -> first included file -> etc. Nested includes are permitted, but make sure to avoid circular imports.<br/>For a multi-bar config, the `include` directive affects only current bar configuration object. |
+| `reload_style_on_change` | bool | `false` | Option to enable reloading the css style if a modification is detected on the style sheet file or any imported css files. |
 
 ## Module Config
 It's suggested do not mix config for the same mouse button.

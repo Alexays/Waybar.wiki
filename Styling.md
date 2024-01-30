@@ -188,13 +188,18 @@ tooltip label {
 
 ## Reduce CPU usage in animation
 
+Animations using the CSS properties `animation-*` may lead to high CPU usage. This does not depend on Waybar, rather on the CSS engine that will render the element everytime it changes state.
 `animation-timing-function` can be used with `steps()` instead of `linear` to reduce CPU usage. Like this:
 
 ```
     animation-timing-function: steps(12);
 ```
 
-Higher the value of steps used, smoother the animation will be and more the cpu usage.
+The higher the value of `steps()`, the smoother the animation will be, but also CPU usage will increase. Alternatively decrease the frequency of state changes by increasing their duration. Like this:
+
+```
+    animation-duration: 3.0s;
+```
 
 ## Making Waybar follow the Gtk theme
 

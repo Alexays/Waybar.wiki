@@ -422,7 +422,6 @@ A simpler version, that only shows the number of windows when there is at least 
 2. Update the correct output from `DP-1` to the one you have.
 3. Change the index `[0]` in `exec` and `on-click` if you have more than one output, and need to adjust non-zero output.
 
-
 #### Display current Pulseaudio sink and cycle between sinks on click
 
 ```jsonc
@@ -435,6 +434,25 @@ A simpler version, that only shows the number of windows when there is at least 
     "on-click": "pactl --format=json list sinks short | jq -cM --unbuffered \"[.[].name] | .[((index(\\\"$(pactl get-default-sink)\\\")+1)%length)]\" | xargs pactl set-default-sink"
 }
 ```
+
+#### Calendar with CalDAV integration
+
+Requires [plann](https://github.com/tobixen/plann)
+
+```
+#!/usr/bin/env bash
+
+PLANN=$HOME/.pyenv/versions/plann/bin/plann
+
+printf '{"text":"'
+printf "󰸘 $(date +'%m-%d (%a)') "
+printf "󰅐 $(date +'%H:%M')"
+printf '",'
+printf '"tooltip":"%s"' "$($PLANN --caldav-url CALDAV_URL --caldav-username CALDAV_USER --caldav-password CALDAV_PASSWORD --calendar-name 'CALDAV_CALENDAR_NAME' agenda | head --lines -1 | sed 's/$/\\n/' | tr -d '\n' | head --bytes -2)"
+printf '}'
+```
+
+Remove `--calendar-name` option to displays the last events across all calendars.
 
 #### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
@@ -451,7 +469,7 @@ A simpler version, that only shows the number of windows when there is at least 
 * [Screenrecorder](https://gist.github.com/raffaem/bb9c35c6aab663efd7a0400c33d248a1) (record your screen into a file)
 * [Sway WM adaptive sync toggle](https://github.com/vkraven/swankybar) (using Sway IPC)
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
-* [Pacman and AUR updates](https://github.com/L11R/waybar-updates)
+* [Pacman and AUR updates](https://github.com/L11R/wmaestralaybar-updates)
 * [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)
 * [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
 * raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip and notifications)

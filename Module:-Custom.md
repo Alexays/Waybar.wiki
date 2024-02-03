@@ -472,7 +472,7 @@ Remove `--calendar-name` option to displays the last events across all calendars
 * [Pacman and AUR updates](https://github.com/L11R/wmaestralaybar-updates)
 * [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)
 * [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
-* raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip and notifications)
+* raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip, synced lyrics and notifications)
 * raffaem's [waybar-stopwatch](https://github.com/raffaem/waybar-stopwatch)
 * raffaem's [waybar-screenrecorder](https://github.com/raffaem/waybar-screenrecorder)
 * ponas-niekas's [waybar-timer](https://github.com/ponas-niekas/waybar-timer)

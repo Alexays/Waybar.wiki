@@ -454,6 +454,21 @@ printf '}'
 
 Remove `--calendar-name` option to displays the last events across all calendars.
 
+
+#### Measure power draw (of PC for example) on Tuya Smart power plug over Zigbee2MQTT
+
+Requires [mosquitto](https://github.com/eclipse/mosquitto) and [jq](https://github.com/jqlang/jq)
+```
+"custom/tuya": {
+    "format": "{}w",
+    "exec": "mosquitto_sub -h YOUR_HOST -t 'zigbee2mqtt/YOUR_SMART_DEV' | jq '.power' --unbuffered",
+    "exec-if": "exit 0",
+    "restart-interval": 60,
+    "escape": true,
+}
+```
+
+
 #### See also
 * [Next calendar events](https://gist.github.com/bjesus/178a9bd3453470d74803945dbbf9ed40) (using [khal](https://github.com/pimutils/khal))
 * [Chromecast currently playing](https://gist.github.com/bjesus/beb8f9d9542841f568492707bdec4783) (using [catt](https://github.com/skorokithakis/catt/))

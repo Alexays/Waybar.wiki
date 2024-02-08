@@ -493,3 +493,4 @@ Requires [mosquitto](https://github.com/eclipse/mosquitto) and [jq](https://gith
 * ponas-niekas's [waybar-timer](https://github.com/ponas-niekas/waybar-timer)
 * jbirnick's [waybar-timer](https://github.com/jbirnick/waybar-timer) (interactive)
 * [Todoist](https://github.com/jbirnick/waybar-todoist)
+* [waybar-hyprland-lidswitch](https://github.com/raffaem/waybar-hyprland-lidswitch)

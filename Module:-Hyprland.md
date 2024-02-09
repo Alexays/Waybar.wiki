@@ -175,6 +175,7 @@ Each entry of `persistent-workspace` names a workspace that should always be sho
 - *#workspaces button.persistent*
 - *#workspaces button.special*
 - *#workspaces button.visible*
+- *#workspaces button.urgent*
 
 #### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.
 

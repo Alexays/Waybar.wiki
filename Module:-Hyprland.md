@@ -84,7 +84,7 @@ How to sort workspaces.
 
 #### Window Rewrite Example
 
-```json
+```jsonc
 "hyprland/workspaces": {
   "format": "<sub>{icon}</sub>\n{windows}",
   "format-window-separator": "\n",

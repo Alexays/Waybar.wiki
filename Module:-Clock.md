@@ -13,7 +13,7 @@ Addressed by `clock`
 | option           | typeof  | default    | description |
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
-| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options below. |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options [here](https://fmt.dev/latest/syntax.html#chrono-specs). |
 | `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |
 | `locale`         | string  |            | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format. |
@@ -27,8 +27,6 @@ Addressed by `clock`
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | true       | Option to enable tooltip on hover |
 | `tooltip-format` | string  | same as format | Tooltip on hover |
-
-For valid format options have a look [here](https://fmt.dev/latest/syntax.html#chrono-specs).
 
 Addressed by `clock: calendar`
 | option           | typeof  | default    | description |

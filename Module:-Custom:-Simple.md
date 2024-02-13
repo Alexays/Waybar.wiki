@@ -1,4 +1,4 @@
-### Examples:
+This page contains brief examples, with code provided here directly, of custom modules:
 
 #### dunst:
 `~/.config/waybar/config`

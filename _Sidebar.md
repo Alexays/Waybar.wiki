@@ -13,6 +13,8 @@
     - [Clock](./Module:-Clock)
     - [CPU](./Module:-CPU)
     - [Custom](./Module:-Custom)
+        - [Examples](./Module:-Custom:-Simple)
+        - [Third-party](./Module:-Custom:-Third-party)
     - [Disk](./Module:-Disk)
     - [DWL](./Module:-Dwl)
     - [Gamemode](./Module:-Gamemode)

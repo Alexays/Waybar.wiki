@@ -48,6 +48,42 @@ Each module group can be styled individually with the following:
 - `.modules-center`
 - `.modules-right`
 
+### Generic module style
+
+A style with the `.module` selector would affect all the modules. In practice, you may prefer to use more specific `label.module` and `box.module` selectors.
+
+```css
+label.module {
+    padding: 0 10px;
+    box-shadow: inset 0 -3px;
+}
+box.module button:hover {
+    box-shadow: inset 0 -3px #ffffff;
+}
+```
+
+You need to remember about [selector specificity](https://www.w3.org/TR/selectors-3/#specificity) when overriding the style for a specific module:
+
+```css
+/*
+ * Show border for all simple text modules when the bar is in a top or bottom position.
+ * a=1 b=2 c=2 -> specificity = 122
+ */
+window#waybar.top label.module {
+    box-shadow: inset 0 -3px;
+}
+window#waybar.bottom label.module {
+    box-shadow: inset 0 3px;
+}
+/*
+ * But hide the border for sway/window (need to include `window#waybar` to increase specificity)
+ * a=2 b=0 c=1 -> specificity = 201
+ */
+window#waybar #window {
+    box-shadow: none;
+}
+```
+
 ## Per-output styling
 
 The main waybar windows carry a class tag with the name of the output this window is shown on. This can be used to apply different styles depending on the output. E.g.,

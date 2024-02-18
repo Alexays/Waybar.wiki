@@ -110,7 +110,7 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 
 <a href="https://i.imgur.com/POc09yf.png"><img src="https://i.imgur.com/POc09yf.png"/></a>
 
-Simple blue [Config and Styling](https://github.com/dpgraham4401/dotfiles-sway/tree/macbook/.config/waybar) with swaynag power button
+Simple blue [Config and Styling](https://github.com/dpgraham4401/.dotfiles/tree/fedora/sway/.config/waybar) with swaynag power button
 
 ## pipshag's configuration
 

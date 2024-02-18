@@ -261,9 +261,11 @@ fi
 
 Replace `Berlin+Germany` with your own city.
 
+`~/.config/waybar/config`
+
 ```jsonc
 "custom/weather": {
-    "exec": "$XDG_CONFIG_HOME/waybar/get_weather.sh Berlin+Germany",
+    "exec": "${HOME}/.config/waybar/scripts/get_weather.sh Berlin+Germany",
     "return-type": "json",
     "format": "{}",
     "tooltip": true,
@@ -271,9 +273,10 @@ Replace `Berlin+Germany` with your own city.
 }
 ```
 
+`~/.config/waybar/scripts/get_weather.sh`
+
 ```bash
 #!/usr/bin/env bash
-# get_weather.sh
 for i in {1..5}
 do
     text=$(curl -s "https://wttr.in/$1?format=1")

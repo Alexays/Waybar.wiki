@@ -236,7 +236,7 @@ The following classes can apply styles to *the entire Waybar* (see [the Sway mod
 - `window#waybar.<app_id>` Where `<app_id>` is the class (e.g. `chromium`) of the solo tiled window in the workspace (use *hyprctl clients* to see classes)
 - `window#waybar.floating` When there are only floating windows visible in the workspace
 - `window#waybar.fullscreen` When there is a fullscreen window in the workspace; useful with Hyprland's `fullscreen, 1` mode
-- `window#waybar.hidden` When there are hidden windows in the workspace; usually occurs due to window swallowing
+- `window#waybar.swallowing` When there are hidden windows in the workspace; usually occurs due to window swallowing
 
 #### Example:
 

@@ -24,6 +24,7 @@ Addressed by `custom/<name>`
 | `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
+| `tooltip-format` | string  |             | The format of the tooltip. |
 | `escape` 	| bool  | `false` | Option to enable escaping of script output |
 
 <a name="module-custom-config-return-type"></a>
@@ -62,6 +63,11 @@ end
 | `{}` | Output of the script. |
 | `{percentage}` | Percentage which can be set via a json return-type. |
 | `{icon}` | An icon from 'format-icons' according to percentage. |
+
+### Tooltip Format
+`tooltip-format` can receive any of the above format replacements.
+
+If the output of the custom script specifies a value in the `tooltip` field, this is the default. Otherwise, it is `{}`.
 
 ### Style
 

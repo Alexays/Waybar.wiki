@@ -205,6 +205,9 @@ Addressed by `sway/workspaces`
 | `numeric-first` | bool | `false` | If set to `true`, workspaces with a name that starts with a number are displayed in front of workspaces that do not start with a number. |
 | `disable-auto-back-and-forth` | bool | `false` | Whether to disable `workspace_auto_back_and_forth` when clicking on workspaces. If this is set to `true`, clicking on a workspace you are already on won't do anything, even if `workspace_auto_back_and_forth` is enabled in the Sway configuration. |
 | `warp-on-scroll` | bool | `true` | If set to `false`, waybar will ephemerally disable mouse_warping (see `man 5 sway`) while using the scroll wheel to switch workspaces |
+| `window-rewrite` | object | `{}` | Regex rules to map window class to an icon or preferred method of representation for a workspace's window. |
+| `window-rewrite-default` | `string` | `?` | The default method of representation for a workspace's window. This will be used for windows whose classes do not match any of the rules in `window-rewrite` |
+| `format-window-separator` | `string` | ` ` | The separator to be used between windows in a workspace. |
 
 #### Format replacements:
 
@@ -215,6 +218,7 @@ Addressed by `sway/workspaces`
 | `{icon}`  | Icon, as defined in `format-icons`. |
 | `{index}` | Index of the workspace |
 | `{output}` | Output where the workspace is located. |
+| `{windows}` | Result from window-rewrite |
 
 <a name="module-workspaces-config-icons"></a>
 
@@ -264,6 +268,19 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
         "default": "",
         "high-priority-named": ["1", "2"]
     }
+}
+```
+
+```jsonc
+"sway/workspaces": {
+  "format": "<span size='larger'>{name}</span> {windows}"
+  "format-window-separator": " | ",
+  "window-rewrite-default": "{name}",
+  "window-format": "<span color='#e0e0e0'>{name}</span>",
+  "window-rewrite": {
+    "class<firefox> title<.*chat.gig.tech.*>": "",
+    "class<kitty>": "",
+  }
 }
 ```
 

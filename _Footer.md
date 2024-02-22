@@ -4,4 +4,4 @@ i edited this lol :3
 
 help i cant stop editing this
 
-heh???
+heh??? did you try pressing :q ?

@@ -5,3 +5,5 @@ i edited this lol :3
 help i cant stop editing this
 
 heh??? did you try pressing :q ?
+
+i have perma caps lock on it only does :Q !!!!!!!!!!!!!!!!

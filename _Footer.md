@@ -16,4 +16,6 @@ This is the waybar
 
 try doing :q! (with the exclamation mark) :3 
 
+:^)
+
 how's everyone's day going?

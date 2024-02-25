@@ -1,13 +1,15 @@
 ## Config file
 
-The configuration uses the JSON file format and is named `config`.
+The configuration uses the JSONC file format and is named `config` or `config.jsonc`.
 
-Valid directories for this file are: 
+Valid directories for this file are:
+- `$XDG_CONFIG_HOME/waybar/`
 - `~/.config/waybar/`
 - `~/waybar/`
 - `/etc/xdg/waybar/`
+- `SYSCONFDIR/xdg/waybar` (if `SYSCONFDIR` set at the build time differs from `/etc`, e.g. `/usr/local/etc` on BSD systems)
 
-A good starting point is the [default config](https://github.com/Alexays/Waybar/blob/master/resources/config).
+A good starting point is the [default config](https://github.com/Alexays/Waybar/blob/master/resources/config.jsonc).
 
 Also a minimal example config can be found on the [bottom of this page](#minimal-config).
 

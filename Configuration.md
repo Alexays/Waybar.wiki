@@ -41,8 +41,8 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `reload_style_on_change` | bool | `false` | Option to enable reloading the css style if a modification is detected on the style sheet file or any imported css files. |
 
 ## Module Config
-It's suggested do not mix config for the same mouse button.
-For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When triple click is triggered module will execute commands for `on-click`, `on-double-click`, `on-triple-click` sequentially because of Gdk provide such events. 
+It's suggested not to have multiple configurations for the same mouse button.
+For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When triple click is triggered the module will execute commands for `on-click`, `on-double-click`, `on-triple-click` sequentially because of Gdk provide such events. 
 
 | option           | typeof  | default      | description |
 | ---------------- | ------- | -------------| ----------- |
@@ -68,7 +68,7 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 |`on-triple-click-forward` |string | | Command to execute when you triple click on the module using mouse forward button|
 
 ## Module actions config
-It is possible to specify module actions(if module supports them) under "actions" block. Supported actions are described at module definition pages.
+It is possible to specify module actions (if the module supports them) under the "actions" block. Supported actions are described at the module definition pages.
 Example:
 ```json
 "clock": {
@@ -86,7 +86,7 @@ e.g.
 ```jsonc
 "format": "<span style=\"italic\">{}</span>"
 ```
-If you use a unicode in module format you can face with the case when waybar displays information in the wrong direction. It's a unicode specification. Some of the ligatures can have "right-to-left" associated directional property. See [Bidi algorithm basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics).
+If you use a unicode in the module format, you might encounter a scenario where Waybar displays information in the wrong direction. It's a unicode specification. Some of the ligatures can have "right-to-left" associated directional property. See [Bidi algorithm basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics).
 ```jsonc
 "format": "{icon} {capacity}%",
 "format-icons": ["ﱉ","ﱊ","ﱌ","ﱍ","ﱋ"]
@@ -256,7 +256,7 @@ and just import it from `config`:
 As you can see, you can add custom properties on top of the defaults. Local options get appended to the defaults. They override the default ones, if they already exist.
 
 ## Styling Multiple Bars
-Using "name" field you can call it from the style.css file, like this:
+Using the "name" field, you can call it from the style.css file, like this:
 (config file)
 ```css
 {

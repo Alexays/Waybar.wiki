@@ -42,7 +42,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 
 #### Icons:
 
-The folowing strings for `format-icons` are supported. If they are found in the current PulseAudio port name, the corresponding icons will be selected.
+The following strings for `format-icons` are supported. If they are found in the current PulseAudio port name, the corresponding icons will be selected.
 
 | string       | note |
 | ------------ | ---- |

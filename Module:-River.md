@@ -116,6 +116,8 @@ Addressed by `river/window`
 
 The `.focused` class is applied when the same output as the bar's is focused. This can be used to create an output focus indicator.
 
+***
+
 ## Layout
 
 The `layout` module displays the current [river](https://github.com/ifreund/river) layout as defined by the layout generator. 
@@ -134,40 +136,6 @@ Addressed by `river/layout`
 | `on-click`        | string  |         | Command to execute when clicked on the module. |
 | `on-click-middle` | string  |         | Command to execute when middle-clicked on the module using mousewheel. |
 | `on-click-right`  | string  |         | Command to execute when you right-click on the module. |
-
-
-       format:
-            typeof: string
-            default: {}
-            The format, how information should be displayed. On {} data gets inserted.
-
-       rotate:
-            typeof: integer
-            Positive value to rotate the text label.
-
-       max-length:
-            typeof: integer
-            The maximum length in character the module should display.
-
-       min-length:
-            typeof: integer
-            The minimum length in characters the module should accept.
-
-       align:
-            typeof: float
-            The alignment of the text, where 0 is left-aligned and 1 is right-aligned. If the module is rotated, it will follow the flow of the text.
-
-       on-click:
-            typeof: string
-            Command to execute when clicked on the module.
-
-       on-click-middle:
-            typeof: string
-            Command to execute when middle-clicked on the module using mousewheel.
-
-       on-click-right:
-            typeof: string
-            Command to execute when you right-click on the module.
 
 #### Example:
 

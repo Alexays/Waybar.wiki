@@ -1,12 +1,12 @@
 - [Tags](#tags)
 
-IMPORTANT: Using this module requires patching dwl with the [IPC](https://github.com/djpohly/dwl/wiki/ipc) patch.
+IMPORTANT: Using this module requires patching dwl with the [IPC](https://codeberg.org/dwl/dwl-patches/wiki/ipc) patch.
 
 ***
 
 ## Tags
 
-The `tags` module displays the current tag state of [dwl](https://github.com/djpohly/dwl).
+The `tags` module displays the current tag state of [dwl](https://codeberg.org/dwl/dwl).
 
 ### Config
 

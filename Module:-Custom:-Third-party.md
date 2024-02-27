@@ -24,3 +24,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * jbirnick's [waybar-timer](https://github.com/jbirnick/waybar-timer) (interactive)
 * [Todoist](https://github.com/jbirnick/waybar-todoist)
 * [waybar-hyprland-lidswitch](https://github.com/raffaem/waybar-hyprland-lidswitch)
+* [waybar-swayidle](https://github.com/raffaem/waybar-swayidle)

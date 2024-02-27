@@ -11,7 +11,6 @@ This page contains a list, in chronological order, of third-party custom modules
 * [WireGuard](https://github.com/HarHarLinks/wireguard-rofi-waybar) (using NetworkManager/nmcli)
 * [GPU usage monitor](https://www.reddit.com/r/swaywm/comments/ncjpfz/how_to_add_gpu_usage_to_waybar/) (using data from `/sys/class/hwmon/`)
 * [UPower](https://github.com/thuck/supower) (Customizable energy/battery information using UPower dbus (battery, bluetooth, line-power etc))
-* [Screenrecorder](https://gist.github.com/raffaem/bb9c35c6aab663efd7a0400c33d248a1) (record your screen into a file)
 * [Sway WM adaptive sync toggle](https://github.com/vkraven/swankybar) (using Sway IPC)
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
 * [Pacman and AUR updates](https://github.com/L11R/wmaestralaybar-updates)

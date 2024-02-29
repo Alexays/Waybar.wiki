@@ -185,8 +185,10 @@ This order makes it so that my priority of styling is special cases override the
 
 ![image](https://github.com/Alexays/Waybar/assets/1778670/6421e9ce-50be-4086-8045-688338d5fbe7)
 
+Active Monitor: 
 ![image](https://github.com/Alexays/Waybar/assets/1778670/48c58198-aae4-42ac-802a-33b1e3db5e33)
 
+Inactive Monitor:
 ![image](https://github.com/Alexays/Waybar/assets/1778670/8aa61395-c90b-4645-a4b0-5368a1b180eb)
 
 

@@ -29,6 +29,7 @@
     - [MPD](./Module:-MPD)
     - [MPRIS](./Module:-MPRIS)
     - [Network](./Module:-Network)
+    - [Power Profiles Daemon](./Module:-PowerProfilesDaemon)
     - [PulseAudio](./Module:-PulseAudio)
     - [PulseAudio/Slider](./Module:-PulseAudio-Slider)
     - [Privacy](./Module:-Privacy)

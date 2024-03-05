@@ -23,7 +23,7 @@ The following format replacements can be used to customize the message displayed
 Compact display (default config):
 
 ```
-"power_profiles_daemon": {
+"power-profiles-daemon": {
   "format": "{icon}",
   "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
   "tooltip": true,
@@ -39,7 +39,7 @@ Compact display (default config):
 Display the full profile name:
 
 ```
-"power_profiles_daemon": {
+"power-profiles-daemon": {
   "format": "{icon}   {profile}",
   "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
   "tooltip": true,

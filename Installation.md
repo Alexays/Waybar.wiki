@@ -4,7 +4,7 @@ Which Distro are you using?
 - [Arch](#arch)
 - [Fedora](#fedora)
 - [Fedora Silverblue](#fedora-silverblue)
-- [FreeBSD](freebsd)
+- [FreeBSD](#freebsd)
 - [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
 - [Ubuntu](#ubuntu)

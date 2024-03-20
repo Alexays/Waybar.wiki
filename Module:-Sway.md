@@ -290,6 +290,8 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 - `#workspaces button.visible`
 - `#workspaces button.focused`
 - `#workspaces button.urgent`
+- `#workspaces button.persistent`
+- `#workspaces button.empty`
 - `#workspaces button.current_output`
 - `#workspaces button#sway-workspace-${name}`  
 

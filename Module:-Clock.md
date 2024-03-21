@@ -114,7 +114,7 @@ If clock module is disabled at startup with `locale::facet::_S_create_c_locale n
 * check if `LC_TIME` is set properly (glibc)
 * set locale to `C` in the config file (musl)
 
-If using `clock` instead of `simpleclock`, the locale will default to `C` regardless of the locale settings. To override this behavior you have to perpend `L` to the formatting string. For example, `{:%a %m %d}` becomes `{:L%a %m %d}` 
+If using `clock` instead of `simpleclock`, the locale will default to `C` regardless of the locale settings. To override this behavior you have to perpend `L` to the formatting string. For example, `{:%a %m %d}` becomes `{:L%a %m %d}`.
 
 The `locale` option must be set for {calendar} to use the correct start-of-week, regardless of system locale.
 

@@ -176,6 +176,7 @@ Each entry of `persistent-workspace` names a workspace that should always be sho
 - *#workspaces button.special*
 - *#workspaces button.visible*
 - *#workspaces button.urgent*
+- *#workspaces button.hosting-monitor* (gets applied if workspace-monitor == waybar-monitor)
 
 #### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.
 

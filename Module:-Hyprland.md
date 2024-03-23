@@ -351,4 +351,4 @@ Addressed by `hyprland/submap`
 ### Style
 
 - *#submap*
-. *#submap.<name>*
+- *#submap.<name>*

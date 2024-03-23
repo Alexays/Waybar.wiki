@@ -335,6 +335,9 @@ Addressed by `hyprland/submap`
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
+| `always-on` | bool  | `false`              | Option to display the widget even when there's no active submap. |
+| `default-submap` | string  | `Default`              | Option to display the widget even when there's no active submap. |
+
 
 #### Example:
 ```json
@@ -348,4 +351,4 @@ Addressed by `hyprland/submap`
 ### Style
 
 - *#submap*
-
+. *#submap.<name>*

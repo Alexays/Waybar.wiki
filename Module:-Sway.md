@@ -120,7 +120,7 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
 - `window#waybar.tiled` When there is more than one window in the workspace and the workspace layout is splith or splitv
 - `window#waybar.<app_id>` Where `app_id` is the app_id or `instance` name like (`chromium`) of the only window in the workspace 
 
-Please note that the window module applies the additional css classes listed above to the whole waybar rather than the module widgets. The whole waybar is an element with the name "window" and the id "waybar", whereas the window module itself is an element with the name "label" and the id "window". So in most instances, you probably want to apply formatting to `window#waybar.<stylename> #window`. For better insight regarding css hierarchy, consider [GTK_DEBUG](https://github.com/Alexays/Waybar/wiki/Styling#interactive-styling).
+Please note that the window module applies the additional css classes listed above to the whole waybar rather than the module widgets. The whole waybar is an element with the name "window" and the id "waybar", whereas the window module itself is an element with the name "box" and the id "window". So in most instances, you probably want to apply formatting to `window#waybar.<stylename> #window`. For better insight regarding css hierarchy, consider [GTK_DEBUG](https://github.com/Alexays/Waybar/wiki/Styling#interactive-styling).
 
 Also, switching layouts does not change the style unless the focus is changed. At this point, sway does not provide events for layout switching and the module does not poll.
 

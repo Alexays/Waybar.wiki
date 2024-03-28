@@ -1,7 +1,5 @@
 The `systemd-failed-units` module monitors and displays the number of failed systemd units.
 
-:warning: WARNING: This module is currently available in `master` branch but have not been released yet.
-
 ### Config
 
 Addressed by `systemd-failed-units`

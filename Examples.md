@@ -72,12 +72,6 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 
 [Source](https://git.sr.ht/~begs/dotfiles/tree/master/item/.config/waybar)
 
-## carlosdss22 configuration:
-
-<a href="https://i.imgur.com/UXfrQIa.png"><img src="https://i.imgur.com/UXfrQIa.png" /></a>
-
-[Config and Style](https://github.com/carlosdss22/dotfiles/tree/master/waybar)
-
 ## abdus' configuration:
 
 <a href="https://i.imgur.com/CeYaCFj.png"><img src="https://i.imgur.com/CeYaCFj.png" /></a>

@@ -171,7 +171,7 @@ Bottom Bar
 
 [Waybar Folder](https://github.com/Bwc9876/nix-conf/tree/main/res/waybar)
 
-## Autom4il:
+## autom4il:
 ![Top bar](https://github.com/autom4il/dotfiles/blob/main/waybar/waybar.png)
 
 The icon theme used for the taskbar is [Candy Icons](https://github.com/EliverLara/candy-icons).

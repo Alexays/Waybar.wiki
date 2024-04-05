@@ -177,3 +177,10 @@ Bottom Bar
 The icon theme used for the taskbar is [Candy Icons](https://github.com/EliverLara/candy-icons).
 Requires a [nerd font](https://www.nerdfonts.com/#home) to render all the icons.
 Also requires KDE Connect for the custom-kdeconnect module.
+
+## mechakotik's configuration
+![Top bar](https://github.com/Alexays/Waybar/assets/43793572/8c012962-66c2-4c7e-a8d7-f95f490a457d)
+
+Uses Breeze Dark colors. The font is Mononoki Nerd Font.
+
+[Config and Style](https://github.com/mechakotik/dots/tree/main/.config/waybar)

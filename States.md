@@ -8,7 +8,7 @@
   - The state can be addressed as a CSS class in the `style.css`. The name of the CSS class is the `<name>` of the state.
   - Also each state can have its own `format`.
     Those can be configured via `format-<name>`.
-    Or if you want to differentiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](../Module:-Battery#module-battery-config-format-custom).
+    Or if you want to differentiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](https://github.com/Alexays/Waybar/wiki/Module:-Battery#module-battery-config-format-custom).
 
 #### Example:
 ```
@@ -28,7 +28,7 @@
 ### Styling States
 
 - `#battery.<state>`
-  - `<state>` can be defined in the `config`. For more information see [`states`](../Module:-Battery#module-battery-config-states)
+  - `<state>` can be defined in the `config`. For more information see [`states`](https://github.com/Alexays/Waybar/wiki/Module:-Battery#module-battery-config-states)
 
 #### Example:
 

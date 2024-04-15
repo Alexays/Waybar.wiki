@@ -53,7 +53,7 @@ Addressed by `clock: calendar: format`
 | `tz_down`        | Switch to the previous provided time zone   |
 | `shift_up`       | Switch to the next calendar month/year      |
 | `shift_down`     | Switch to the previous calendar month/year  |
-
+| `shift_reset`     | Switch to current calendar month/year  |
 
 #### Example:
 1. General

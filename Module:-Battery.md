@@ -36,6 +36,8 @@ Addressed by `battery`
 | `{power}`    | Power draw in watts |
 | `{icon}`     | Icon, as defined in `format-icons`. |
 | `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
+| `{cycles}`   | The amount of charge cycles the highest-capacity battery has seen *(Linux only)* |
+| `{health}`   | A percentage representing the highest-capacity battery's current maximum charge relative to it's design capacity *(Linux only)* |
 
 <a name="module-battery-config-format-custom"></a>
 

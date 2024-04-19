@@ -67,10 +67,10 @@ To match the font of the bar add `font pango:Cantarell 14px` to `sway/config` fi
 ## mxkrsv's configuration
 ![screenshot](https://i.imgur.com/bytBpFD.png)
 Initially based on robertjk's configuration.
-Icons are from [siji-ng](https://github.com/mxkrsv/siji-ng), font is Terminus.
+The icons are from Awesome 5, the font is JetBrains Mono.
 Changing colorscheme is trivial thankfully to `@define-color`.
 
-[Source](https://git.sr.ht/~begs/dotfiles/tree/master/item/.config/waybar)
+[Source](https://github.com/mxkrsv/dotfiles/tree/master/.config/waybar)
 
 ## abdus' configuration:
 

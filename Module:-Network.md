@@ -42,7 +42,7 @@ Addressed by `network`
 | `{essid}`             | Name (SSID) of the wireless network. |
 | `{signalStrength}`    | Signal strenth of the wireless network. |
 | `{signaldBm}`         | Signal strenth of the wireless network in dBm. |
-| `{frequency}`         | Frequency of the wireless network in MHz. |
+| `{frequency}`         | Frequency of the wireless network in GHz. |
 | `{bandwidthUpBits}`     | Instant up speed in bits/seconds. |
 | `{bandwidthDownBits}`   | Instant down speed in bits/seconds. |
 | `{bandwidthTotalBits}`  | Instant total speed in bits/seconds. |

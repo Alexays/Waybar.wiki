@@ -184,3 +184,11 @@ Also requires KDE Connect for the custom-kdeconnect module.
 Uses Breeze Dark colors. The font is Mononoki Nerd Font.
 
 [Config and Style](https://github.com/mechakotik/dots/tree/main/.config/waybar)
+
+## fineman's config
+Minimalistic, vertical bar with gruvbox-material color palette.
+
+[Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)
+
+![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2)
+

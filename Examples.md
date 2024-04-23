@@ -4,9 +4,9 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ## sephid86's configuration:
 
-<a href="https://github.com/sephid86/archas/blob/master/skel/.config/waybar/ss.png"><img src="https://github.com/sephid86/archas/blob/master/skel/.config/waybar/ss.png"/></a>
+<a href="https://github.com/sephid86/fulleaf/blob/master/skel/.config/waybar/ss.png"><img src="https://github.com/sephid86/fulleaf/blob/master/skel/.config/waybar/ss.png"/></a>
 
-[Config and Style](https://github.com/sephid86/archas/tree/master/skel/.config/waybar)
+[Config and Style](https://github.com/sephid86/fulleaf/tree/master/skel/.config/waybar)
 
 ## cjbassi's configuration:
 

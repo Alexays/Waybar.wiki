@@ -37,7 +37,10 @@ Addressed by `battery`
 | `{icon}`     | Icon, as defined in `format-icons`. |
 | `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
 | `{cycles}`   | The amount of charge cycles the highest-capacity battery has seen *(Linux only)* |
+
+<!--
 | `{health}`   | A percentage representing the highest-capacity battery's current maximum charge relative to it's design capacity *(Linux only)* |
+-->
 
 <a name="module-battery-config-format-custom"></a>
 
@@ -63,6 +66,8 @@ The tooltip format can be changed similarly to the label format. The best fittin
 | `{power}`    | Power draw in watts |
 | `{time}`     | Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average. |
 | `{timeTo}`   | Either an estimate of time until full or empty, or "Full", "Plugged" or "Empty" depending on the current battery status |
+| `{cycles}`   | The amount of charge cycles the highest-capacity battery has seen *(Linux only)* |
+| `{health}`   | A percentage representing the highest-capacity battery's current maximum charge relative to it's design capacity *(Linux only)* |
 
 <a name="module-battery-config-states"></a>
 

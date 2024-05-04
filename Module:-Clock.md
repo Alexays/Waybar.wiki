@@ -92,7 +92,8 @@ Addressed by `clock: calendar: format`
                     }
     },
 ```
-![ps_2023-01-18-00_25_51](https://user-images.githubusercontent.com/23121044/214266306-ab5bb01f-f4cb-4af4-9696-55ff53ea0867.png)
+![calendar](https://github.com/Alexays/Waybar/assets/6098822/e5c38984-6b3c-43ef-8cac-05122a078d58)
+
 3. Full date on hover
 ```jsonc
 "clock": {
@@ -165,4 +166,4 @@ Example of working config
                     }
     },
 ```
-![216179980-7e2e63c2-bf60-4ba7-bc2b-1adc797b139f](https://user-images.githubusercontent.com/23121044/216808117-6d929465-4896-413c-8792-aedd3c7136b1.png)
+![calendar-chinese](https://github.com/Alexays/Waybar/assets/6098822/aa537991-3ea2-4c45-9bc6-12c1adf9663e)

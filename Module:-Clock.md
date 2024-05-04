@@ -26,7 +26,7 @@ Addressed by `clock`
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | true       | Option to enable tooltip on hover |
-| `tooltip-format` | string  | same as format | Tooltip on hover |
+| `tooltip-format` | string  | same as format | Tooltip on hover. Can also show a list of clocks in other timezones. See below the example using the property `tz_list`. |
 
 Addressed by `clock: calendar`
 | option           | typeof  | default    | description |
@@ -100,6 +100,20 @@ Addressed by `clock: calendar: format`
     "tooltip": true,
     "format": "{:%H.%M}",
     "tooltip-format": "{:%Y-%m-%d}",
+}
+```
+4. Show in the clock tooltip a list of clocks from other timezones
+```json
+"clock": {
+    "format": "{:%H:%M:%S (%Z)}",
+    "tooltip-format": "{tz_list}",
+    "timezones": [
+        "Etc/UTC",
+        "America/New_York",
+        "America/Montevideo",
+        "America/Los_Angeles",
+        "Asia/Tokyo"
+    ]
 }
 ```
 

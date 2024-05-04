@@ -2,6 +2,12 @@ Post your example configurations!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
+## kamlendras's configuration:
+
+<a href="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"/></a>
+
+[Config and Style](https://github.com/kamlendras/waybar-config)
+
 ## sephid86's configuration:
 
 <a href="https://github.com/sephid86/fulleaf/blob/master/skel/.config/waybar/ss.png"><img src="https://github.com/sephid86/fulleaf/blob/master/skel/.config/waybar/ss.png"/></a>

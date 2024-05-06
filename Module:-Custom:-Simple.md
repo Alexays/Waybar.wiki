@@ -4,7 +4,6 @@ This page contains brief examples, with code provided here directly, of custom m
 `~/.config/waybar/config`
 ```jsonc
 "custom/dunst": {
-    "return-type": "json",
     "exec": "~/.config/waybar/scripts/dunst.sh",
     "on-click": "dunstctl set-paused toggle",
     "restart-interval": 1,

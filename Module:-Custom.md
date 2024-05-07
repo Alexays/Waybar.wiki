@@ -85,6 +85,6 @@ If your module is self-looping, and it doesn't even show up in the bar, check th
 1. Its configuration do __not__ include an `interval` parameter
 2. Output to stdout is not buffered (see [#2358](https://github.com/Alexays/Waybar/discussions/2358))
 
-If you have a json class in your custom script that is not displayed by styles.css, see:
+#### Custom json class not displayed
 
-1. The json with more variables is to be displayed first (see [#3234 (https://github.com/Alexays/Waybar/issues/3234))
+If you have a json class in your custom script that is not displayed by styles.css, the json with more variables is to be displayed first (see [#3234 (https://github.com/Alexays/Waybar/issues/3234))

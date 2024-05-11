@@ -191,10 +191,10 @@ Uses Breeze Dark colors. The font is Mononoki Nerd Font.
 
 [Config and Style](https://github.com/mechakotik/dots/tree/main/.config/waybar)
 
-## Ashish-kus minimal config
+## waybar-minimal config
 A minimal kickstart configration for waybar. 
 ![waybarBaronly](https://github.com/Alexays/Waybar/assets/78788195/0283faec-bfdb-4408-812d-da2f6b9e387b)
-[config](https://github.com/ashish-kus/waybar-minimal/)
+[waybar-minimal](https://github.com/ashish-kus/waybar-minimal/)
 
 ## vertical bar
 

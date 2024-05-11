@@ -191,10 +191,14 @@ Uses Breeze Dark colors. The font is Mononoki Nerd Font.
 
 [Config and Style](https://github.com/mechakotik/dots/tree/main/.config/waybar)
 
-## fineman's config
-Minimalistic, vertical bar with gruvbox-material color palette.
+## Ashish-kus minimal config
+A minimal kickstart configration for waybar. 
+![waybarBaronly](https://github.com/Alexays/Waybar/assets/78788195/0283faec-bfdb-4408-812d-da2f6b9e387b)
+[config](https://github.com/ashish-kus/waybar-minimal/)
 
-[Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)
+## vertical bar
 
-![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2)
+| Preview | Description | Preview | Description |
+| --- | ----------- | -----------|---------|
+|![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2) | **fineman's config** Minimalistic, vertical bar with gruvbox-material color palette. [Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)|![Pasted image (3)](https://github.com/Alexays/Waybar/assets/78788195/6cae654e-fd1d-4a25-858f-35155e9ae849) | **Nikhil's config**  vertical bar with everything possible  [mydots](https://github.com/niksingh710/gdots/tree/master)|
 

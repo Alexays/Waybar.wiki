@@ -10,6 +10,7 @@
     - [Battery](./Module:-Battery)
     - [Bluetooth](./Module:-Bluetooth)
     - [CPU](./Module:-CPU)
+    - [Load](./Module:-Load)
     - [Cava](./Module:-Cava)
     - [Clock](./Module:-Clock)
     - [Custom](./Module:-Custom)

@@ -198,7 +198,13 @@ A minimal kickstart configration for waybar.
 
 ## vertical bar
 
-| Preview | Description | Preview | Description |
-| --- | ----------- | -----------|---------|
-|![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2) | **fineman's config** Minimalistic, vertical bar with gruvbox-material color palette. [Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)|![Pasted image (3)](https://github.com/Alexays/Waybar/assets/78788195/6cae654e-fd1d-4a25-858f-35155e9ae849) | **Nikhil's config**  vertical bar with everything possible  [mydots](https://github.com/niksingh710/gdots/tree/master)|
+| Preview | Description | 
+| --- | ----------- | 
+|![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2) | **fineman's config** Minimalistic, vertical bar with gruvbox-material color palette. [Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)|
 
+## Vertical bar at Right Side with tooltips
+| Bar | Bar <br> (Hindi) | Update Tool Tip |
+|-----|----------------------------------|-----------------|
+|![Pasted image (3)](https://github.com/Alexays/Waybar/assets/78788195/6cae654e-fd1d-4a25-858f-35155e9ae849) | ![image](https://github.com/Alexays/Waybar/assets/60490474/7f85f2df-2040-4dfc-90f0-f6fa55cbaaaf) | ![image](https://github.com/Alexays/Waybar/assets/60490474/094b9dfc-8b54-46be-a89e-5e8ebd04a803) |
+
+<b> Checkout the config at:</b> [gdots](https://github.com/niksingh710/gdots)

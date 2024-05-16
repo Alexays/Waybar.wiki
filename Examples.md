@@ -196,7 +196,7 @@ A minimal kickstart configration for waybar.
 ![waybarBaronly](https://github.com/Alexays/Waybar/assets/78788195/0283faec-bfdb-4408-812d-da2f6b9e387b)
 [waybar-minimal](https://github.com/ashish-kus/waybar-minimal/)
 
-## harshv5094's waybar config (based on [craftzdog's solarized-osaka](https://github.com/craftzdog/solarized-osaka) colorscheme)
+## harshv5094's waybar config (based on [craftzdog's solarized-osaka](https://github.com/craftzdog/solarized-osaka.nvim) colorscheme)
 ![waybar config](https://raw.githubusercontent.com/harshv5094/dotfiles-public/main/images/waybar.png)
 Click [here](https://github.com/harshv5094/dotfiles-public) for the config.
 

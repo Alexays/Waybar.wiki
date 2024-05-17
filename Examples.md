@@ -200,6 +200,13 @@ A minimal kickstart configration for waybar.
 ![waybar config](https://raw.githubusercontent.com/harshv5094/dotfiles-public/main/images/waybar.png)
 Click [here](https://github.com/harshv5094/dotfiles-public) for the config.
 
+## OriginCode's configuration
+With [Gruvbox Dark](https://github.com/morhetz/gruvbox) color palette.
+
+![Waybar](https://github.com/OriginCode/dotfiles/blob/aosc/waybar.png)
+
+[Config and Style](https://github.com/OriginCode/dotfiles/tree/aosc/waybar/.config/waybar)
+
 ## vertical bar
 
 | Preview | Description | 

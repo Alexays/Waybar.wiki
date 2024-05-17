@@ -203,9 +203,9 @@ Click [here](https://github.com/harshv5094/dotfiles-public) for the config.
 ## OriginCode's configuration
 With [Gruvbox Dark](https://github.com/morhetz/gruvbox) color palette.
 
-![Waybar](https://github.com/OriginCode/dotfiles/blob/aosc/waybar.png)
+![Waybar](https://github.com/OriginCode/dotfiles/blob/0093b62068c36f1ca89deb1514b6b2e0c6c3b1a9/waybar.png)
 
-[Config and Style](https://github.com/OriginCode/dotfiles/tree/aosc/waybar/.config/waybar)
+[Config and Style](https://github.com/OriginCode/dotfiles/tree/0093b62068c36f1ca89deb1514b6b2e0c6c3b1a9/waybar/.config/waybar)
 
 ## vertical bar
 

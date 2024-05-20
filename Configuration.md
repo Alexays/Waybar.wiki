@@ -275,11 +275,11 @@ Using the "name" field, you can call it from the style.css file, like this:
 ``` 
 In your style.css, you may want to call like this:
 ```css
-bar1 { 
+.bar1 { 
   font-family: Arimo Nerd Font;
   font-size: 16px;
 } 
-bar2 {
+.bar2 {
   font-family: Roboto;
   font-size: 16px;
 } 

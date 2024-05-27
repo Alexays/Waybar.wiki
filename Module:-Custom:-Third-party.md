@@ -14,7 +14,7 @@ This page contains a list, in chronological order, of third-party custom modules
 * [Sway WM adaptive sync toggle](https://github.com/vkraven/swankybar) (using Sway IPC)
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
 * [Pacman and AUR updates](https://github.com/L11R/wmaestralaybar-updates)
-* [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522)
+* [Notifications for Arch Linux package updates](https://bbs.archlinux.org/viewtopic.php?id=279522) (*EOL*)
 * [RI - Rest your Eyes and Self](https://bbs.archlinux.org/viewtopic.php?id=290491)
 * raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip, synced lyrics and notifications)
 * raffaem's [waybar-stopwatch](https://github.com/raffaem/waybar-stopwatch)

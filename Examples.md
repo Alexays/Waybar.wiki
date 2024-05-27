@@ -198,7 +198,7 @@ A minimal kickstart configration for waybar.
 
 ## harshv5094's waybar config (based on [craftzdog's solarized-osaka](https://github.com/craftzdog/solarized-osaka.nvim) colorscheme)
 ![waybar config](https://raw.githubusercontent.com/harshv5094/dotfiles-public/main/images/waybar.png)
-Click [here](https://github.com/harshv5094/dotfiles-public) for the config.
+Click [here](https://github.com/harshv5094/dotfiles-public/tree/main/.config/waybar) for the config.
 
 ## OriginCode's configuration
 With [Gruvbox Dark](https://github.com/morhetz/gruvbox) color palette.

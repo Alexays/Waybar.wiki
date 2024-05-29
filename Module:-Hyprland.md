@@ -21,13 +21,13 @@ Addressed by `hyprland/workspaces`
 | `format-icons`   | array   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
+| `special-visible-only`     | bool    | `false` | If this and show-special are to true, special workspaces will be shown only if visible.|
 | `sort-by` | string | `DEFAULT` | How to sort workspaces |
 | `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes (and/or titles, [see below](#module-hyprland-window-rewrite) and map to a new representation. Mapping `firefox` → ` `, for example.
 | `window-rewrite-default` | string | `?` | The default representation to be used when a window does not match any rules configured in `window-rewrite`.
 | `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
 | `move-to-monitor` | bool | `false` | If set to true, open the workspace on the current monitor when clicking on a workspace button. Otherwise, the workspace will open on the monitor where it was previously assigned. Analog to using `focusworkspaceoncurrentmonitor` dispatcher instead of `workspace` in Hyprland.
 | `ignore-workspaces` | array | empty | An array of regexes to match against workspace names. If there's a match, the workspace will be ignored and won't be shown in your bar.
-
 
 #### Format replacements:
 | string | replacement |

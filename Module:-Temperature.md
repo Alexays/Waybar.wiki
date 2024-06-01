@@ -7,8 +7,8 @@ Addressed by `temperature`
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `thermal-zone`   | integer  |               | The thermal zone, as in `/sys/class/thermal/`. |
-| `hwmon-path`     | string  |               | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input` instead of one in `/sys/class/thermal/`. |
-| `hwmon-path-abs` | string  |               | The path of the hwmon-directory of the device, e.g. `/sys/devices/pci0000:00/0000:00:18.3/hwmon`. (Note that the subdirectory `hwmon/hwmon#`, where `#` is a number, is not part of the path!) Has to be used together with `input-filename`. |
+| `hwmon-path`     | string/array  |          | The temperature path to use, e.g. `/sys/class/hwmon/hwmon2/temp1_input` instead of one in `/sys/class/thermal/`. |
+| `hwmon-path-abs` | string/array  |          | The path of the hwmon-directory of the device, e.g. `/sys/devices/pci0000:00/0000:00:18.3/hwmon`. (Note that the subdirectory `hwmon/hwmon#`, where `#` is a number, is not part of the path!) Has to be used together with `input-filename`. |
 | `input-filename` | string  |               | The temperature filename of your `hwmon-path-abs`, e.g. `temp1_input` |
 | `critical-threshold` | integer |			 | The threshold before it is considered critical (Celsius). |
 | `interval`       | integer | 10            | The interval in which the information gets polled. |

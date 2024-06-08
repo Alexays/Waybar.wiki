@@ -1,4 +1,4 @@
-The `clock` module displays the current date and time.a
+The `clock` module displays the current date and time.
 
 **Note:** There are two `clock` implementations:
 1. `clock`: Fully consistent with what is written below. This is enabled if either one of the following build time conditions is met:

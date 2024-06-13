@@ -57,6 +57,9 @@ The following strings for `format-icons` are supported. If they are found in the
 | `hifi`       |      |
 | `phone`      |      |
 
+Additionally, suffixing a device name or port with `-muted` will cause the icon to be selected when the corresponding audio device is muted. This applies to `default` as well.
+
+
 #### Example:
 
 ```jsonc
@@ -69,6 +72,7 @@ The following strings for `format-icons` are supported. If they are found in the
         "hands-free": "",
         "headset": "",
         "phone": "",
+        "phone-muted": "",
         "portable": "",
         "car": "",
         "default": ["", ""]

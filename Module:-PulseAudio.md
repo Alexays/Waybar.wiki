@@ -42,7 +42,11 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 
 #### Icons:
 
-The following strings for `format-icons` are supported. If they are found in the current PulseAudio port name, the corresponding icons will be selected.
+The following strings for *format-icons* are supported.
+
+- the device name
+
+If they are found in the current PulseAudio port name, the corresponding icons will be selected.
 
 | string       | note |
 | ------------ | ---- |
@@ -68,6 +72,8 @@ Additionally, suffixing a device name or port with `-muted` will cause the icon 
     "format-bluetooth": "{volume}% {icon}",
     "format-muted": "",
     "format-icons": {
+        "alsa_output.pci-0000_00_1f.3.analog-stereo": "",
+        "alsa_output.pci-0000_00_1f.3.analog-stereo-muted": "",
         "headphone": "",
         "hands-free": "",
         "headset": "",

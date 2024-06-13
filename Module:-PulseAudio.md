@@ -44,7 +44,9 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 
 The following strings for *format-icons* are supported.
 
-- the device name
+| string              | note  |
+| ------------------- | ----- |
+| `[the device name]` | Looks something like `alsa_output.pci-0000_00_1f.3.3.analog-stereo`.<br>You can use a PulseAudio frontend to find this such as `pacmd list-sinks` or `pamixer --list-sinks` |
 
 If they are found in the current PulseAudio port name, the corresponding icons will be selected.
 

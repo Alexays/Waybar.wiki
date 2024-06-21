@@ -1,4 +1,4 @@
-The `power-profiles-daemon` module displays the active [power-profiles-daemon](https://gitlab.freedesktop.org/upower/power-profiles-daemon) profile and cycle through the available profiles on click.
+The `power-profiles-daemon` module displays the active [power-profiles-daemon](https://gitlab.freedesktop.org/upower/power-profiles-daemon) profile and cycles through the available profiles on click.
 
 # Configuration
 

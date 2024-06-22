@@ -196,10 +196,6 @@ A minimal kickstart configration for waybar.
 ![waybarBaronly](https://github.com/Alexays/Waybar/assets/78788195/0283faec-bfdb-4408-812d-da2f6b9e387b)
 [waybar-minimal](https://github.com/ashish-kus/waybar-minimal/)
 
-## harshv5094's waybar config (based on [craftzdog's solarized-osaka](https://github.com/craftzdog/solarized-osaka.nvim) colorscheme)
-![waybar config](https://raw.githubusercontent.com/harshv5094/window-manager-setup/main/images/waybar.png)
-Click [here](https://github.com/harshv5094/window-manager-setup/tree/main/.config/waybar) for the config.
-
 ## OriginCode's configuration
 With [Gruvbox Dark](https://github.com/morhetz/gruvbox) color palette.
 

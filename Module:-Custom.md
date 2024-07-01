@@ -82,7 +82,7 @@ If the output of the custom script specifies a value in the `tooltip` field, thi
 
 If your module is self-looping, and it doesn't even show up in the bar, check that:
 
-1. Its configuration do __not__ include an `interval` parameter
+1. Its configuration does __not__ include an `interval` parameter
 2. Output to stdout is not buffered (see [#2358](https://github.com/Alexays/Waybar/discussions/2358))
 
 #### Custom json class not displayed

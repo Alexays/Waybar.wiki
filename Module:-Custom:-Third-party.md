@@ -25,3 +25,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-hyprland-lidswitch](https://github.com/raffaem/waybar-hyprland-lidswitch)
 * [waybar-swayidle](https://github.com/raffaem/waybar-swayidle)
 * [waybar-crypto](https://github.com/chadsr/waybar-crypto) (cryptocurrency ticker)
+* [waybar-wise-fx-rate](https://github.com/rlopzc/waybar-wise-fx-rate) (wise fx rate)

@@ -2,6 +2,12 @@ Post your example configurations!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
+## frankydoll's win10-like configuration:
+
+<a href="https://raw.githubusercontent.com/TheFrankyDoll/win10-style-waybar/main/preview.png"><img src="https://raw.githubusercontent.com/TheFrankyDoll/win10-style-waybar/main/preview.png"/></a>
+
+[Config, Style and some tips](https://github.com/TheFrankyDoll/win10-style-waybar)
+
 ## kamlendras's configuration:
 
 <a href="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"/></a>

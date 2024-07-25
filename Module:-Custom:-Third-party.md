@@ -28,3 +28,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-wise-fx-rate](https://github.com/rlopzc/waybar-wise-fx-rate) (wise fx rate)
 * [APT updates](https://github.com/J-Carder/waybar-apt-updates)
 * [NixOS updates](https://github.com/guttermonk/waybar-nixos-updates)
+* [DNF (Fedora) updates](https://github.com/furkun/waybar-dnf-updates/)

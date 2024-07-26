@@ -48,3 +48,23 @@ Addressed by `temperature`
 
 - `#temperature`
 - `#temperature.critical`
+
+### Debugging
+
+#### Finding your thermal zone
+
+ To list all the zone types, run 
+
+```bash
+ for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
+```
+
+#### Finding hwmon path
+If you don't have a thermal zone, another option is to use `sensors` to find preferred temperature source, then run
+
+```bash
+for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done
+```
+
+to find path to desired file. Then include it in `hwmon-path` variable.
+

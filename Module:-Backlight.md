@@ -20,6 +20,7 @@ Addressed by `backlight`
 | `reverse-scrolling`          | bool    | false        | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc)  |
 | `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `scroll-step`                | float   | 1.0          | The speed in which to change the brightness when scrolling. |
+| `tooltip`                    | bool    | `true`       | Option to disable tooltip on hover. |
 
 #### Example:
 ```jsonc

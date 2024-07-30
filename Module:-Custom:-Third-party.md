@@ -29,3 +29,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [APT updates](https://github.com/J-Carder/waybar-apt-updates)
 * [NixOS updates](https://github.com/guttermonk/waybar-nixos-updates)
 * [DNF (Fedora) updates](https://github.com/furkun/waybar-dnf-updates/)
+* [Active services](https://github.com/Heyian/waybar-active-services) (show if a service is running, like a backup)

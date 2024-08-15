@@ -204,7 +204,7 @@ You can use the signal and update the number of available packages with `pkill -
 
 #### XBPS
 
-Show available updates fro void linux.
+Show available updates for void linux.
 
 `~/.config/waybar/config`
 

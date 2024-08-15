@@ -210,7 +210,7 @@ Show available updates for void linux.
 
 ```jsonc
   "custom/xbps": {
-    "format": "{} <U+F187>",
+    "format": "{}  ",
     "return-type": "json",
     "tooltip": true,
     "interval": "3600",

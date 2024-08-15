@@ -202,6 +202,35 @@ exit 0
 ```
 You can use the signal and update the number of available packages with `pkill -RTMIN+8 waybar`.
 
+#### XBPS
+
+Show available updates fro void linux.
+
+`~/.config/waybar/config`
+
+```jsonc
+  "custom/xbps": {
+    "format": "{} <U+F187>",
+    "return-type": "json",
+    "tooltip": true,
+    "interval": "3600",
+    "exec": "~/.config/waybar/custom/xbps-updates.sh"
+  },
+```
+
+`~/.config/waybar/custom/xbps-updates.sh`
+
+```bash
+#!/bin/bash
+
+pkgs=$(xbps-install -nuS | awk '{print $1}')
+pkg_count=$(echo $pkgs | wc -w)
+pkg_list=$(echo $pkgs | sed 's/ /\\r/g')
+
+echo "{\"text\":\"$pkg_count\", \"tooltip\":\"$pkg_list\"}"
+```
+
+
 #### DeaDBeeF
 
 ```jsonc

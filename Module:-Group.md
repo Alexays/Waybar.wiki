@@ -7,6 +7,7 @@ Adressed by `group/<name>`
 | ---------------- | ------- | ------- | ----------- |
 | `orientation`    | string  |`"orthogonal"`| Sets the orientation of the group. Valid options are: `"horizontal"`, `"vertical"`, `"inherit"`, and `"orthogonal"`. |
 |`modules`|array||List of modules to include in the group.|
+|`click-to-reveal`|bool|false|Allows to reveal the hidden modules by clicking rather than mouse over.|
 |`drawer`|object||If left empty, the drawer is disabled. Otherwise, it's enabled and some additional configuration is made available. See [drawer](#drawer) for more info.
 
 <a name="drawer"></a>

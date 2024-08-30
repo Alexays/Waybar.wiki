@@ -209,6 +209,14 @@ With [Gruvbox Dark](https://github.com/morhetz/gruvbox) color palette.
 
 [Config and Style](https://github.com/OriginCode/dotfiles/tree/0093b62068c36f1ca89deb1514b6b2e0c6c3b1a9/waybar/.config/waybar)
 
+## goecho's configuration
+
+A sleek, modern Waybar configuration for Fedora, focusing on simplicity and essential information display.
+
+![Waybar](https://raw.githubusercontent.com/goecho/goecho-waybar/main/preview.png)
+
+[Config and Style](https://github.com/goecho/goecho-waybar/tree/main/waybar)
+
 ## vertical bar
 
 | Preview | Description | 

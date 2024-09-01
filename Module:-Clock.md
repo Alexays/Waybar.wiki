@@ -85,8 +85,8 @@ Addressed by `clock: calendar: format`
                     },
         "actions":  {
                     "on-click-right": "mode",
-                    "on-click-forward": "tz_up",
-                    "on-click-backward": "tz_down",
+                    "on-scroll-forward": "tz_up",
+                    "on-scroll-backward": "tz_down",
                     "on-scroll-up": "shift_up",
                     "on-scroll-down": "shift_down"
                     }

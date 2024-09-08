@@ -234,4 +234,9 @@ A sleek, modern Waybar configuration for Fedora, focusing on simplicity and esse
 |-----|----------------------------------|-----------------|
 |![Pasted image (3)](https://github.com/Alexays/Waybar/assets/78788195/6cae654e-fd1d-4a25-858f-35155e9ae849) | ![image](https://github.com/Alexays/Waybar/assets/60490474/7f85f2df-2040-4dfc-90f0-f6fa55cbaaaf) | ![image](https://github.com/Alexays/Waybar/assets/60490474/094b9dfc-8b54-46be-a89e-5e8ebd04a803) |
 
+## Anik's super waybar
+![image](https://github.com/user-attachments/assets/5ba1a8a3-b4ea-45f8-994b-6bdb9257c314)
+![image](https://github.com/user-attachments/assets/d87bcbc8-7a6c-4bce-a05d-024006a46c47)
+dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
+
 <b> Checkout the config at:</b> [gdots](https://github.com/niksingh710/gdots)

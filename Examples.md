@@ -243,4 +243,5 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 ## Abhinaya's Configuration
 
 <a href="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"><img src="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"/></a>
+
 [**Config and Style**](https://github.com/abhinaya-aryal/.config/tree/main/waybar)

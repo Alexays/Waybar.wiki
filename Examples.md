@@ -240,7 +240,7 @@ A sleek, modern Waybar configuration for Fedora, focusing on simplicity and esse
 ![image](https://github.com/user-attachments/assets/d87bcbc8-7a6c-4bce-a05d-024006a46c47)
 dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 
-## Simple and Attractive
+## Abhinaya's Configuration
 
 <a href="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"><img src="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"/></a>
 [**Config and Style**](https://github.com/abhinaya-aryal/.config/tree/main/waybar)

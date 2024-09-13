@@ -30,6 +30,7 @@
     - [MPRIS](./Module:-MPRIS)
     - [Memory](./Module:-Memory)
     - [Network](./Module:-Network)
+    - [Niri](./Module:-Niri)
     - [Power Profiles Daemon](./Module:-PowerProfilesDaemon)
     - [Privacy](./Module:-Privacy)
     - [PulseAudio/Slider](./Module:-PulseAudio-Slider)

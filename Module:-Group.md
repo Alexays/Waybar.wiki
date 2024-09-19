@@ -7,7 +7,6 @@ Adressed by `group/<name>`
 | ---------------- | ------- | ------- | ----------- |
 | `orientation`    | string  |`"orthogonal"`| Sets the orientation of the group. Valid options are: `"horizontal"`, `"vertical"`, `"inherit"`, and `"orthogonal"`. |
 |`modules`|array||List of modules to include in the group.|
-|`click-to-reveal`|bool|false|Allows to reveal the hidden modules by clicking rather than mouse over.|
 |`drawer`|object||If left empty, the drawer is disabled. Otherwise, it's enabled and some additional configuration is made available. See [drawer](#drawer) for more info.
 
 <a name="drawer"></a>
@@ -70,6 +69,7 @@ When the drawer is enabled, the first module of the group is chosen as the "grou
 | `transition-duration` | int | 500 | The duration of the transition, in milliseconds. |
 | `transition-left-to-right` | bool | `true` | Whether the transition goes from left-to-right or right-to-left. If the group is vertical, then this configuration is read as "top-to-bottom". |
 | `children-class` | string | `"drawer-child"` | The CSS class to add to the children of the drawer, excluding the "group leader". Its purpose is simply to help with styling. |
+|`click-to-reveal`|bool|false|Allows to reveal the hidden modules by clicking rather than mouse over.|
 
 ### Example
 ```

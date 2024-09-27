@@ -56,7 +56,7 @@ Addressed by *dwl/window*
 | ---------- | --------------------------------- |
 | `{title}`  | The title of the focused window.  |
 | `{app_id}` | The app_id of the focused window. |
-| `{layout`  | The layout of the focused window. ||
+| `{layout}`  | The layout of the focused window. ||
 
 `title`: The title of the focused window.
 

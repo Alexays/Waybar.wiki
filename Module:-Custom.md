@@ -35,6 +35,7 @@ Addressed by `custom/<name>`
 - When `return-type` is set to `json`, Waybar expects the `exec`-script  to output its data in JSON format.
   This should look like this: `{"text": "$text", "alt": "$alt", "tooltip": "$tooltip", "class": "$class", "percentage": $percentage }`. This means the output should also be on a single line. This can be achieved by piping the output of your script through `jq --unbuffered --compact-output`. The `class` parameter also accepts an array of strings. 
 - If you want to have multiline tooltips, use `\r` in your script
+    - If using PowerShell for scripting, use the standard newline operator "\`n" in double quotes; `\r` and `\n` will not work.
 - If nothing or an invalid option is specified Waybar expects i3blocks style output, where values are `newline` separated.
   This should look like this: `$text\n$tooltip\n$class`
 

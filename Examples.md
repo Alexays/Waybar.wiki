@@ -247,13 +247,14 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 [**Config and Style**](https://github.com/abhinaya-aryal/.config/tree/main/waybar)
 
 <!-- sejjy -->
-# 
-# Mecha Bar - `mechabar`
+<hr/>
+
+## Mecha Bar - `mechabar`
 
 ![v1 2 0](https://github.com/user-attachments/assets/05f188d6-a8ea-4106-9599-4e15c08e803d)
 
-## A stylish Waybar configuration with a futuristic mecha theme 🤖 
-
+### A stylish Waybar configuration with a futuristic mecha theme 🤖 
+#
 <details>
     <summary><strong>Wi-Fi Menu</strong></summary>
     <img src="https://github.com/user-attachments/assets/f0f98ea9-8c78-4885-a03f-af2a137d0785" alt="Wi-Fi Menu" />
@@ -274,6 +275,7 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 </details>
 
 > Full details and complete installation guide: https://github.com/sejjy/mechabar
-# 
+
+<hr/>
 <!-- sejjy -->
 

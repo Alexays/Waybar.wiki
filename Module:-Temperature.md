@@ -32,6 +32,7 @@ Addressed by `temperature`
 | `{temperatureC}` | Temperature in Celsius. |
 | `{temperatureF}`     | Temperature in Fahrenheit. |
 | `{temperatureK}` | Temperature in Kelvin. |
+| `{icon}` | Icon, as defined in `format-icons`. |
 
 #### Example:
 ```jsonc

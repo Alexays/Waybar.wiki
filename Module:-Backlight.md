@@ -8,6 +8,7 @@ Addressed by `backlight`
 | ---------------------------- | ------- | ------------ | ----------- |
 | `interval`                   | integer | 2            | The interval in which the information gets polled. |
 | `format`                     | string  | `{percent}%` | The format, how information should be displayed. On `{}` data gets inserted. |
+| `format-icons`   | array |              | Based on the current screen brightness, the corresponding icon gets selected.<br>The order is *low* to *high*.<br> |
 | `max-length`                 | integer |              | The maximum length in characters the module should display. |
 | `rotate`	               | integer | 		| Positive value to rotate the text label. |
 | `states`                     | array   |              | A number of backlight states which get activated on certain brightness levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
@@ -21,6 +22,13 @@ Addressed by `backlight`
 | `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `scroll-step`                | float   | 1.0          | The speed in which to change the brightness when scrolling. |
 | `tooltip`                    | bool    | `true`       | Option to disable tooltip on hover. |
+
+#### Format replacements:
+
+| string       | replacement |
+| ------------ | ----------- |
+| `{percent}` | Screen brightness in percentage |
+| `{icon}`     | Icon, as defined in `format-icons`. |
 
 #### Example:
 ```jsonc

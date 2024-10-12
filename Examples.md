@@ -249,19 +249,21 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 <!-- sejjy -->
 <hr/>
 
-## Mecha Bar - `mechabar`
+## 🤖 MechaBar - `mechabar`
 
 ![v1 2 0](https://github.com/user-attachments/assets/05f188d6-a8ea-4106-9599-4e15c08e803d)
 
 ### A stylish Waybar configuration with a futuristic mecha theme 🤖 
 #
 <details>
-    <summary><strong>Wi-Fi Menu</strong></summary>
+    <summary><strong>&nbsp;🛜 Wi-Fi Menu</strong></summary>
+    <br>
     <img src="https://github.com/user-attachments/assets/f0f98ea9-8c78-4885-a03f-af2a137d0785" alt="Wi-Fi Menu" />
 </details>
 
 <details>
-    <summary><strong>Logout Menu</strong></summary>
+    <summary><strong>&nbsp;⏸️ Logout Menu</strong></summary>
+    <br>
     <table>
         <tr>
             <td><img src="https://github.com/user-attachments/assets/1f1deb35-dfec-4606-a132-901109387d62" alt="Logout Menu 1.0" /></td>

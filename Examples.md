@@ -281,3 +281,12 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 <hr/>
 <!-- sejjy -->
 
+## EviLuci's waybar
+
+Top Bar
+![top-bar](https://github.com/user-attachments/assets/61120e99-90d8-41e5-9e18-c4643ca32add)
+
+Bottom Bar
+![bottom-bar](https://github.com/user-attachments/assets/e5e55b39-7eff-4545-8b6a-f8fa08a3fdca)
+
+[Config and Style](https://github.com/EviLuci/dotfiles/tree/main/.config/waybar)

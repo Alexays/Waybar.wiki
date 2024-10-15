@@ -101,7 +101,7 @@ You can use `env GTK_DEBUG=interactive waybar` to inspect objects and find their
 
 ![Interactive CSS Editor](https://user-images.githubusercontent.com/1028741/60634665-a1525d00-9e07-11e9-8fcc-2ebb9d18b431.png)
 
-See https://wiki.gnome.org/action/show/Projects/GTK/Inspector for more information.
+See https://developer.gnome.org/documentation/tools/inspector.html for more information.
 
 ## Viewing the widget tree
 

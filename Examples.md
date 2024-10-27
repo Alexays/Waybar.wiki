@@ -82,7 +82,7 @@ Initially based on robertjk's configuration.
 The icons are from Awesome 5, the font is JetBrains Mono.
 Changing colorscheme is trivial thankfully to `@define-color`.
 
-[Source](https://github.com/mxkrsv/dotfiles/tree/master/.config/waybar)
+[Source](https://github.com/mxkrsv/dotfiles-old/tree/master/.config/waybar)
 
 ## abdus' configuration:
 

@@ -46,6 +46,16 @@ dbus-monitor path='/org/freedesktop/Notifications',interface='org.freedesktop.DB
   done
 ```
 
+#### NVIDIA GPU (with nvidia-smi)
+```jsonc
+"custom/nvidia": {
+    "exec": "nvidia-smi --query-gpu=utilization.gpu,temperature.gpu --format=csv,nounits,noheader | sed 's/\\([0-9]\\+\\), \\([0-9]\\+\\)/\\1% 🌡️\\2°C/g'",
+    "format": "{} 🖥️",
+    "interval": 2
+}
+
+```
+
 #### Generic MediaPlayer:
 Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
 ```jsonc

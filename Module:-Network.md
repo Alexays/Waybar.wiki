@@ -40,8 +40,8 @@ Addressed by `network`
 | `{netmask}`           | The subnetmask corresponding to the IP. |
 | `{cidr}`              | The subnetmask corresponding to the IP in CIDR notation. |
 | `{essid}`             | Name (SSID) of the wireless network. |
-| `{signalStrength}`    | Signal strenth of the wireless network. |
-| `{signaldBm}`         | Signal strenth of the wireless network in dBm. |
+| `{signalStrength}`    | Signal strength of the wireless network. |
+| `{signaldBm}`         | Signal strength of the wireless network in dBm. |
 | `{frequency}`         | Frequency of the wireless network in GHz. |
 | `{bandwidthUpBits}`     | Instant up speed in bits/seconds. |
 | `{bandwidthDownBits}`   | Instant down speed in bits/seconds. |

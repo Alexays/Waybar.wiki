@@ -178,7 +178,7 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ## Archttila's Dracula configuration:
 ![waybar](https://github.com/user-attachments/assets/eda6f5fc-a4d8-423a-8589-4243379af5ae)
 
-[Config](https://github.com/hajosattila/dotfiles/blob/main/config.jsonc), [CSS](https://github.com/hajosattila/dotfiles/blob/main/style.css) and [wittr script](https://github.com/hajosattila/dotfiles/blob/main/wittr.sh). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). Desktop screenshot [link](https://github.com/hajosattila/dotfiles/blob/main/desktop.png)
+[Config](https://github.com/hajosattila/dotfiles/blob/main/config.jsonc), [CSS](https://github.com/hajosattila/dotfiles/blob/main/style.css) and [wittr script](https://github.com/hajosattila/dotfiles/blob/main/wittr.sh). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). ([Wallpaper](https://github.com/hajosattila/dotfiles/blob/main/wallpaper.png) | [Screenshot](https://github.com/hajosattila/dotfiles/blob/main/desktop.png))
 
 ## bwc9876's configuration:
 Top Bar

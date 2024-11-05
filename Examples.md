@@ -175,10 +175,10 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 
 [Install script and configuration](https://github.com/lgaboury/Sway-Waybar-Install-Script)
 
-## archttila's configuration:
-![scrn-2022-11-16-08-51-53](https://user-images.githubusercontent.com/1567493/202119932-8b60f74d-9fb6-483a-97ce-5e520099cd76.png)
+## Archttila's Dracula configuration:
+![waybar](https://github.com/user-attachments/assets/eda6f5fc-a4d8-423a-8589-4243379af5ae)
 
-[Config](https://github.com/hajosattila/dotfiles/blob/main/config) and [Styles](https://github.com/hajosattila/dotfiles/blob/main/style.css). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
+[Config](https://github.com/hajosattila/dotfiles/blob/main/config.jsonc), [CSS](https://github.com/hajosattila/dotfiles/blob/main/style.css) and [wittr script](https://github.com/hajosattila/dotfiles/blob/main/wittr.sh). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). Desktop screenshot [link](https://github.com/hajosattila/dotfiles/blob/main/desktop.png)
 
 ## bwc9876's configuration:
 Top Bar

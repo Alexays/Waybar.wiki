@@ -68,6 +68,10 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 |`on-click-forward-release` |string | | Command to execute when you release mouse forward button on the module using|
 |`on-double-click-forward` |string | | Command to execute when you double click on the module using mouse forward button|
 |`on-triple-click-forward` |string | | Command to execute when you triple click on the module using mouse forward button|
+|`on-scroll-up` |string | | Command to execute when you scroll up on the module with the mouse wheel|
+|`on-scroll-down` |string | | Command to execute when you scroll down on the module with the mouse wheel|
+|`on-scroll-left` |string | | Command to execute when you tilt the mouse wheel left on the module|
+|`on-scroll-right` |string | | Command to execute when you tilt the mouse wheel right on the module|
 
 ## Module actions config
 It is possible to specify module actions (if the module supports them) under the "actions" block. Supported actions are described at the module definition pages.

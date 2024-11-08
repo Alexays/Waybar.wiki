@@ -31,3 +31,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [DNF (Fedora) updates](https://github.com/furkun/waybar-dnf-updates/)
 * [Active services](https://github.com/Heyian/waybar-active-services) (show if a service is running, like a backup)
 * [Athan Api](https://gist.github.com/bonnjalal/726aac5cf8ebc78a551b1bec3a9121c9) (using [alathan api](http://api.aladhan.com))
+* mt190502's [Pomodoro Timer](https://github.com/mt190502/pomobar) (aka Pomobar)

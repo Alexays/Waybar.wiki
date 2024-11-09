@@ -110,7 +110,7 @@ How to sort workspaces.
 
 </details>
 
-## Persistent workspaces:
+### Persistent workspaces:
 Each entry of `persistent-workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
 "hyprland/workspaces": {

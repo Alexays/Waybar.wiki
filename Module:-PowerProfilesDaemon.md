@@ -50,6 +50,8 @@ Display the full profile name:
     "power-saver": ""
   }
 }
+```
+
 ### Style
 
 - `#power-profiles-daemon`

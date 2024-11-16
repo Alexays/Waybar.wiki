@@ -268,7 +268,7 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
       <td><img src="https://github.com/user-attachments/assets/64b11008-3467-481f-96c3-29ec4a916796" alt="Wi-Fi Menu" /></td>
     </tr>
     <tr>
-      <td><img src="[assets/wifi-1.1.png](https://github.com/user-attachments/assets/b7786360-5a25-47de-b762-1e5942e9600c)" alt="Wi-Fi Menu" /></td>
+      <td><img src="https://github.com/user-attachments/assets/b7786360-5a25-47de-b762-1e5942e9600c" alt="Wi-Fi Menu" /></td>
     </tr>
   </table>
 </details>

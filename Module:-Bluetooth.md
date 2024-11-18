@@ -100,3 +100,4 @@ At the time of writing, the experimental features of BlueZ need to be turned on,
 - `#bluetooth.discoverable`
 - `#bluetooth.discovering`
 - `#bluetooth.pairable`
+- `#bluetooth.no-controller`

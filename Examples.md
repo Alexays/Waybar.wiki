@@ -223,6 +223,14 @@ A sleek, modern Waybar configuration for Fedora, focusing on simplicity and esse
 
 [Config and Style](https://github.com/goecho/goecho-waybar/tree/main/waybar)
 
+## d00m1k's configuration
+
+Simple blue waybar
+
+![image](https://github.com/user-attachments/assets/af9fc48d-de25-4def-a3bd-113db2f62f3f)
+
+[Config and Style](https://github.com/d00m1k/SimpleBlueColorWaybar)
+
 ## vertical bar
 
 | Preview | Description | 

@@ -7,7 +7,7 @@ Addressed by `cpu`
 | option           | typeof  | default | description |
 | ---------------- | ------- | ------- | ----------- |
 | `interval`       | integer | 10      | The interval in which the information gets polled. |
-| `format`         | string  | `{usage}%`    | The format, how information should be displayed. On `{}` data gets inserted. |
+| `format`         | string  | `{usage}%`    | The format, how information should be displayed. Data in `{}` gets inserted (see below). |
 | `max-length`     | integer |         | The maximum length in character the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `states`         | array   |               | A number of cpu usage states which get activated on certain usage levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |

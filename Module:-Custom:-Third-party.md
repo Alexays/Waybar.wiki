@@ -33,3 +33,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [Athan Api](https://gist.github.com/bonnjalal/726aac5cf8ebc78a551b1bec3a9121c9) (using [alathan api](http://api.aladhan.com))
 * mt190502's [Pomodoro Timer](https://github.com/mt190502/pomobar) (aka Pomobar)
 * [wlsunset toggle](https://github.com/CyrilSLi/linux-scripts) (uses ip-api.com for location)
+* MaidLucy's [Pipewire filter chain plugin toggle](https://github.com/MaidLucy/waybar-custom-module-eq-switch) (using pw-cli)

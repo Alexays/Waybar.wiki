@@ -122,7 +122,7 @@ This could then look something like this *(this is an incomplete example)*:
     "bat": "BAT2"
 }
 ```
-To style in ``styles.css`` use :
+To style in ``style.css`` use :
 ```css
 battery.bat2 {
     border-bottom: 2px solid #FFFFFF;

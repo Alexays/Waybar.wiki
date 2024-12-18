@@ -22,6 +22,7 @@ Addressed by `backlight`
 | `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `scroll-step`                | float   | 1.0          | The speed in which to change the brightness when scrolling. |
 | `tooltip`                    | bool    | `true`       | Option to disable tooltip on hover. |
+| `tooltip-format`             | string  |              | Text to be displayed in the tooltip |
 
 #### Format replacements:
 

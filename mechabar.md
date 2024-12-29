@@ -1,41 +1,33 @@
 <!-- sejjy -->
 <hr/>
 <div align="center">
-<h1 style="border-style: none;">🤖 Mechabar - <code>mechabar</code></h1>
+<h1 style="border-style: none;">🤖 Mechabar</h1>
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/3cc6009e-5b49-4a41-9a89-ab8b13e023c1" alt="Preview 1" /></td>
+    <td><img src="https://github.com/user-attachments/assets/8e3aef44-5a10-4810-857e-f858db7d330c" alt="Preview" /></td>
   </tr>
 </table>
 
 <h3>A futuristic, mecha-themed Waybar configuration 🤖</h3>
 
-<details>
-  <summary><strong>&nbsp;🛜 Wi-Fi Menu</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td><img src="https://github.com/user-attachments/assets/64b11008-3467-481f-96c3-29ec4a916796" alt="Wi-Fi Menu" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://github.com/user-attachments/assets/b7786360-5a25-47de-b762-1e5942e9600c" alt="Wi-Fi Menu" /></td>
-    </tr>
-  </table>
-</details>
+  <details>
+    <summary><strong>&nbsp;🚀 Menus</strong></summary>
+    <br />
 
-<details>
-  <summary><strong>&nbsp;⏸️ Logout Menu</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td><img src="https://github.com/user-attachments/assets/57bad2f9-189e-4771-978b-a291952ac481" alt="Logout Menu 1" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://github.com/user-attachments/assets/a1a58f07-078f-4655-aec6-e37fac8f4eeb" alt="Logout Menu 2" /></td>
-    </tr>
-  </table>
-</details>
+|                Wi-Fi                |
+| :---------------------------------: |
+| ![Wi-Fi Menu](https://github.com/user-attachments/assets/3d212aa1-4c71-4cd5-9962-d00c1f10853a) |
+
+|                  Bluetooth                   |
+| :------------------------------------------: |
+| ![Bluetooth Menu](https://github.com/user-attachments/assets/f2b07a5e-7ead-4c80-96c9-f5fe0f741c04) |
+
+|                 Power                 |
+| :-----------------------------------: |
+| ![Power Menu](https://github.com/user-attachments/assets/cc65df08-10b1-4200-9ffd-d8310f460ed9) |
+
+  </details>
 
 https://github.com/sejjy/mechabar
 

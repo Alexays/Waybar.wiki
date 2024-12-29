@@ -9,7 +9,7 @@ Addressed by `gamemode`
 | `format`           | string  | `{glyph}`                | The text format. |
 | `format-alt`       | string  | `{glyph} {count}`        | The text format when toggled. |
 | `tooltip`          | bool    | `true`                   | Option to disable tooltip on hover. |
-| `tooltip-format`   | string  | `Games running: {glyph}` | The text format of the tooltip. |
+| `tooltip-format`   | string  | `Games running: {count}` | The text format of the tooltip. |
 | `hide-not-running` | bool    | `true`                   | Defines the spacing between the tooltip window edge and the tooltip content. |
 | `use-icon`         | bool    | `true`                   | Defines if the module should display a GTK icon instead of the specified glyph. |
 | `glyph`            | string  | ``                        | The string icon to display. Only visible if use-icon is set to false. |

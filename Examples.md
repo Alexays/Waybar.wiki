@@ -3,9 +3,12 @@ Post your example configurations!!
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
 ## Whiteshadow's clean configuration:
-
-![image](https://github.com/user-attachments/assets/9a59e0cc-8b36-48a0-9a9b-e562b9a269e6)
-[Style, Config](https://github.com/elifouts/Dotfiles/blob/main/readme.md#my-applications)
+![2025-01-04-145834_hyprshot](https://github.com/user-attachments/assets/7268adfe-a9c2-4a31-aa64-ae5d5d3891f5)
+![2025-01-04-145822_hyprshot](https://github.com/user-attachments/assets/6bd7f98e-1d4a-4c82-92ba-c74a63bbb908)
+![2025-01-04-145806_hyprshot](https://github.com/user-attachments/assets/e3e87cf1-9435-42b0-883c-029b50744011)
+![2025-01-04-145742_hyprshot](https://github.com/user-attachments/assets/45cab057-3bde-462c-97b9-c3c65c98e399)
+![2025-01-04-150103_hyprshot](https://github.com/user-attachments/assets/1d51032d-9a1e-4098-9c5f-791e77ee8818)
+[Dots](https://github.com/elifouts/Dotfiles)
 
 ## frankydoll's win10-like configuration:
 

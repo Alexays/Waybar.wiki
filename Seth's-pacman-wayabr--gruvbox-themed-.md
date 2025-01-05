@@ -1,1 +1,0 @@
-![2025-01-05-152648_hyprshot](https://github.com/user-attachments/assets/77c0058d-3c63-41c7-915c-30e0aa91ad5c)

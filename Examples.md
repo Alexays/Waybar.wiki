@@ -1,6 +1,9 @@
 Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
+## Seth's Pacman-waybar Configuration:
+![s12](https://github.com/user-attachments/assets/90aeb420-b54c-4abc-8394-4aef6784adfa)
+[Dots](https://github.com/Asethcore/pacman-waybar)
 
 ## Whiteshadow's Configuration:
 ![2025-01-04-145834_hyprshot](https://github.com/user-attachments/assets/7268adfe-a9c2-4a31-aa64-ae5d5d3891f5)

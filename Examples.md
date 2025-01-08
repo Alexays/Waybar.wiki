@@ -2,7 +2,7 @@ Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 ## Mubin's Gruvboxed Configuration:
-[gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)
+![gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)
 [config](https://github.com/MubinMuhammad/MinimalSwayFX/tree/main/waybar]
 
 ## Seth's Pacman-waybar Configuration:

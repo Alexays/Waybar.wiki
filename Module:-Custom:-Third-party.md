@@ -34,3 +34,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * mt190502's [Pomodoro Timer](https://github.com/mt190502/pomobar) (aka Pomobar)
 * [wlsunset toggle](https://github.com/CyrilSLi/linux-scripts) (uses ip-api.com for location)
 * MaidLucy's [Pipewire filter chain plugin toggle](https://github.com/MaidLucy/waybar-custom-module-eq-switch) (using pw-cli)
+* [erffy](https://github.com/erffy)'s [Waybar module collection](https://github.com/erffy/zig-waybar-contrib) (written in Zig)

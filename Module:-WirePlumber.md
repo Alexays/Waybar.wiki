@@ -49,7 +49,7 @@ With icon support:
     "format": "{volume}% {icon}",
     "format-muted": "",
     "on-click": "helvum",
-    "format-icons": ["", "", ""]
+    "format-icons": ["", "", """]
 }
 ```
 

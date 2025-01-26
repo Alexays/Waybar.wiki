@@ -25,6 +25,7 @@ If you want some ideas:
  - https://www.reddit.com/r/unixporn/comments/cz5vmp/sway_solarized_light_desktop/
  - https://www.reddit.com/r/unixporn/comments/d0fuc1/sway_mario_plays_the_blues/
  - https://www.reddit.com/r/unixporn/comments/d0lxbf/sway_symbolic_links_save_lives_pywal_mako/
+ - https://www.reddit.com/r/unixporn/comments/1i9ft2h/sway_my_very_first_rice_on_asahi_linux/
 
 Also a minimal example style can be found on the [bottom of this page](#minimal-style).
 

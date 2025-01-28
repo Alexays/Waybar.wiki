@@ -2,7 +2,7 @@
 - [Installation](./Installation)
 - [Configuration](./Configuration)
 - [Styling](./Styling)
-- [Examples](./Examples)
+- [Examples](./Examples)jjjjjjjjjjjj
 - [FAQ](./FAQ)
 - Modules:
     - [Backlight/Slider](./Module:-Backlight-Slider)

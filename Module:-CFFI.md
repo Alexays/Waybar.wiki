@@ -30,11 +30,13 @@ The classes and IDs are managed by the cffi dynamic library.
 
 CFFI modules require a handful of functions and constants to be defined with C linkage. The method to achieve this depends on the programming language being used (search for FFI / Foreign Function Interface).
 
-An example written in C can be found in [resources/custom_modules/cffi_example/](https://github.com/Alexays/Waybar/resources/custom_modules/cffi_example/)
+An example written in C can be found in [resources/custom_modules/cffi_example/](https://github.com/Alexays/Waybar/tree/master/resources/custom_modules/cffi_example/)
 
-The list of symbols to define can be found in [resources/custom_modules/cffi_example/waybar_cffi_module.h](https://github.com/Alexays/Waybar/resources/custom_modules/cffi_example/waybar_cffi_module.h)
+The list of symbols to define can be found in [resources/custom_modules/cffi_example/waybar_cffi_module.h](https://github.com/Alexays/Waybar/tree/master/resources/custom_modules/cffi_example/waybar_cffi_module.h)
 
 
 ##### Known CFFI modules
 
-No existing modules yet. If you develop your own module, please add it here.
+[waylyrics](https://github.com/PandeCode/waylyrics) - Module to display sync lyrics current line of in spotify.
+
+If you develop your own module, please add it here.

@@ -11,6 +11,7 @@
     - [Bluetooth](./Module:-Bluetooth)
     - [CPU](./Module:-CPU)
     - [Cava](./Module:-Cava)
+    - [CFFI](./Module:-CFFI)
     - [Clock](./Module:-Clock)
     - [Custom](./Module:-Custom)
         - [Examples](./Module:-Custom:-Simple)

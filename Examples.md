@@ -190,8 +190,8 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 
 [Install script and configuration](https://github.com/lgaboury/Sway-Waybar-Install-Script)
 
-## Archttila's Dracula configuration:
-![waybar](https://github.com/user-attachments/assets/eda6f5fc-a4d8-423a-8589-4243379af5ae)
+## Archttila's Catppuccin Mocha configuration:
+![waybar](https://github.com/hajosattila/dotfiles/blob/main/waybar.png)
 
 [Config](https://github.com/hajosattila/dotfiles/blob/main/config.jsonc), [CSS](https://github.com/hajosattila/dotfiles/blob/main/style.css), [wittr script](https://github.com/hajosattila/dotfiles/blob/main/wittr.sh), and [Wallpaper](https://github.com/hajosattila/dotfiles/blob/main/wallpaper.png). Required fonts are [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). Screenshot [link](https://github.com/hajosattila/dotfiles/blob/main/desktop.png)
 

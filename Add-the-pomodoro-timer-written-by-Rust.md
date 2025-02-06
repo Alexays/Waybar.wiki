@@ -1,1 +1,0 @@
-liminchian's [pomobar-rs](https://github.com/liminchian/pomobar-rs) (written in Rust)

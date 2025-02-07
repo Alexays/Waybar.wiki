@@ -44,9 +44,6 @@ Addressed by *dwl/window*
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | `true`  | Option to disable tooltip on hover. |
 | `rewrite`        | object  | `{}`    | Rules to rewrite the module format output. See **rewrite rules**. |
-| `all-outputs`    | bool    | `false` | If set to false, displays only title of the window on the same output as bar |
-| `offscreen-css`  | bool    | `false` | Only effective when all-outputs is true. Adds style according to present windows on unfocused outputs instead of showing the focused window and style. |
-| `offscreen-css-text` | bool    |         | Only effective when both all-outputs and offscreen-css are true. On screens currently not focused, show the given text along with that workspaces styles. |
 | `icon`           | bool    | `false`  | Option to disable application icon. |
 | `icon-size`           | integer    | `24`  | Set the size of application icon. |
 

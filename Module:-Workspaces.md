@@ -2,6 +2,8 @@ The `workspaces` module displays the current active workspaces in your Wayland c
 
 Note: To use this module, your compositor has to implement the `ext-workspace-v1` Wayland protocol.
 
+Waybar needs to be built with `-Dexperimental=true` for `wlr/workspaces` to be available (see [#1766](https://github.com/Alexays/Waybar/issues/1766)).
+
 # Config
 | option | typeof | default | description |
 |--------|:------:|:-------:|-------------|

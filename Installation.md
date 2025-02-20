@@ -7,6 +7,7 @@ Which Distro are you using?
 - [FreeBSD](#freebsd)
 - [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
+- [NixOS](#nixos)
 - [Ubuntu](#ubuntu)
 - [Void](#void)
 - [Other](#other)
@@ -56,6 +57,49 @@ pkg install waybar
 ## openSUSE
 
 On openSUSE, Waybar is in the official repositories. Install with `zypper in waybar`. See [devel project](https://build.opensuse.org/package/show/X11:Wayland/waybar).
+
+## NixOS
+
+On NixOS, you can try out Waybar with: `nix-shell -p waybar`, then run `waybar` once you are inside the shell.
+
+Alternatively you can install it directly as a flake by adding this to your `flake.nix`:
+``` nix
+{
+    inputs = {
+        nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+        waybar.url = "github:Alexays/Waybar/master";
+        # Your other inputs here
+    };
+    outputs = {self, ...}@inputs:{
+    nixosConfigurations.YourHostHere = nixpkgs-unstable.lib.nixosSystem {
+        # Your other configs here
+        modules = [
+            # Define custom `waybar_git` package here
+            ({ pkgs, ... }:{
+                nixpkgs.overlays = [
+                    (_: _: { waybar_git = inputs.waybar.packages.${pkgs.stdenv.hostPlatform.system}.waybar; })
+                ];
+            })
+            # Your other modules here
+        ];
+    };};
+}
+```
+
+You can then reference `pkgs.waybar_git` anywhere else you want to use it instead of `pkgs.waybar`.
+
+For example in home manager:
+``` nix
+home-manager.users.YourUserNameHere = { config, pkgs, ...}: {
+    programs.waybar = {
+        enable = true;
+        package = pkgs.waybar_git;
+    };
+}
+```
+
+#### Note:
+You don't have to use the default: `waybar.url = "github:Alexays/Waybar/master"`, you can use your own fork such as `waybar.url = "github:yuannan/Waybar/master"`, if you want to apply your own patches.
 
 ## Ubuntu
 

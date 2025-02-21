@@ -5,10 +5,6 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ![gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)
 [config](https://github.com/MubinMuhammad/MinimalSwayFX/tree/main/waybar)
 
-## Seth's Pacman-waybar Configuration:
-![s12](https://github.com/user-attachments/assets/90aeb420-b54c-4abc-8394-4aef6784adfa)
-[Config](https://github.com/Asethcore/pacman-waybar)
-
 ## Whiteshadow's Configuration:
 ![2025-01-04-145834_hyprshot](https://github.com/user-attachments/assets/7268adfe-a9c2-4a31-aa64-ae5d5d3891f5)
 ![2025-01-04-145822_hyprshot](https://github.com/user-attachments/assets/6bd7f98e-1d4a-4c82-92ba-c74a63bbb908)

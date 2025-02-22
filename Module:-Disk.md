@@ -30,9 +30,9 @@ Addressed by `disk`
 | `{total}`      | Amount of disk space. Will dynamically change display unit depending on amount of space. |
 | `{used}`       | Amount of used disk space. Will dynamically change display unit depending on amount of space.|
 | `{free}`       | Amount of free disk space. Will dynamically change display unit depending on amount of space.|
-| `{specific_total}`      | Amount of disk space always displayed in a specific unit. Deaults to bytes.|
-| `{specific_used}`       | Amount of used disk space always displayed in a specific unit. Deaults to bytes. |
-| `{specific_free}`       | Amount of free disk space always displayed in a specific unit. Deaults to bytes. |
+| `{specific_total}`      | Amount of disk space always displayed in a specific unit. Defaults to bytes.|
+| `{specific_used}`       | Amount of used disk space always displayed in a specific unit. Defaults to bytes. |
+| `{specific_free}`       | Amount of free disk space always displayed in a specific unit. Defaults to bytes. |
 
 #### Examples:
 ```jsonc

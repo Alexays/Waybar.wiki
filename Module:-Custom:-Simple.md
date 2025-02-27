@@ -429,3 +429,14 @@ Requires [mosquitto](https://github.com/eclipse/mosquitto) and [jq](https://gith
     "escape": true,
 }
 ```
+#### Simple VRR/Adaptive sync toggle for sway
+```
+"custom/adaptive-sync" : {
+  "format": "  VRR{} ",
+  "exec-on-event": true,
+  "interval": "once",
+  "exec": "swaymsg -r -t get_outputs | jq '.[0].adaptive_sync_status'",
+  "on-click": "swaymsg output DP-2 adaptive_sync on",
+  "on-click-right": "swaymsg output DP-2 adaptive_sync off"
+}
+```

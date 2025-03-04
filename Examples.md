@@ -314,3 +314,9 @@ Bottom Bar
 ![bottom-bar](https://github.com/user-attachments/assets/e5e55b39-7eff-4545-8b6a-f8fa08a3fdca)
 
 [Config and Style](https://github.com/EviLuci/dotfiles/tree/main/.config/waybar)
+
+## DIvan2000's waybar
+
+![preview](https://git.divan2000.su/attachments/0cf13ea8-0f0b-4941-a473-fe1d2a682227)
+
+[Config and style](https://git.divan2000.su/DIvan2000/waybar-dotfiles)

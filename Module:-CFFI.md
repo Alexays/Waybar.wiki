@@ -39,4 +39,8 @@ The list of symbols to define can be found in [resources/custom_modules/cffi_exa
 
 [waylyrics](https://github.com/PandeCode/waylyrics) - Module to display sync lyrics current line of in spotify.
 
+##### Known CFFI language bindings
+
+- [Rust](https://crates.io/crates/waybar-cffi)
+
 If you develop your own module, please add it here.

@@ -350,3 +350,9 @@ Bottom Bar
 ![preview](https://git.divan2000.su/attachments/0cf13ea8-0f0b-4941-a473-fe1d2a682227)
 
 [Config and style](https://git.divan2000.su/DIvan2000/waybar-dotfiles)
+
+## rocketmike12's waybar
+
+![waybar](https://raw.githubusercontent.com/rocketmike12/.dotfiles/main/.dotfiles/resources/2025-03-09-134504_hyprshot.png)
+
+[Config and Style](https://github.com/rocketmike12/.dotfiles/tree/main/.config/waybar)

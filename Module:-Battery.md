@@ -77,7 +77,7 @@ The tooltip format can be changed similarly to the label format. The best fittin
   - The state can be adressed as a CSS class in the `style.css`. The name of the CSS class is the `<name>` of the state.
     Each class gets activated when the current capacity is equal or below the configured `<value>`.
   - Also each state can have its own `format`.
-    Those con be configured via `format-<name>`.
+    Those can be configured via `format-<name>`.
     Or if you want to differentiate a bit more even as `format-<status>-<state>`. For more information see [custom formats](#module-battery-config-format-custom).
 
 #### Example:

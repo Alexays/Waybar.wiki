@@ -37,3 +37,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [erffy](https://github.com/erffy)'s [Waybar module collection](https://github.com/erffy/zig-waybar-contrib) (written in Zig)
 * egnrse's [show mode of active window on hyprland](https://gist.github.com/egnrse/a3d9b1f301c0bbc6c1c433fb6dc6b7d2)
 * limichian's [pomobar-rs](https://github.com/liminchian/pomobar-rs) (written in Rust)
+* [waybar-crypto](https://github.com/shapeshed/waybar-crypto)

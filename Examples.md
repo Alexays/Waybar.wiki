@@ -347,3 +347,8 @@ Bottom Bar
 ![waybar](https://raw.githubusercontent.com/rocketmike12/.dotfiles/main/.dotfiles/resources/waybar.png)
 
 [Config and Style](https://github.com/rocketmike12/.dotfiles/tree/main/.config/waybar)
+
+
+## NITROBIGCHILL's Waybar
+![preview](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/blob/main/waybar/waybar.png)
+[Config & Style](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/tree/main/waybar)

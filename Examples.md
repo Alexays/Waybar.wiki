@@ -350,5 +350,5 @@ Bottom Bar
 
 
 ## NITROBIGCHILL's Waybar
-![preview](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/blob/main/waybar/waybar.png)
+![preview](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/raw/main/waybar/waybar.png)
 [Config & Style](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/tree/main/waybar)

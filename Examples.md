@@ -19,26 +19,20 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 [Config, Style and some tips](https://github.com/TheFrankyDoll/win10-style-waybar)
 
-## Arkboi's end_4 at home configuration
+## Arkboi's configuration
 
-Uses wallust for color management. Meant to recreate end_4's AGS bar.
+Used in Sway:
 
-![image](https://github.com/user-attachments/assets/2a0017b2-2d12-4062-882a-cf92fe43775e)
+![image](https://github.com/user-attachments/assets/57d7096a-2155-47fc-82b2-68947504dbed)
 
-With a different colorscheme generated from wallpaper:
+Colors: Everforest Dark
+Changing colorscheme is very easy, in the style.css file I have a section with define-color for everforest dark, with variable names 'black, red' etc. Change the color codes in that section to whatever colorscheme you prefer.
 
-![image](https://github.com/user-attachments/assets/8f9728af-1afe-4c07-8e59-942748318fb8)
+Using on hyprland is **Not Recommended nor appreciated**, But if you want to make sure to replace sway/workspaces with hyprland/workspaces and focused with active.
 
-About the double modules stacked on top of eachother:
-
-![image](https://github.com/user-attachments/assets/30cdc7d7-0e16-4556-894d-1868cfd97ed5)
-
-this can be easily achieved with two modules and settings margin to negative values in css to first align them in same position, then make the top one go to the top.
-
-[Dotfiles](https://github.com/arkboix/dotfiles)
-
-
-
+[Config and style](https://github.com/arkboix/sway/tree/main/files/.config/waybar)
+<br>
+[Sway Config](https://github.com/arkboix/sway/)
 
 ## kamlendras's configuration:
 

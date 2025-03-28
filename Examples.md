@@ -346,3 +346,7 @@ Bottom Bar
 ## saibhargav's Waybar
 ![preview](https://gitlab.com/saibhargav/arch-hyprland-custom0/-/raw/main/waybar/waybar.png)
 [configs](https://gitlab.com/saibhargav/arch-hyprland-custom0.git)
+
+## cxOrz's waybar
+![waybar](https://github.com/user-attachments/assets/eb9cc7ca-612c-4fc4-bc33-7be5ca4c90f6)
+[Config and Style](https://github.com/cxOrz/dotfiles-hyprland/tree/main/waybar)

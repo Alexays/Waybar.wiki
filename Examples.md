@@ -344,5 +344,5 @@ Bottom Bar
 
 
 ## NITROBIGCHILL's Waybar
-![preview](https://gitlab.com/nitrobigchill/arch-hyprland-custom0/-/raw/main/waybar/waybar.png)
-[configs](https://gitlab.com/nitrobigchill/arch-hyprland-custom0.git)
+![preview](https://gitlab.com/saibhargav/arch-hyprland-custom0/-/raw/main/waybar/waybar.png)
+[configs](https://gitlab.com/saibhargav/arch-hyprland-custom0.git)

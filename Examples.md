@@ -343,6 +343,6 @@ Bottom Bar
 [Config and Style](https://github.com/rocketmike12/.dotfiles/tree/main/.config/waybar)
 
 
-## NITROBIGCHILL's Waybar
+## saibhargav's Waybar
 ![preview](https://gitlab.com/saibhargav/arch-hyprland-custom0/-/raw/main/waybar/waybar.png)
 [configs](https://gitlab.com/saibhargav/arch-hyprland-custom0.git)

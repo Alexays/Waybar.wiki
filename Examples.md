@@ -350,3 +350,7 @@ Bottom Bar
 ## cxOrz's waybar
 ![waybar](https://github.com/user-attachments/assets/eb9cc7ca-612c-4fc4-bc33-7be5ca4c90f6)
 [Config and Style](https://github.com/cxOrz/dotfiles-hyprland/tree/main/waybar)
+
+## notscripter's Configuration:
+![preview](https://github.com/user-attachments/assets/deb6b10d-9342-422f-a505-cabb88bd7ff7)
+[config](https://gitlab.com/notscripter/dotfiles/-/tree/main/waybar?ref_type=heads)

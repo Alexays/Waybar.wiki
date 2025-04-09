@@ -227,6 +227,12 @@ Also requires KDE Connect for the custom-kdeconnect module.
 
 Uses Breeze Dark colors. The font is Mononoki Nerd Font.
 
+[Config and Style](https://github.com/mechakotik/dots/tree/25533a7216fa173fa5f9df384bd031d45f1712f4/.config/waybar)
+
+![Top bar](https://github.com/user-attachments/assets/cd9d466c-e8c8-4bde-b257-e764d3948d46)
+
+Newer, cleaner version. Has custom module to display power profile without power-profiles-daemon required. Uses JetBrainsMono Nerd Font.
+
 [Config and Style](https://github.com/mechakotik/dots/tree/main/.config/waybar)
 
 ## waybar-minimal config

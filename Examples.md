@@ -360,3 +360,12 @@ Bottom Bar
 ## notscripter's Configuration:
 ![preview](https://github.com/user-attachments/assets/deb6b10d-9342-422f-a505-cabb88bd7ff7)
 [config](https://gitlab.com/notscripter/dotfiles/-/tree/main/waybar?ref_type=heads)
+
+## // Slashes
+![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/slashes.jpg)
+
+- Bottom indicator bar modes: Normal / Submap / Low battery (Submap always on top if active)
+- Requires JetBrains NerdFonts & Pre-configured for Hyprland.
+
+[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/config.jsonc)
+/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/style.css)

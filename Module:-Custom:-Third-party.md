@@ -13,7 +13,6 @@ This page contains a list, in chronological order, of third-party custom modules
 * [UPower](https://github.com/thuck/supower) (Customizable energy/battery information using UPower dbus (battery, bluetooth, line-power etc))
 * [Sway WM adaptive sync toggle](https://github.com/vkraven/swankybar) (using Sway IPC)
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
-* [Pacman and AUR updates](https://github.com/L11R/wmaestralaybar-updates)
 * [Notifications for Void Linux package updates](https://codeberg.org/dogknowsnx/dotfiles/wiki/Notifications-for-Void-Linux-package-updates-%28waybar-module%29)
 * [RI - Rest your Eyes and Self](https://codeberg.org/dogknowsnx/dotfiles/wiki/RI+-+Rest+your+Eyes+and+Self+%28waybar+module%29.-)
 * raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip, synced lyrics and notifications)

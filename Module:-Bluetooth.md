@@ -13,6 +13,7 @@ Addressed by `bluetooth`
 | `format-off` | string |    | This format is used when the displayed controller is turned off. |
 | `format-on` | string |    | This format is used when the displayed controller is turned on with no devices connected. |
 | `format-connected` | string |    | This format is used when the displayed controller is connected to at least 1 device. |
+| `format-no-controller` | string |    | This format is used when no Bluetooth controller is available. |
 | `rotate` | integer |    | Positive value to rotate the text label. |
 | `max-length` | integer |    | The maximum length in character the module should display. |
 | `min-length` | integer |    | The minimum length in characters the module should take up. |

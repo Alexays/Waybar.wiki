@@ -11,6 +11,7 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | `format-[status]` | string | | The status-specific text format.
 | `tooltip-format` | string | | Format of the default tooltip.
 | `tooltip-format-[status]` | string | | Format of the tooltip when `[status]` is one of `playing`, `paused`, or `stopped`.
+| `enable-tooltip-len-limits` | bool | `false` | This needs to be set to true for {dynamic} and hour truncations to work in tooltips. |
 | `on-click` | string | play-pause | Overwrite default action toggles.
 | `on-click-middle` | string | previous track | Overwrite default action toggles.
 | `on-click-right` | string | next track | Overwrite default action toggles.

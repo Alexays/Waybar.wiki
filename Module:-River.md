@@ -53,6 +53,7 @@ Addressed by `river/tags`
 | `disable-click`  | bool     | `false` | If set to false, you can left click to set focused tag. Right click to toggle tag focus. If set to true this behaviour is disabled.
 | `set-tags`       | array    |         | The tags to set when left clicking on the corresponding label.
 | `toggle-tags`    | array    |         | The tags to toggle when right clicking on the corresponding label.
+| `hide-vacant     | bool     | `false` | If set to true, empty tags that are not enabled will be hidden
 
 
 #### Example:

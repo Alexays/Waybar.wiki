@@ -369,3 +369,7 @@ Bottom Bar
 
 [config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/config.jsonc)
 / [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/style.css)
+
+## wcisnsc's Configuration:
+![preview](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/img.png)
+[Config and Style](https://github.com/wcisnsc/hyprland-dotfiles/tree/main/waybar)

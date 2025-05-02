@@ -48,6 +48,7 @@ For example: `on-click`, `on-double-click`, `on-triple-click` are defined. When 
 
 | option           | typeof  | default      | description |
 | ---------------- | ------- | -------------| ----------- |
+|`on-update` |string | | Command to execute when the module gets updated|
 |`on-click` |string | | Command to execute when you left click on the module|
 |`on-click-release` |string | | Command to execute when you release left button on module|
 |`on-double-click` |string | | Command to execute when you double left click on the module|

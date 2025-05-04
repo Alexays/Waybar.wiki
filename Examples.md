@@ -371,5 +371,6 @@ Bottom Bar
 / [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/style.css)
 
 ## wcisnsc's Configuration:
-![preview](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/waybar.png)
-[Config and Style](https://github.com/wcisnsc/hyprland-dotfiles/tree/main/waybar)
+![preview](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/style1_4.png)
+![preview1](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/style2_2.png)
+[Config and Style](https://github.com/wcisnsc/hyprland-dotfiles/tree/main)

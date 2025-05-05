@@ -36,9 +36,9 @@ Using on hyprland is **Not Recommended nor appreciated**, But if you want to mak
 
 ## kamlendras's configuration:
 
-<a href="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar-config/main/asset.png"/></a>
+<a href="https://raw.githubusercontent.com/kamlendras/waybar/main/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar/main/asset.png"/></a>
 
-[Config and Style](https://github.com/kamlendras/waybar-config)
+[Config and Style](https://github.com/kamlendras/waybar)
 
 ## sephid86's configuration:
 

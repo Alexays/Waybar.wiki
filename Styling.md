@@ -1,4 +1,4 @@
-## Style file    
+## Style file
 
 Styling is done using the CSS file format and with a file named `style.css`. You can also use `style-light.css` and `style-dark.css` respectively to follow the system theme.
 

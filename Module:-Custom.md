@@ -66,6 +66,26 @@ end
 | `{}` | Output of the script. |
 | `{percentage}` | Percentage which can be set via a json return-type. |
 | `{icon}` | An icon from 'format-icons' according to percentage. |
+| `{text}` | The text which can be set via a json return-type. |
+| `{alt}` | The alt which can be set via a json return-type. |
+
+The `{}` placeholder is special: it automatically displays the text output from your script.
+However, `{}` cannot be combined with other placeholders like `{icon}` in the format string — using both together will not work as expected.
+
+For example, if you want to display both an icon from `format-icons` and some text, you should use `{icon}` and `{text}` explicitly:
+```json
+"custom/media": {
+    "exec": "/path/to/your/awesome/script",
+    "format": "{icon} {text}",
+    "format-icons": {
+      "spotify": "",
+      "default": "🎵"
+    }
+}
+```
+In this example:  
+- `{icon}` shows an icon based on the "alt" field returned by your awesome script  
+- `{text}` shows the value of the "text" field from your script’s JSON output
 
 ### Tooltip Format
 `tooltip-format` can receive any of the above format replacements.

@@ -1,6 +1,16 @@
 Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
+## macOS 15 Sequoia Configuration:
+A sleek Waybar configuration inspired by macOS 15 Sequoia design language
+[![preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+Top Bar
+[![top-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/top_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+Bottom Bar
+[![bottom-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/bottom_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+**Waybar macOS Sequoia** brings macOS 15's sleek design to Linux, featuring dynamic light/dark themes, Mission Control-inspired workspaces, and Sonoma-style system indicators. Optimized for Wayland compositors (Hyprland/Sway), it blends Apple's aesthetics with Waybar's flexibility for macOS enthusiasts on Linux.  
+[Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
+
 ## Mubin's Gruvboxed Configuration:
 ![gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)
 [config](https://github.com/MubinMuhammad/MinimalSwayFX/tree/main/waybar)
@@ -36,9 +46,9 @@ Using on hyprland is **Not Recommended nor appreciated**, But if you want to mak
 
 ## kamlendras's configuration:
 
-<a href="https://raw.githubusercontent.com/kamlendras/waybar/main/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar/main/asset.png"/></a>
+<a href="https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/259ecb4b5a65a52ece0708fb4c65db4f57268329/asset.png"><img src="https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/259ecb4b5a65a52ece0708fb4c65db4f57268329/asset.png"/></a>
 
-[Config and Style](https://github.com/kamlendras/waybar)
+[Config and Style](https://github.com/kamlendras/waybar-macos-sequoia/tree/259ecb4b5a65a52ece0708fb4c65db4f57268329)
 
 ## sephid86's configuration:
 

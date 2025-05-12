@@ -367,8 +367,8 @@ Bottom Bar
 - Bottom indicator bar modes: Normal / Submap / Low battery (Submap always on top if active)
 - Requires JetBrains NerdFonts & Pre-configured for Hyprland.
 
-[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/config.jsonc)
-/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/Hyprland/waybar/slashes/style.css)
+[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.jsonc)
+/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.css)
 
 ## wcisnsc's Configuration:
 ![preview](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/style1_4.png)

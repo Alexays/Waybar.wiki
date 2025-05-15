@@ -1,12 +1,6 @@
 Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
-
-## Kian's minimalistic configuration:
-![image](https://github.com/user-attachments/assets/b337aade-c433-44c2-b274-9ed63773dcc2)
-![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)
-[config](https://github.com/cowboycodr/dotfiles/tree/master/.config/waybar)
-
 ## macOS 15 Sequoia Configuration:
 A sleek Waybar configuration inspired by macOS 15 Sequoia design language
 [![preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
@@ -16,6 +10,11 @@ Bottom Bar
 [![bottom-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/bottom_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
 **Waybar macOS Sequoia** brings macOS 15's sleek design to Linux, featuring dynamic light/dark themes, Mission Control-inspired workspaces, and Sonoma-style system indicators. Optimized for Wayland compositors (Hyprland/Sway), it blends Apple's aesthetics with Waybar's flexibility for macOS enthusiasts on Linux.  
 [Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
+
+## Kian's minimalistic configuration:
+![image](https://github.com/user-attachments/assets/b337aade-c433-44c2-b274-9ed63773dcc2)
+![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)
+[config](https://github.com/cowboycodr/dotfiles/tree/master/.config/waybar)
 
 ## Mubin's Gruvboxed Configuration:
 ![gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)

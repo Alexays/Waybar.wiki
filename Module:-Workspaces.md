@@ -54,9 +54,9 @@ Each entry of `persistent-workspace` names a workspace that should always be sho
 ```
 n.b.: This currently doesn't work if `all-outputs` is true.
 
-## Example for sway:
+## Example for [Sway](./Module:-Sway):
 ```jsonc
-"wlr/workspaces": {
+"sway/workspaces": {
   "format": "{icon}",
   "on-click": "activate",
   "format-icons": {
@@ -91,6 +91,8 @@ n.b.: This currently doesn't work if `all-outputs` is true.
 }
 ```
 # Style
+
+Note: Sway uses a different set of classes. Please see the [Sway](./Module:-Sway) module page.
 
 - *#workspaces*
 - *#workspaces button*

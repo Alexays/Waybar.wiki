@@ -12,7 +12,6 @@ Bottom Bar
 [Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
 
 ## Kian's minimalistic configuration:
-![image](https://github.com/user-attachments/assets/b337aade-c433-44c2-b274-9ed63773dcc2)
 ![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)
 [config](https://github.com/cowboycodr/dotfiles/tree/master/.config/waybar)
 

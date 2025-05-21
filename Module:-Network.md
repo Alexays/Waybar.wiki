@@ -14,6 +14,7 @@ Addressed by `network`
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
 | `format-linked`       | string  |            | This format is used when a linked interface with no ip address is displayed. |
 | `format-disconnected` | string  |            | This format is used when the displayed interface is disconnected. |
+| `format-alt` | string  |            | On click, toggle to alternative format |
 | `format-icons`        | array/object |       | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `max-length`          | integer |            | The maximum length in character the module should display. |

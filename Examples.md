@@ -384,7 +384,7 @@ Bottom Bar
 [config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.jsonc)
 / [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.css)
 
-## wcisnsc's Configuration:
-![preview](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/style1_4.png)
-![preview1](https://github.com/wcisnsc/hyprland-dotfiles/blob/main/assets/style2_2.png)
-[Config and Style](https://github.com/wcisnsc/hyprland-dotfiles/tree/main)
+## woioeow's Configuration:
+![preview](https://github.com/woioeow/hyprland-dotfiles/blob/main/assets/style1_4.png)
+![preview1](https://github.com/woioeow/hyprland-dotfiles/blob/main/assets/style2_2.png)
+[Config and Style](https://github.com/woioeow/hyprland-dotfiles/tree/main)

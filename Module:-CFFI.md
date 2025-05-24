@@ -37,11 +37,15 @@ The list of symbols to define can be found in [resources/custom_modules/cffi_exa
 
 ##### Known CFFI modules
 
-[waylyrics](https://github.com/PandeCode/waylyrics) - Module to display sync lyrics current line of in spotify.
+- [waylyrics](https://github.com/PandeCode/waylyrics) - Module to display sync lyrics current line of in spotify.
+
+- new [waylyrics](https://github.com/switchToLinux/waylyrics) , 一个更高效的 [waylyrics](https://github.com/switchToLinux/waylyrics) 动态库 for musicfox 和支持mpris协议的播放器。
+
 
 If you develop your own module, please add it here.
 
 ##### Known CFFI language bindings
 
 - [Rust](https://crates.io/crates/waybar-cffi)
+
 

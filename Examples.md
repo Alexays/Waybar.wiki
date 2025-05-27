@@ -238,6 +238,7 @@ Bottom Bar
 ![Top bar](https://github.com/autom4il/dotfiles/blob/main/hyprland/waybar/waybar.png)
 The style.css is still messy, there are some leftovers that I need to remove. Quite happy, the last bar wasn't that appealing.
 
+---
 
 The icon theme used for the taskbar is [Candy Icons](https://github.com/EliverLara/candy-icons).
 Requires a [nerd font](https://www.nerdfonts.com/#home) to render all the icons.

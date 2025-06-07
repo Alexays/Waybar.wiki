@@ -80,6 +80,7 @@ How to sort workspaces.
 | `id` | Sort workspaces by id |
 | `name` | Sort workspaces by name |
 | `number`     | Sort workspaces by number |
+| `special-centered` | Default sorting with special workspaces in the center |
 
 <a name="module-hyprland-window-rewrite-example"></a>
 

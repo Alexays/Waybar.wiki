@@ -20,6 +20,7 @@ Addressed by `hyprland/workspaces`
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | object   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when nonexistent. |
+| `persistent-only` | bool | `false` | If set to true only persistent workspaces will be shown on bar |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `special-visible-only`     | bool    | `false` | If this and show-special are to true, special workspaces will be shown only if visible.|
 | `sort-by` | string | `DEFAULT` | How to sort workspaces |

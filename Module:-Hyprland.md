@@ -16,6 +16,7 @@ Addressed by `hyprland/workspaces`
 | option             | typeof  | default | description |
 | ------------------ | ------- | ------- | ----------- |
 | `active-only`      | bool    | `false` | If set to true only active workspace will be shown on bar. Unless a workspace is persistent, visible, or special. Otherwise all workspace groups are shown.|
+| `hide-active`      | bool    | `false` | If set to true, the active workspace will be hidden. Unless a workspace is persistent or special |
 | `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | object   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|

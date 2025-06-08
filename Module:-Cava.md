@@ -13,7 +13,8 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `lower_cutoff_freq`            | long integer  |    50           | Lower cutoff frequencies for lowest bars the bandwidth of the visualizer |
 | `higher_cutoff_freq`            | long integer  |    10000           | Higher cutoff frequencies for highest bars the bandwidth of the visualizer |
 | `sleep_timer`            | integer  |    5           | Seconds with no input before cava main thread goes to sleep mode |
-| `hide_on_silence`  | bool  | false  | Hides the widget if no input is present (after sleep_timer elapsed)  |
+| `hide_on_silence`  | bool  | false  | Hides the widget if no input is present (after `sleep_timer` elapsed)  |
+| `format_silent`  | string |  | Widget's text after sleep_timer elapsed (`hide_on_silence` has to be false)  |
 | `method`            | string  |    pulse           | Audio capturing method. Possible methods are: pipewire, pulse, alsa, fifo, sndio or shmem |
 | `source`            | string  |    auto           | See cava configuration |
 | `sample_rate`            | long integer  |    44100           | See cava configuration |
@@ -28,6 +29,9 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `ascii_max_range`            | int  |    7           | Impossible to set directly. The value is dictated by the number of icons in the array `format-icons`|
 | `data_format`            | string  |    asci           | Impossible to set. Waybar sets it to = asci for internal needs |
 | `raw_target`            | string  |    /dev/stdout           | Impossible to set. Waybar sets it to = /dev/stdout for internal needs |
+| `menu`            |  string  |        |  Action that popups the menu  |
+| `menu-file`       |  string  |        |  Location  of  the  menu descriptor file. There need to be an element of type GtkMenu with id `menu`  |
+| `menu-actions`    |  array   |        |  The actions corresponding to the buttons of the menu  |
 
 ***
 Configuration can be provided as:
@@ -68,13 +72,15 @@ In case when cava releases new version and you're wanna get it, in such case it 
 ### Example:
 ```jsonc
 "cava": {
-//        "cava_config": "$XDG_CONFIG_HOME/cava/cava.conf",
+        // "cava_config": "$XDG_CONFIG_HOME/cava/cava.conf",
         "framerate": 30,
         "autosens": 1,
         "sensitivity": 100,
         "bars": 14,
         "lower_cutoff_freq": 50,
         "higher_cutoff_freq": 10000,
+        "hide_on_silence": false,
+        // "format_silent": "quiet",
         "method": "pulse",
         "source": "auto",
         "stereo": true,
@@ -84,7 +90,7 @@ In case when cava releases new version and you're wanna get it, in such case it 
         "waves": false,
         "noise_reduction": 0.77,
         "input_delay": 2,
-        "format-icons" : ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█" ],
+        "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█" ],
         "actions": {
                    "on-click-right": "mode"
                    }
@@ -92,4 +98,9 @@ In case when cava releases new version and you're wanna get it, in such case it 
 ```
 https://user-images.githubusercontent.com/23121044/232342152-640171fc-8977-462d-ac0d-0f8fd7c69774.mp4
 
+### Style
+
+- `#cava`
+- `#cava.silent` Applied after no sound has been detected for sleep_timer seconds
+- `#cava.updated` Applied when a new frame is shown
 

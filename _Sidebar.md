@@ -1,7 +1,7 @@
 - [Home](./Home)
 - [Installation](./Installation)
 - [Configuration](./Configuration)
-- [Styling](./Styling)s
+- [Styling](./Styling)
 - [Examples](./Examples)
 - [FAQ](./FAQ)
 - Modules:

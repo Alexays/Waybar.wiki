@@ -384,10 +384,10 @@ Bottom Bar
 [config](https://gitlab.com/notscripter/dotfiles/-/tree/main/waybar?ref_type=heads)
 
 ## // Slashes
-![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/slashes.jpg)
+![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/2025-06-13-023925_hyprshot.png)
 
-- Bottom indicator bar modes: Normal / Submap / Low battery (Submap always on top if active)
-- Requires JetBrains NerdFonts & Pre-configured for Hyprland.
+- Catppuccin mocha colors.
+- Border blinks red when battery is low and blinks cyan once when charging.
 
-[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.jsonc)
-/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Clouds/waybar.css)
+[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.jsonc)
+/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.css)

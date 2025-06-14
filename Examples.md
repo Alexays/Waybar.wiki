@@ -96,13 +96,13 @@ Using on hyprland is **Not Recommended nor appreciated**, But if you want to mak
 
 ## Mohammad's configuration:
 
-![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_01.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_01.png)
+![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar-01.png?raw=true](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar-01.png?raw=true)
 
 The new one:
 
-![https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_02.png](https://github.com/mhdzli/dotfiles/blob/master/screenshots/waybar_02.png)
+![https://raw.githubusercontent.com/mhdzli/dotfiles/refs/heads/master/screenshots/waybar-02.png](https://raw.githubusercontent.com/mhdzli/dotfiles/refs/heads/master/screenshots/waybar-02.png)
 
-[Config and style](https://github.com/mhdzli/dotfiles/tree/home/src/.config/waybar) on hyprland.
+[Config and style](https://github.com/mhdzli/dotfiles/tree/home/.config/waybar) on hyprland.
 
 ## robertjk's configuration
 

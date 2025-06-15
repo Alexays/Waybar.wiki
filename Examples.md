@@ -387,7 +387,8 @@ Bottom Bar
 ![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/2025-06-13-023925_hyprshot.png)
 
 - Catppuccin mocha colors.
-- Border blinks red when battery is low and blinks cyan once when charging.
+- Border blinks repeatedly red when battery is low and blinks red once when discharging. 
+- And blinks twice cyan when full and once when charging. 
 
 [config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.jsonc)
 / [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.css)

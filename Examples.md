@@ -384,7 +384,7 @@ Bottom Bar
 [config](https://gitlab.com/notscripter/dotfiles/-/tree/main/waybar?ref_type=heads)
 
 ## // Slashes
-![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/2025-06-13-023925_hyprshot.png)
+![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/2025-06-18-233648_region.png)
 
 - Catppuccin mocha colors.
 - Border blinks repeatedly red when battery is low and blinks red once when discharging. 

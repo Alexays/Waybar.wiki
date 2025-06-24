@@ -251,7 +251,7 @@ and just import it from `config`:
 	],
 	"modules-right": [
 		"clock",
-	]
+	],
 
 	"clock": {
 		"on-click": "do_something",

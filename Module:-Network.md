@@ -8,7 +8,7 @@ Addressed by `network`
 | --------------------- | ------- | ---------- | ----------- |
 | `interface`           | string  |            | Use the defined interface instead of auto detection.<br>Accept wildcard. |
 | `interval`			| integer | 60		   | The interval in which the network information gets polled (e.g. signal strength). |
-| `family`              | string  | `ipv4`     | The address family that is used for the format replacement {ipaddr} and to determine if a network connection is present. |
+| `family`              | string  | `ipv4`     | The address family that is used for the format replacement {ipaddr} and to determine if a network connection is present. Set it to ipv4_6 to display both. |
 | `format`              | string  | `{ifname}` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-ethernet`     | string  |            | This format is used when a ethernet interface is displayed. |
 | `format-wifi`         | string  |            | This format is used when a wireless interface is displayed. |
@@ -40,8 +40,10 @@ Addressed by `network`
 | `{ifname}`            | Name of the network interface. |
 | `{ipaddr}`            | The first IP of the interface. |
 | `{gwaddr}`            | The default gateway for the interface. |
-| `{netmask}`           | The subnetmask corresponding to the IP. |
-| `{cidr}`              | The subnetmask corresponding to the IP in CIDR notation. |
+| `{netmask}`           | The subnetmask corresponding to the IP(V4). |
+| `{netmask6}`          | The subnetmask corresponding to the IP(V6). |
+| `{cidr}`              | The subnetmask corresponding to the IP(V4) in CIDR notation. |
+| `{cidr6}`              | The subnetmask corresponding to the IP(V6) in CIDR notation. |
 | `{essid}`             | Name (SSID) of the wireless network. |
 | `{signalStrength}`    | Signal strength of the wireless network. |
 | `{signaldBm}`         | Signal strength of the wireless network in dBm. |

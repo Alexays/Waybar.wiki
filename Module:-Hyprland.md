@@ -1,6 +1,6 @@
 - [Workspaces](#workspaces)
 - [Window](#window)
-- [Window Count](#windowcount)
+- [Window Count](#window-count)
 - [Language](#language)
 - [Submap](#submap)
 
@@ -310,9 +310,9 @@ Addressed by `hyprland/windowcount`.
 
 ### Style
 
-- #windowcount
-- window#waybar.empty #windowcount When no windows are in the workspace
-- window#waybar.fullscreen #windowcount When there is a fullscreen window in the workspace; useful with Hyprland's fullscreen, 1 mode
+- `#windowcount`
+- `window#waybar.empty #windowcount` When no windows are in the workspace
+- `window#waybar.fullscreen #windowcount` When there is a fullscreen window in the workspace; useful with Hyprland's fullscreen, 1 mode
 
 #### Example:
 

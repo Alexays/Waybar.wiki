@@ -1,5 +1,6 @@
 - [Workspaces](#workspaces)
 - [Window](#window)
+- [Window Count](#windowcount)
 - [Language](#language)
 - [Submap](#submap)
 
@@ -274,6 +275,62 @@ window#waybar.chromium {
 /* make window module transparent when no windows present */
 window#waybar.empty #window {
     background-color: transparent;
+}
+```
+
+***
+
+## Window Count
+
+The `windowcount` module displays the number of windows in the current [Hyprland](https://github.com/hyprwm/Hyprland) workspace.
+
+### Configuration
+
+Addressed by `hyprland/windowcount`.
+
+| option              | typeof | default | description                                                                                                 |
+| ------------------- | ------ | ------- | ----------------------------------------------------------------------------------------------------------- |
+| `format`            | string | `{}`    | The format for how information should be displayed. On {}, the current workspace window count is displayed. |
+| `format-empty`      | string |         | Override the format when the workspace contains no windows.                                                 |
+| `format-windowed`   | string |         | Override the format when the workspace contains no fullscreen windows.                                      |
+| `format-fullscreen` | string |         | Override the format when the workspace contains a fullscreen window.                                        |
+| `separate-outputs`  | bool   | `true`  | Show the active workspace window count of the monitor the bar belongs to, instead of the focused workspace. |
+
+#### Example:
+
+```jsonc
+"hyprland/windowcount": {
+    "format": "[{}]",
+    "format-empty": "[X]",
+    "format-windowed": "[T]",
+    // "format-fullscreen": "[{}]",
+    "separate-outputs": true
+}
+```
+
+### Style
+
+- #windowcount
+- window#waybar.empty #windowcount When no windows are in the workspace
+- window#waybar.fullscreen #windowcount When there is a fullscreen window in the workspace; useful with Hyprland's fullscreen, 1 mode
+
+#### Example:
+
+```css
+/* Adding margin and padding */
+#windowcount {
+    margin-left: 0px;
+    padding: 0px 5px;
+}
+
+/* Different background when empty */
+window#waybar.empty #windowcount {
+    background: darkred;
+}
+
+/* Hide the windowcount module when not in windowed mode (i.e. not fullscreen) */
+window#waybar:not(.fullscreen) #windowcount {
+    opacity: 0;
 }
 ```
 

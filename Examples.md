@@ -366,7 +366,7 @@ Bottom Bar
 
 ## rocketmike12's waybar
 
-![waybar](https://raw.githubusercontent.com/rocketmike12/.dotfiles/main/.dotfiles/resources/waybar.png)
+![waybar](https://raw.githubusercontent.com/rocketmike12/.dotfiles/main/.dotfiles/.resources/waybar.png)
 
 [Config and Style](https://github.com/rocketmike12/.dotfiles/tree/main/.config/waybar)
 

@@ -392,3 +392,9 @@ Bottom Bar
 
 [config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.jsonc)
 / [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha/waybar.css)
+
+## TollerNamen's Configuration
+![image](https://github.com/user-attachments/assets/99c2a729-042a-4e55-99b7-d9472c2e7c4d)
+[dotfiles](https://github.com/TollerNamen/dotfiles/) (look at v2.1)
+/ [config.jsonc](https://github.com/TollerNamen/dotfiles/blob/092ff63fc43124eaa8a7fa91411fdda8b1276e94/v2_1/config/waybar/config.jsonc)
+/ [style.css](https://github.com/TollerNamen/dotfiles/blob/092ff63fc43124eaa8a7fa91411fdda8b1276e94/v2_1/config/waybar/style.css)

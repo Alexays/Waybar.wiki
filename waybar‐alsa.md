@@ -1,1 +1,0 @@
-[waybar-alsa](https://github.com/zen2/waybar-alsa/) full alsa control for waybar [bash]

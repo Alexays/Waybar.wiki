@@ -21,8 +21,8 @@ Bottom Bar
 [config](https://github.com/cowboycodr/dotfiles/tree/master/.config/waybar)
 
 ## Mubin's Gruvboxed Configuration:
-![gruvbox colored](https://raw.githubusercontent.com/MubinMuhammad/MinimalSwayFX/refs/heads/main/assets/waybar.png)
-[config](https://github.com/MubinMuhammad/MinimalSwayFX/tree/main/waybar)
+![gruvbox colored](https://raw.githubusercontent.com/mubin6th/MinimalSway/refs/heads/master/readme_res/waybar_screenshot.png)
+[config](https://github.com/mubin6th/MinimalSway/tree/master/waybar)
 
 ## Whiteshadow's Configuration:
 ![2025-01-04-145834_hyprshot](https://github.com/user-attachments/assets/7268adfe-a9c2-4a31-aa64-ae5d5d3891f5)

@@ -21,6 +21,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `tooltip-format`| string | `{node_name}` | Tooltip on hover. |
 | `max-volume` | float | 100.0 | The maximum volume that can be set, in percentage. |
 | `reverse-scrolling` | integer | | If set to `1`, moving the mouse wheel up will increase the volume (the default is to decrease) and moving the mouse wheel down will decrease the volume. |
+| `node-type`| string | `Audio/Sink` | The type of node. Can be `Audio/Sink` or `Audio/Source`. |
 
 #### Format replacements:
 
@@ -51,6 +52,18 @@ With icon support:
     "on-click": "helvum",
     "format-icons": ["", "", ""]
 }
+```
+
+For source (microphone etc) nodes:
+
+```jsonc
+"wireplumber#source": {
+    "node-type": "Audio/Source",
+    "format": "{volume}% 󰍬",
+    "format-muted": "󰍭",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
+    "scroll-step": 5,
+},
 ```
 
 

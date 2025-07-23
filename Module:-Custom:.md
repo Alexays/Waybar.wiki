@@ -9,13 +9,14 @@ Full usage example in my dotfiles: https://github.com/cargodog/dot-config/tree/m
 "custom/cpuhistory": {
   "exec": "~/.config/waybar/scripts/cpu_history.py -d 60",
   "format": "<span color='#FFA500'>  </span>{}",
-  "interval": 6,
+  "interval": 1,
   "return-type": "json",
   "on-click": "~/.config/waybar/scripts/cpu_history.py toggle"
 },
 ```
 * Requires python 3 and the python psutil package
 * Set `-d` to set the number of bars in the graph
+  * For example, setting `"interval": 1` and `-d 60` means the graph will show the last 60 seconds of CPU usage
 * `on-click` action toggles between graph view and single measurement
 
 `~/.config/waybar/config/scripts/cpu_history.py`

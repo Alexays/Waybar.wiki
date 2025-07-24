@@ -101,9 +101,13 @@ home-manager.users.YourUserNameHere = { config, pkgs, ...}: {
 #### Note:
 You don't have to use the default: `waybar.url = "github:Alexays/Waybar/master"`, you can use your own fork such as `waybar.url = "github:yuannan/Waybar/master"`, if you want to apply your own patches.
 
-## Ubuntu
+## Ubuntu and Debian
 
 On Ubuntu, since version 20.04 LTS ("Focal Fossa"), Waybar is available as `waybar` in `universe`. Install with `apt-get install waybar`. See the [Ubuntu Packages page](https://packages.ubuntu.com/search?keywords=waybar&searchon=names&suite=all&section=all).
+
+The required fonts have been available as packages since 22.04 LTS ("Jammy Jellyfish"), use `apt-get install fonts-font-awesome fonts-fork-awesome`.
+
+The same packages are available in Debian since 1.2.0 ("bookworm").
 
 ## Void
 

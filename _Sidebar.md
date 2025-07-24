@@ -14,7 +14,7 @@
     - [CFFI](./Module:-CFFI)
     - [Clock](./Module:-Clock)
     - [Custom](./Module:-Custom)
-        - [Examples](./Module:-Custom:-Simple)
+        - [Examples](./Module:-Custom:-Examples)
         - [Third-party](./Module:-Custom:-Third-party)
     - [DWL](./Module:-Dwl)
     - [Disk](./Module:-Disk)

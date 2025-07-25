@@ -31,6 +31,8 @@ Addressed by `hyprland/workspaces`
 | `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
 | `move-to-monitor` | bool | `false` | If set to true, open the workspace on the current monitor when clicking on a workspace button. Otherwise, the workspace will open on the monitor where it was previously assigned. Analog to using `focusworkspaceoncurrentmonitor` dispatcher instead of `workspace` in Hyprland.
 | `ignore-workspaces` | array | empty | An array of regexes to match against workspace names. If there's a match, the workspace will be ignored and won't be shown in your bar.
+| `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
+| `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
 
 #### Format replacements:
 | string | replacement |

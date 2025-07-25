@@ -15,7 +15,7 @@ This page contains a list, in chronological order, of third-party custom modules
 * [Pacman updates](https://github.com/coffebar/waybar-module-pacman-updates)
 * [Notifications for Void Linux package updates](https://codeberg.org/dogknowsnx/dotfiles/wiki/Notifications-for-Void-Linux-package-updates-%28waybar-module%29)
 * [RI - Rest your Eyes and Self](https://codeberg.org/dogknowsnx/dotfiles/wiki/RI+-+Rest+your+Eyes+and+Self+%28waybar+module%29.-)
-* raffaem's [waybar-mediaplayer](https://github.com/raffaem/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip, synced lyrics and notifications)
+* [waybar-mediaplayer](https://github.com/GabriWar/waybar-mediaplayer) (mediaplayer with progress bar, album art, tooltip, synced lyrics and notifications)
 * raffaem's [waybar-stopwatch](https://github.com/raffaem/waybar-stopwatch)
 * raffaem's [waybar-screenrecorder](https://github.com/raffaem/waybar-screenrecorder)
 * ponas-niekas's [waybar-timer](https://github.com/ponas-niekas/waybar-timer)

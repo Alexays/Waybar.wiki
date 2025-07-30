@@ -3,7 +3,7 @@ Post your example configurations!!
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
 ## simple waybar with pomodoro timer to get started
-![preview](https://raw.githubusercontent.com/Prateek7071/dotfiles/main/asset/image.png)
+![preview](https://raw.githubusercontent.com/Prateek7071/dotfiles/main/asset/example1.png)
 [Configuration , Style and Wallpapers](https://github.com/Prateek7071/dotfiles)
 
 ## macOS 15 Sequoia Configuration:

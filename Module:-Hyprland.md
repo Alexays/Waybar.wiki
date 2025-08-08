@@ -21,7 +21,8 @@ Addressed by `hyprland/workspaces`
 | `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | object   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
-| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when nonexistent. |
+| `persistent-workspaces` | object |    | Lists workspaces that should always be shown, even when nonexistent.<br>See[`Persistent workspaces`](#persistent-workspaces) |
+| `workspace-taskbar` | object |    | Show per-workspace taskbars with app icons instead of text representations.<br>See[`Workspace taskbars`](#workspace-taskbars) |
 | `persistent-only` | bool | `false` | If set to true only persistent workspaces will be shown on bar |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `special-visible-only`     | bool    | `false` | If this and show-special are to true, special workspaces will be shown only if visible.|
@@ -152,7 +153,37 @@ Each entry of `persistent-workspace` names a workspace that should always be sho
 }
 ```
 
-#### Example:
+#### Workspace taskbars:
+
+> [!NOTICE]
+> This documentation is work-in-progress
+
+Starting with Waybar 0.14, you can make the `hyprland/workspaces` module behave similarly to `wlr/taskbar`.
+
+```jsonc
+    "workspace-taskbar": {
+        // Enable the workspace taskbar. Default: false
+        "enable": true,
+        // If true, the active window will have an `active` class. Could cause higher CPU usage due to more frequent redraws. Default: false
+        "update-active-window": true,
+        // Format of the windows in the taskbar. Default: "{icon}". Allowed variables: {icon}, {title}
+        "format": "{icon} {title:.20}",
+        // Icon size in pixels. Default: 16
+        "icon-size": 16,
+        // Either the name of an installed icon theme or an array of themes (ordered by priority). If not set, the default icon theme is used.
+        "icon-theme": "some_icon_theme",
+        // Orientation of the taskbar (see screenshots below). Default: "horizontal".
+        "orientation": "horizontal",
+        // List of regexes. A window will NOT be shown if its window class or title match one or more items. Default: []
+        "ignore-list": [ "code", "Firefox - .*" ],
+        // Command to run when a window is clicked. Default: "" (switch to the workspace as usual). Allowed variables: {address}, {button}
+        "on-click-window": "/some/arbitrary/script {address} {button}"
+    }
+```
+
+### Examples
+
+#### Example 1:
 
 ```jsonc
 "hyprland/workspaces": {

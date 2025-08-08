@@ -22,7 +22,7 @@ Addressed by `hyprland/workspaces`
 | `format`           | string  | `{id}`    | The format, how information should be displayed.|
 | `format-icons`   | object   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
 | `persistent-workspaces` | object |    | Lists workspaces that should always be shown, even when nonexistent.<br>See[`Persistent workspaces`](#persistent-workspaces) |
-| `workspace-taskbar` | object |    | Show per-workspace taskbars with app icons instead of text representations.<br>See[`Workspace taskbars`](#workspace-taskbars) |
+| `workspace-taskbar` | object |    | Show per-workspace taskbars with app icons (similar to `wlr/taskbar`) instead of text representations.<br>See[`Workspace taskbars`](#workspace-taskbars) |
 | `persistent-only` | bool | `false` | If set to true only persistent workspaces will be shown on bar |
 | `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
 | `special-visible-only`     | bool    | `false` | If this and show-special are to true, special workspaces will be shown only if visible.|
@@ -153,37 +153,7 @@ Each entry of `persistent-workspace` names a workspace that should always be sho
 }
 ```
 
-#### Workspace taskbars:
-
-> [!NOTICE]
-> This documentation is work-in-progress
-
-Starting with Waybar 0.14, you can make the `hyprland/workspaces` module behave similarly to `wlr/taskbar`.
-
-```jsonc
-    "workspace-taskbar": {
-        // Enable the workspace taskbar. Default: false
-        "enable": true,
-        // If true, the active window will have an `active` class. Could cause higher CPU usage due to more frequent redraws. Default: false
-        "update-active-window": true,
-        // Format of the windows in the taskbar. Default: "{icon}". Allowed variables: {icon}, {title}
-        "format": "{icon} {title:.20}",
-        // Icon size in pixels. Default: 16
-        "icon-size": 16,
-        // Either the name of an installed icon theme or an array of themes (ordered by priority). If not set, the default icon theme is used.
-        "icon-theme": "some_icon_theme",
-        // Orientation of the taskbar (see screenshots below). Default: "horizontal".
-        "orientation": "horizontal",
-        // List of regexes. A window will NOT be shown if its window class or title match one or more items. Default: []
-        "ignore-list": [ "code", "Firefox - .*" ],
-        // Command to run when a window is clicked. Default: "" (switch to the workspace as usual). Allowed variables: {address}, {button}
-        "on-click-window": "/some/arbitrary/script {address} {button}"
-    }
-```
-
-### Examples
-
-#### Example 1:
+#### Persistent workspaces example
 
 ```jsonc
 "hyprland/workspaces": {
@@ -204,6 +174,139 @@ Starting with Waybar 0.14, you can make the `hyprland/workspaces` module behave 
 }
 ```
 
+#### Workspace taskbars:
+
+Starting with Waybar 0.14, you can make `hyprland/workspaces` behave like `wlr/taskbar` where the window icons are grouped by workspace.
+
+```jsonc
+"hyprland/workspaces": {
+    "workspace-taskbar": {
+        // Enable the workspace taskbar. Default: false
+        "enable": true,
+
+        // If true, the active window will have an `active` class. Could cause higher CPU usage due to more frequent redraws. Default: false
+        "update-active-window": true,
+
+        // Format of the windows in the taskbar. Default: "{icon}". Allowed variables: {icon}, {title}
+        "format": "{icon} {title:.20}",
+
+        // Icon size in pixels. Default: 16
+        "icon-size": 16,
+
+        // Either the name of an installed icon theme or an array of themes (ordered by priority). If not set, the default icon theme is used.
+        "icon-theme": "some_icon_theme",
+
+        // Orientation of the taskbar (see screenshots below). Default: "horizontal".
+        "orientation": "horizontal",
+
+        // List of regexes. A window will NOT be shown if its window class or title match one or more items. Default: []
+        "ignore-list": [ "code", "Firefox - .*" ],
+
+        // Command to run when a window is clicked. Default: "" (switch to the workspace as usual). Allowed variables: {address}, {button}
+        "on-click-window": "/some/arbitrary/script {address} {button}"
+    }
+}
+```
+
+If `workspace-taskbar.enable` is set to `false` (or undefined), the other fields in the `workspace-taskbar` object are ignored. If it is set to `true`, the following fields are ignored: `window-rewrite`, `window-rewrite-default`.
+
+You can use the `on-click-window` config to set the command that will be executed when a specific window is clicked. For example: `hyprctl dispatch focuswindow address:{address}`.
+- The pattern `{address}` will be replaced with the Hyprland address of the clicked window.
+- The pattern `{button}` will be replaced with the pressed button number. See [GdkEventButton.button](https://api.gtkd.org/gdk.c.types.GdkEventButton.button.html).
+
+#### Workspace Taskbars example:
+
+![Workspace taskbars example](https://github.com/user-attachments/assets/c5387d8b-6612-442a-83af-2a0d881fa6db)
+
+```jsonc
+"hyprland/workspaces": {
+    "format": "{icon}: {windows}",
+    "format-window-separator": "",
+    "workspace-taskbar": {
+        "enable": true,
+        "update-active-window": true,
+        "format": "{icon} {title:.22}",
+        "icon-size": 18,
+        "on-click-window": "${SCRIPTS}/focus-window.sh {address} {button}"
+    }
+},
+```
+
+<details>
+
+<summary>See CSS</summary>
+
+```css
+#workspaces button {
+    font-family: "Cantarell";
+    font-weight: bold;
+    background-color: transparent;
+    color: #ffffff;
+    box-shadow: none;
+    text-shadow: none;
+    padding: 0px;
+    border-radius: 0;
+    padding-left: 5px;
+    padding-right: 2px;
+}
+
+#workspaces .workspace-label {
+    padding-left: 3px;
+    border-top: 1px solid transparent;
+}
+
+#workspaces .taskbar-window {
+    border-top: 1px solid transparent;
+    font-weight: normal;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+#workspaces button.visible .taskbar-window,
+#workspaces button.visible .workspace-label {
+    border-color: white;
+}
+
+#workspaces .taskbar-window.active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+#workspaces .taskbar-window image {
+    margin-top: 1px;
+}
+
+#workspaces button.urgent {
+    background-color: @urgent-color;
+}
+```
+
+</details>
+
+<details>
+
+<summary>See focus-window.sh</summary>
+
+```sh
+#!/bin/sh
+
+address=$1
+
+# https://api.gtkd.org/gdk.c.types.GdkEventButton.button.html
+button=$2
+
+if [ $button -eq 1 ]; then
+    # Left click: focus window
+    hyprctl keyword cursor:no_warps true
+    hyprctl dispatch focuswindow address:$address
+    hyprctl keyword cursor:no_warps false
+elif [ $button -eq 2 ]; then
+    # Middle click: close window
+    hyprctl dispatch closewindow address:$address
+fi
+```
+
+</details>
+
 ### Style
 
 - *#workspaces*
@@ -214,7 +317,11 @@ Starting with Waybar 0.14, you can make the `hyprland/workspaces` module behave 
 - *#workspaces button.special*
 - *#workspaces button.visible*
 - *#workspaces button.urgent*
-- *#workspaces button.hosting-monitor* (gets applied if workspace-monitor == waybar-monitor)
+- *#workspaces button.hosting-monitor*  (gets applied if workspace-monitor == waybar-monitor)
+- *#workspaces .workspace-label*
+- *#workspaces .taskbar-window*  (only if `workspace-taskbar.enable` is `true`)
+- *#workspaces .taskbar-window.active*  (gets applied if the window is focused; only if `workspace-taskbar.enable` is `true`)
+
 
 #### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.
 

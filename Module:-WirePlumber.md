@@ -8,6 +8,9 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | ------------------ | ------- | ----------- | ----------- |
 | `format`           | string  | `{volume}%` | The format, how information should be displayed.<br>This format is used when other formats aren't specified. |
 | `format-muted`     | string  |             | This format is used when the sound is muted. |
+| `format-source`    | string  | `{volume}%` | This format used for the source. |
+| `format-source-muted` | string |           | This format is used when the source is muted. |
+| `format-icons`     | array   |             | Based on the current volume, the corresponding icon gets selected.<br>The order is *low* to *high*. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
 | `states`         | array   |               | A number of volume states which get activated on certain volume levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `max-length`       | integer |             | The maximum length in character the module should display. |
@@ -28,7 +31,11 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | string     | replacement |
 | ---------- | ----------- |
 | `{volume}` | Volume in percentage |
+| `{icon}`   | Icon, as defined in `format-icons`. |
 | `{node_name}` | The node's nickname (WirePlumber's `node.nick` property) |
+| `{format_source}` | Source format, `format-source`, `format-source-muted`. |
+| `{source_volume}` | Source volume in percentage |
+| `{source_desc}` | Source description (node.nick or node.description) |
 
 
 #### Example:
@@ -66,8 +73,24 @@ For source (microphone etc) nodes:
 },
 ```
 
+With combined sink and source information:
+
+```jsonc
+"wireplumber": {
+    "format": "{volume}% {icon} {format_source}",
+    "format-muted": " {format_source}",
+    "format-source": "{source_volume}% ",
+    "format-source-muted": " ",
+    "format-icons": {
+        "default": ["", ""]
+    },
+    "on-click": "helvum"
+}
+```
 
 ### Style
 
 - `#wireplumber`
 - `#wireplumber.muted`
+- `#wireplumber.sink-muted`
+- `#wireplumber.source-muted`

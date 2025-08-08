@@ -317,10 +317,14 @@ fi
 - *#workspaces button.special*
 - *#workspaces button.visible*
 - *#workspaces button.urgent*
-- *#workspaces button.hosting-monitor*  (gets applied if workspace-monitor == waybar-monitor)
+- *#workspaces button.hosting-monitor*
+  - Gets applied if workspace-monitor == waybar-monitor
 - *#workspaces .workspace-label*
-- *#workspaces .taskbar-window*  (only if `workspace-taskbar.enable` is `true`)
-- *#workspaces .taskbar-window.active*  (gets applied if the window is focused; only if `workspace-taskbar.enable` is `true`)
+- *#workspaces .taskbar-window*
+  - Only if `workspace-taskbar.enable` is `true`
+- *#workspaces .taskbar-window.active*
+  - Gets applied if the window is focused
+  - Only if `workspace-taskbar.enable` and `workspace-taskbar.update-active-window` are `true`
 
 
 #### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.

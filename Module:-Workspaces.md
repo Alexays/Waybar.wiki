@@ -72,7 +72,8 @@ n.b.: This currently doesn't work if `all-outputs` is true.
   "sort-by-number": true
 }
 ```
-## Example for hyprland:
+
+## Example for [Hyprland](https://github.com/Alexays/Waybar/wiki/Module:-Hyprland#workspaces):
 ```jsonc
 "hyprland/workspaces": {
   "format": "{icon}",
@@ -90,6 +91,9 @@ n.b.: This currently doesn't work if `all-outputs` is true.
   "sort-by-number": true
 }
 ```
+
+- See the [full documentation here](https://github.com/Alexays/Waybar/wiki/Module:-Hyprland#workspaces).
+
 # Style
 
 Note: Sway uses a different set of classes. Please see the [Sway](./Module:-Sway) module page.

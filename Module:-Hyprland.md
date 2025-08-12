@@ -184,7 +184,7 @@ Starting with Waybar 0.14, you can make `hyprland/workspaces` behave like `wlr/t
         // Enable the workspace taskbar. Default: false
         "enable": true,
 
-        // If true, the active window will have an `active` class. Could cause higher CPU usage due to more frequent redraws. Default: false
+        // If true, the active/focused window will have an 'active' class. Could cause higher CPU usage due to more frequent redraws. Default: false
         "update-active-window": true,
 
         // Format of the windows in the taskbar. Default: "{icon}". Allowed variables: {icon}, {title}
@@ -196,7 +196,7 @@ Starting with Waybar 0.14, you can make `hyprland/workspaces` behave like `wlr/t
         // Either the name of an installed icon theme or an array of themes (ordered by priority). If not set, the default icon theme is used.
         "icon-theme": "some_icon_theme",
 
-        // Orientation of the taskbar (see screenshots below). Default: "horizontal".
+        // Orientation of the taskbar ("horizontal" or "vertical"). Default: "horizontal".
         "orientation": "horizontal",
 
         // List of regexes. A window will NOT be shown if its window class or title match one or more items. Default: []

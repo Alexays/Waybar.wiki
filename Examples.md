@@ -362,10 +362,9 @@ https://github.com/sejjy/mechabar
 ## EviLuci's waybar
 
 Top Bar
-![top-bar](https://github.com/user-attachments/assets/61120e99-90d8-41e5-9e18-c4643ca32add)
-
+<img alt="topbar" src="https://github.com/user-attachments/assets/2cc64aa5-07ba-413e-affd-46385c35701d" />
 Bottom Bar
-![bottom-bar](https://github.com/user-attachments/assets/e5e55b39-7eff-4545-8b6a-f8fa08a3fdca)
+<img alt="bottombar" src="https://github.com/user-attachments/assets/fad0ce71-0bf1-4e99-b385-a55bd70178b5" />
 
 [Config and Style](https://github.com/EviLuci/dotfiles/tree/main/.config/waybar)
 

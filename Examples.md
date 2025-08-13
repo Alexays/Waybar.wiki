@@ -140,6 +140,12 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 
 [Source](https://github.com/mxkrsv/dotfiles-old/tree/master/.config/waybar)
 
+## abdus' configuration:
+
+<a href="https://i.imgur.com/CeYaCFj.png"><img src="https://i.imgur.com/CeYaCFj.png" /></a>
+
+([Config](https://github.com/abdus/dotfiles/blob/master/waybar/conf.d/config.material) and [Styles](https://github.com/abdus/dotfiles/blob/master/waybar/styles.d/style.material.css)). Required fonts are [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono?query=IBM+plex) and [FontAwesome 5](https://fontawesome.com/download).
+
 ## oscarcp's configuration:
 
 <a href="https://i.imgur.com/VzmAiZ8.png"><img src="https://i.imgur.com/VzmAiZ8.png" /></a>
@@ -179,6 +185,11 @@ Based on Nord colors, trying to achieve a [simple interface with easy access](ht
 ![image](https://github.com/user-attachments/assets/e56813cf-3e98-4864-ba3a-b737e2e38a2a)
 
 [kitties](https://github.com/Pipshag/dotfiles_kitties/), *rotated image* for better fit
+
+## tim3dman's waybar
+
+[![](https://github.com/tim3dman/.dotfiles/blob/main/Screenshots/screenshot_2021-11-15_22-25-02_641878534.png)](https://github.com/tim3dman/.dotfiles/blob/main/Screenshots/screenshot_2021-11-15_22-25-02_641878534.png)
+[waybar config, style.css and color.css](https://github.com/tim3dman/.dotfiles/tree/main/.config/waybar)
 
 ## chaibronz' waybar config
 

@@ -23,7 +23,8 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
 | `tooltip-format`| string | `{node_name}` | Tooltip on hover. |
 | `max-volume` | float | 100.0 | The maximum volume that can be set, in percentage. |
-| `reverse-scrolling` | integer | | If set to `1`, moving the mouse wheel up will increase the volume (the default is to decrease) and moving the mouse wheel down will decrease the volume. |
+| `reverse-scrolling`          | bool    | false        | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc)  |
+| `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `node-type`| string | `Audio/Sink` | The type of node. Can be `Audio/Sink` or `Audio/Source`. |
 
 #### Format replacements:

@@ -71,6 +71,10 @@ When the drawer is enabled, the first module of the group is chosen as the "grou
 | `children-class` | string | `"drawer-child"` | The CSS class to add to the children of the drawer, excluding the "group leader". Its purpose is simply to help with styling. |
 |`click-to-reveal`|bool|false|Allows to reveal the hidden modules by clicking rather than mouse over.|
 
+### Styling
+
+To style a group use group's ID.
+
 ### Example
 ```
 {
@@ -88,4 +92,8 @@ When the drawer is enabled, the first module of the group is chosen as the "grou
 	...
 }
 ```
-
+```
+#hardware: {
+    background-color: #333333;
+}
+```

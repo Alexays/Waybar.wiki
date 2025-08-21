@@ -246,6 +246,7 @@ Gtk CSS has some global theme variables, and by using these instead of hardcoded
 
 ```css
 window#waybar {
+    font-family: inherit;
     background: @theme_base_color;
     border-bottom: 1px solid @unfocused_borders;
     color: @theme_text_color;

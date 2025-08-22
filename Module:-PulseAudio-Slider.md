@@ -45,6 +45,10 @@ The slider is a component with multiple CSS Nodes, of which the following are ex
 ### STYLE EXAMPLE
 
 ```css
+#pulseaudio-slider {
+    padding: 0;
+    margin: 0;
+}
 #pulseaudio-slider slider {
     min-height: 0px;
     min-width: 0px;

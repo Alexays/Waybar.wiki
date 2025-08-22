@@ -174,6 +174,15 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 
 Simple blue [Config and Styling](https://github.com/dpgraham4401/.dotfiles/tree/fedora/sway/.config/waybar) with swaynag power button
 
+## Plagus's Configuration
+
+**GruvBoxy**
+<img width="2401" height="63" alt="screenshot-2025-08-22-221309" src="https://github.com/user-attachments/assets/36f06a1a-04e5-4435-8cf4-68c3f2e63461" />
+
+for others [config](https://github.com/DerAnsari/hyprland-dots/tree/main/waybar) should be straightforward to understand enjoy 
+
+
+
 ## pipshag's configuration
 
 **Nord-like**

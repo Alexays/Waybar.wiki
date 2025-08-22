@@ -177,7 +177,11 @@ Simple blue [Config and Styling](https://github.com/dpgraham4401/.dotfiles/tree/
 ## Plagus's Configuration
 
 **GruvBoxy**
-<img width="1920" height="63" alt="image" src="https://github.com/user-attachments/assets/acf2059b-09d7-4dca-abaf-ec635090c100" />
+
+![screenshot-2025-08-22-221309](https://github.com/user-attachments/assets/19fba46b-e392-40b7-b1b8-446b1cdb677f)
+
+
+
 
 for others [config](https://github.com/DerAnsari/hyprland-dots/tree/main/waybar) should be straightforward to understand enjoy 
 

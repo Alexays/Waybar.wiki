@@ -2,6 +2,67 @@ Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
+---
+
+<div align="center">
+
+```
+                      ______        ______                
+_______ _________________  /_______ ___  /_______ ________
+__  __ `__ \  _ \  ___/_  __ \  __ `/_  __ \  __ `/_  ___/
+_  / / / / /  __/ /__ _  / / / /_/ /_  /_/ / /_/ /_  /    
+/_/ /_/ /_/\___/\___/ /_/ /_/\__,_/ /_.___/\__,_/ /_/     
+```
+
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/cf0c791a-bc08-4d64-8a05-779df5e22cb8) |
+| :--------------------------------------------------------------------------------------------------: |
+
+   <sup>Preview images are scaled to 125%</sup>
+
+   <details>
+      <summary>
+         <strong>Themes</strong>
+      </summary>
+
+   **<sub>Mocha</sub>**
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/cf0c791a-bc08-4d64-8a05-779df5e22cb8) |
+| :--------------------------------------------------------------------------------------------------: |
+
+   **<sub>Macchiato</sub>**
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/8f997a57-7da4-4a25-b7ae-c3d6b16463bf) |
+| :------------------------------------------------------------------------------------------------------: |
+
+   **<sub>Frappe</sub>**
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/b650266f-2f8c-44a1-b9a5-b2c6e98ad62a) |
+| :---------------------------------------------------------------------------------------------------: |
+
+   **<sub>Latte</sub>**
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/2adffe36-d996-4ffe-95f0-d6313d4da556) |
+| :--------------------------------------------------------------------------------------------------: |
+
+   </details>
+   <details>
+      <summary>
+         <strong>Variants</strong>
+      </summary>
+
+   <sub><strong>pacman</strong> (Pac-Man)</sub>
+
+| ![Pac-Man](https://github.com/user-attachments/assets/c2eabb62-1316-4fac-9686-54b8a530c4e0) |
+| :-----------------------------------------------------------------------------------------: |
+
+   <sup>Also comes in 4 flavors</sup>
+
+   <sub>More variants soon!</sub>
+
+   </details>
+
+https://github.com/sejjy/mechabar
+
+</div>
+
+---
+
 ## A simple WaybarTheme
 ![preview](https://github.com/soaddevgit/WaybarTheme/blob/main/preview.png)
 
@@ -329,46 +390,6 @@ dots: https://github.com/Anik200/dotfiles/blob/super-waybar/README.md
 <a href="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"><img src="https://github.com/user-attachments/assets/104c697d-eaf8-4f58-aa2e-db6af168729e"/></a>
 
 [**Config and Style**](https://github.com/abhinaya-aryal/.config/tree/main/waybar)
-
-
-<!-- sejjy -->
-<hr/>
-<div align="center">
-<h1 style="border-style: none;">🤖 Mechabar</h1>
-
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/8e3aef44-5a10-4810-857e-f858db7d330c" alt="Preview" /></td>
-  </tr>
-</table>
-
-<h3>A futuristic, mecha-themed Waybar configuration 🤖</h3>
-
-  <details>
-    <summary><strong>&nbsp;🚀 Menus</strong></summary>
-    <br />
-
-|                Wi-Fi                |
-| :---------------------------------: |
-| ![Wi-Fi Menu](https://github.com/user-attachments/assets/3d212aa1-4c71-4cd5-9962-d00c1f10853a) |
-
-|                  Bluetooth                   |
-| :------------------------------------------: |
-| ![Bluetooth Menu](https://github.com/user-attachments/assets/f2b07a5e-7ead-4c80-96c9-f5fe0f741c04) |
-
-|                 Power                 |
-| :-----------------------------------: |
-| ![Power Menu](https://github.com/user-attachments/assets/cc65df08-10b1-4200-9ffd-d8310f460ed9) |
-
-  </details>
-
-https://github.com/sejjy/mechabar
-
-</div>
-
-<hr/>
-<!-- sejjy -->
-
 
 ## EviLuci's waybar
 

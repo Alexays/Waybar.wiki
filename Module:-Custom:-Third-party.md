@@ -38,4 +38,5 @@ This page contains a list, in chronological order, of third-party custom modules
 * limichian's [pomobar-rs](https://github.com/liminchian/pomobar-rs) (written in Rust)
 * [waybar-crypto](https://github.com/shapeshed/waybar-crypto)
 * [yubilock](https://github.com/guttermonk/yubilock) (lock your screen when your Yubikey is disconnected)
-* [waybar-alsa](https://github.com/zen2/waybar-alsa/) full alsa control for waybar [bash]
+* [waybar-alsa](https://github.com/zen2/waybar-alsa/) full alsa control for waybar [bash]  
+* [waybar-privacy-dots](https://github.com/alibaghernejad/waybar-privacy-dots) (A privacy-first module for your status bar.)

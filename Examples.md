@@ -63,6 +63,27 @@ https://github.com/sejjy/mechabar
 
 ---
 
+## 🎨 Beautiful Waybar Theme
+*Modern, minimalist status bar for Hyprland*
+
+#### 📊 Waybar Status Bar
+![Waybar Preview](https://github.com/Zilero232/arch-install-kit/blob/master/assets/screenshots/waybar_preview.png)
+
+---
+
+#### 🖥️ Full Desktop View
+![Hyprland Desktop](https://github.com/Zilero232/arch-install-kit/blob/master/assets/screenshots/hyrpland_preview.png)
+
+✨ **Features:**
+- 🌙 Clean dark aesthetic with Catppuccin colors
+- 📊 Real-time system monitoring
+- 🎵 Media controls integration
+- ⚡ Lightweight and responsive
+
+[📁 Configuration & Dotfiles](https://github.com/Zilero232/arch-install-kit)
+
+---
+
 ## A simple WaybarTheme
 ![preview](https://github.com/soaddevgit/WaybarTheme/blob/main/preview.png)
 

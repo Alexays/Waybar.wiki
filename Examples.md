@@ -113,10 +113,6 @@ Bottom Bar
 ![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)
 [config](https://github.com/cowboycodr/dotfiles/tree/master/.config/waybar)
 
-## Mubin's Gruvboxed Configuration:
-![gruvbox colored](https://raw.githubusercontent.com/mubin6th/MinimalSway/refs/heads/master/readme_res/waybar_screenshot.png)
-[config](https://github.com/mubin6th/MinimalSway/tree/master/waybar)
-
 ## Whiteshadow's Configuration:
 ![2025-01-04-145834_hyprshot](https://github.com/user-attachments/assets/7268adfe-a9c2-4a31-aa64-ae5d5d3891f5)
 ![2025-01-04-145822_hyprshot](https://github.com/user-attachments/assets/6bd7f98e-1d4a-4c82-92ba-c74a63bbb908)

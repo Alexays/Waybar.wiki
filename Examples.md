@@ -68,7 +68,10 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
    <blockquote>Variants also come in 4 themes.</blockquote>
 
    <p>More variants soon!</p></div>
-</details></div>
+</details>
+
+<a href="https://github.com/sejjy/mechabar">https://github.com/sejjy/mechabar</a> 
+</div>
 
 ---
 

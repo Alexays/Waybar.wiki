@@ -94,6 +94,25 @@ n.b.: This currently doesn't work if `all-outputs` is true.
 
 - See the [full documentation here](https://github.com/Alexays/Waybar/wiki/Module:-Hyprland#workspaces).
 
+## Example for Labwc:
+```jsonc
+"ext/workspaces": {
+  "format": "{icon}",
+  "on-click": "activate",
+  "format-icons": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "urgent": "",
+    "active": "",
+    "default": ""
+  },
+  "sort-by-number": true
+}
+```
+
 # Style
 
 Note: Sway uses a different set of classes. Please see the [Sway](./Module:-Sway) module page.

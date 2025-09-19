@@ -97,20 +97,10 @@ n.b.: This currently doesn't work if `all-outputs` is true.
 ## Example for Labwc:
 ```jsonc
 "ext/workspaces": {
-  "format": "{icon}",
-  "on-click": "activate",
-  "format-icons": {
-    "1": "",
-    "2": "",
-    "3": "",
-    "4": "",
-    "5": "",
-    "urgent": "",
-    "active": "",
-    "default": ""
-  },
-  "sort-by-number": true
-}
+    "format": "{name}",
+    "sort-by-number": true,
+    "on-click": "activate",
+},
 ```
 
 # Style

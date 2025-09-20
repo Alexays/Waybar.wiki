@@ -2,7 +2,7 @@ The `workspaces` module displays the current active workspaces in your Wayland c
 
 Note: To use this module, your compositor has to implement the `ext-workspace-v1` Wayland protocol.
 
-Waybar needs to be built with `-Dexperimental=true` for `wlr/workspaces` to be available (see [#1766](https://github.com/Alexays/Waybar/issues/1766)).
+Waybar needs to be built with `-Dexperimental=true` for `ext/workspaces` to be available (see [#1766](https://github.com/Alexays/Waybar/issues/1766)).
 
 # Config
 | option | typeof | default | description |
@@ -14,7 +14,7 @@ Waybar needs to be built with `-Dexperimental=true` for `wlr/workspaces` to be a
 | `sort-by-number` | bool | `false` | 	If set to true, workspace names will be sorted numerically. Takes presedence over any other sort-by option. |
 | `all-outputs`         | bool  | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown. |
 | `active-only`         | bool  | `false` | If set to true only active or urgent workspaces will be shown. |
-| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true. |
+| `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true or on `ext/workspaces` |
 
 ## Format replacements:
 | string | replacement |

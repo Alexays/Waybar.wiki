@@ -461,8 +461,8 @@ Bottom Bar
 - Border blinks repeatedly red when battery is low and blinks red once when discharging. 
 - And blinks twice cyan when full and once when charging. 
 
-[config.jsonc](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha-Power/waybar.jsonc)
-/ [style.css](https://github.com/Jan-Aarela/.dotfiles/blob/main/hypr/themes/Mocha-Power/waybar.css)
+[config.jsonc](https://github.com/Jan-Aarela/dotfiles/blob/main/hypr/themes/Mocha-Power/waybar.jsonc)
+/ [style.css](https://github.com/Jan-Aarela/dotfiles/blob/main/hypr/themes/Mocha-Power/waybar.css)
 
 ## TollerNamen's Configuration
 ![image](https://github.com/user-attachments/assets/99c2a729-042a-4e55-99b7-d9472c2e7c4d)

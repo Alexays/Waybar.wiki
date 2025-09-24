@@ -156,7 +156,7 @@ if __name__ == "__main__":
 ```
 `~/.config/waybar/scripts/dunst.sh`
 ```bash
-#!/bin/bash
+#!/usr/bin/env bash
 
 COUNT=$(dunstctl count waiting)
 ENABLED=

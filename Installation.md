@@ -8,7 +8,7 @@ Which Distro are you using?
 - [Gentoo](#gentoo)
 - [openSUSE](#opensuse)
 - [NixOS](#nixos)
-- [Ubuntu](#ubuntu)
+- [Ubuntu and Debian](#ubuntu-and-debian)
 - [Void](#void)
 - [Other](#other)
 

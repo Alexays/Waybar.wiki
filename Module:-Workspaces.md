@@ -15,6 +15,7 @@ Waybar needs to be built with `-Dexperimental=true` for `ext/workspaces` to be a
 | `all-outputs`         | bool  | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown. |
 | `active-only`         | bool  | `false` | If set to true only active or urgent workspaces will be shown. |
 | `persistent-workspaces` | json (see below) | empty | Lists workspaces that should always be shown, even when non existant. Doesn't work when *all-outputs* is true or on `ext/workspaces` |
+| `on-click`         | Actions (see below)  |  | Can be used to activate or close workspaces when clicked on |
 
 ## Format replacements:
 | string | replacement |

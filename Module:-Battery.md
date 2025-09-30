@@ -15,11 +15,11 @@ Addressed by `battery`
 | `format`         | string  | `{capacity}%` | The format, how the information should be displayed. |
 | `format-time`         | string  | `{H} h {M} min` | The format of the estimate of time until full or empty. Use `{m}` for zero-padded minutes. |
 | `format-icons`   | array/object   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
-| `max-length`     | integer |               | The maximum length in character the module should display. |
+| `max-length`     | integer |               | The maximum length (in characters) the module should display. |
 | `rotate`		   | integer | 				| Positive value to rotate the text label. |
-| `on-click`       | string  |               | Command to execute when clicked on the module. |
-| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
-| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
+| `on-click`       | string  |               | Command to execute when clicking the module. |
+| `on-click-middle` | string  |              | Command to execute when you middle click on the module using the mousewheel. |
+| `on-click-right` | string  |               | Command to execute when you right click on the module. |
 | `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |

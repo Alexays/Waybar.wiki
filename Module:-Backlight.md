@@ -6,14 +6,14 @@ Addressed by `backlight`
 
 | option                       | typeof  | default      | description |
 | ---------------------------- | ------- | ------------ | ----------- |
-| `interval`                   | integer | 2            | The interval in which the information gets polled. |
+| `interval`                   | integer | 2            | The polling interval (in seconds) for the backlight level. |
 | `format`                     | string  | `{percent}%` | The format, how information should be displayed. On `{}` data gets inserted. |
 | `format-icons`   | array |              | Based on the current screen brightness, the corresponding icon gets selected.<br>The order is *low* to *high*.<br> |
 | `max-length`                 | integer |              | The maximum length in characters the module should display. |
 | `rotate`	               | integer | 		| Positive value to rotate the text label. |
 | `states`                     | array   |              | A number of backlight states which get activated on certain brightness levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
-| `on-click`                   | string  |              | Command to execute when clicked on the module. |
-| `on-click-middle`            | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
+| `on-click`                   | string  |              | Command to execute when clicking on the module. |
+| `on-click-middle`            | string  |              | Command to execute when you middle click on the module using the mousewheel. |
 | `on-click-right`             | string  |              | Command to execute when you right click on the module. |
 | `on-scroll-up`               | string  |              | Command to execute when scrolling up on the module. This replaces the default behaviour of brightness control. |
 | `on-scroll-down`             | string  |              | Command to execute when scrolling down on the module. This replaces the default behaviour of brightness control. |
@@ -28,7 +28,7 @@ Addressed by `backlight`
 
 | string       | replacement |
 | ------------ | ----------- |
-| `{percent}` | Screen brightness in percentage |
+| `{percent}` | Screen brightness as a percentage |
 | `{icon}`     | Icon, as defined in `format-icons`. |
 
 #### Example:

@@ -6,8 +6,8 @@ The brightness can be controlled by dragging the slider across the bar, or click
 
 | option | typeof | default | description |
 | --- | --- | --- | --- |
-| `min` | int | 0 | The minimum volume value the slider should display and set. |
-| `max` | int | 100 | The maximum volume value the slider should display and set. |
+| `min` | int | 0 | The minimum value the slider should display and set. |
+| `max` | int | 100 | The maximum value the slider should display and set. |
 | `orientation` | string | `horizontal` | The orientation of the slider. Can be either `horizontal` or `vertical`. |
 | `device` | string | | The name of the preferred device to control. If left empty, a device will be chosen automatically. |
 

@@ -455,7 +455,7 @@ Bottom Bar
 [config](https://gitlab.com/notscripter/dotfiles/-/tree/main/waybar?ref_type=heads)
 
 ## // Mocha-Power
-![](https://raw.githubusercontent.com/Jan-Aarela/.dotfiles/refs/heads/main/images/2025-09-18-232113_region.png)
+![](https://raw.githubusercontent.com/Jan-Aarela/dotfiles/refs/heads/main/images/waybar.png)
 
 - Catppuccin mocha colors.
 - Border blinks repeatedly red when battery is low and blinks red once when discharging. 

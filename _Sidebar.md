@@ -16,6 +16,7 @@
     - [Custom](./Module:-Custom)
         - [Examples](./Module:-Custom:-Examples)
         - [Third-party](./Module:-Custom:-Third-party)
+        - [Menu Popup Config](./Module:-Custom:-Menu)
     - [DWL](./Module:-Dwl)
     - [Disk](./Module:-Disk)
     - [Gamemode](./Module:-Gamemode)

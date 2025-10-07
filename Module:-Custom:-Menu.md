@@ -28,15 +28,15 @@ Module config:
 ```jsonc
 "custom/power": {
     "format" : "⏻ ",
-            "tooltip": false,
-            "menu": "on-click",
-            "menu-file": "~/.config/waybar/power_menu.xml",
-            "menu-actions": {
-                "shutdown": "shutdown",
-                "reboot": "reboot",
-                "suspend": "systemctl suspend",
-                "hibernate": "systemctl hibernate",
-            },
+        "tooltip": false,
+        "menu": "on-click",
+        "menu-file": "~/.config/waybar/power_menu.xml",
+        "menu-actions": {
+            "shutdown": "shutdown",
+            "reboot": "reboot",
+            "suspend": "systemctl suspend",
+            "hibernate": "systemctl hibernate",
+        },
 },
 ```
 
@@ -46,29 +46,29 @@ Module config:
 <?xml version="1.0" encoding="UTF-8"?>
 <interface>
     <object class="GtkMenu" id="menu">
-    <child>
+        <child>
             <object class="GtkMenuItem" id="suspend">
                 <property name="label">Suspend</property>
-        </object>
-    </child>
-    <child>
-        <object class="GtkMenuItem" id="hibernat">
+            </object>
+        </child>
+        <child>
+            <object class="GtkMenuItem" id="hibernat">
                 <property name="label">Hibernate</property>
-        </object>
-    </child>
-    <child>
-        <object class="GtkMenuItem" id="shutdown">
+            </object>
+        </child>
+        <child>
+            <object class="GtkMenuItem" id="shutdown">
                 <property name="label">Shutdown</property>
-        </object>
-    </child>
-    <child>
-        <object class="GtkSeparatorMenuItem" id="delimiter1"/>
-    </child>
-    <child>
+            </object>
+        </child>
+        <child>
+            <object class="GtkSeparatorMenuItem" id="delimiter1" />
+        </child>
+        <child>
             <object class="GtkMenuItem" id="reboot">
                 <property name="label">Reboot</property>
             </object>
-    </child>
+        </child>
     </object>
 </interface>
 ``` 

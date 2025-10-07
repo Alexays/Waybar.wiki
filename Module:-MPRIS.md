@@ -23,6 +23,7 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | `dynamic-len` | integer | `-1` | If the total length of `{dynamic}` is greater than this value, start removing segments according to `dynamic-importance-order` to make the string fit within this defined limit.
 | `dynamic-separator` | string | `  -  ` | The separator to use between segments of `dynamic-order`
 | `dynamic-importance-order` | list[string] | `["title", "artist", "album", "position", "length"]` | Choose which format replacements to omit if the string would be longer than `dynamic-len`. Format replacement names that appear first are considered higher priority, any that come towards the end are the most likely to be removed.
+| `rotate` | integer | | Positive value to rotate the text label. |
 
 ### Format replacements
 

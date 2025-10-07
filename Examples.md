@@ -397,12 +397,6 @@ Simple blue waybar
 
 [Config and Style](https://github.com/d00m1k/SimpleBlueColorWaybar)
 
-## vertical bar
-
-| Preview | Description | 
-| --- | ----------- | 
-|![Vert Bar](https://github.com/Alexays/Waybar/assets/97458090/6dcf9126-34b6-43c7-bd02-b113352a8bf2) | **fineman's config** Minimalistic, vertical bar with gruvbox-material color palette. [Link to my dots](https://github.com/finem4n/dotfiles/tree/main/.config/waybar)|
-
 ## niksingh710's vertical bar at Right Side with tooltips
 | Bar | Bar <br> (Hindi) | Update Tool Tip |
 |-----|----------------------------------|-----------------|
@@ -474,3 +468,10 @@ Bottom Bar
 ![image](https://github.com/user-attachments/assets/d4ca2682-98ef-40e0-93f6-c01b7cf1b72b)
 [dotfiles](https://github.com/Senior-Ori/dotfiles/blob/bdf1e48d472ed276965acc6ed1d7a7892bed1eb5/waybar/) / [config.jsonc](https://github.com/Senior-Ori/dotfiles/blob/bdf1e48d472ed276965acc6ed1d7a7892bed1eb5/waybar/config.jsonc) / [style.css](https://github.com/Senior-Ori/dotfiles/blob/bdf1e48d472ed276965acc6ed1d7a7892bed1eb5/waybar/style.css) / [scripts/now-playing.sh](https://github.com/Senior-Ori/dotfiles/blob/bdf1e48d472ed276965acc6ed1d7a7892bed1eb5/waybar/scripts/now-playing.sh)
 (this should be a good starting point for hyprland users).
+
+## Dynamic Wallust powered waybar
+![WAYBAR by saatvik333](https://github.com/user-attachments/assets/ae600850-c057-40d7-9b7e-65f53056745f)
+
+
+[Wallusty Waybar](https://github.com/saatvik333/niri-dotfiles/tree/feat/vertical-waybar/waybar)
+

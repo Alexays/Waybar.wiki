@@ -45,7 +45,7 @@ Additional to workspace name matching, the following `format-icons` can be set.
 ## Persistent workspaces:
 Each entry of `persistent-workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
 ```jsonc
-"wlr/workspaces": {
+"ext/workspaces": {
     "persistent-workspaces": {
         "3": [], // Always show a workspace with name '3', on all outputs if it does not exists
         "4": ["eDP-1"], // Always show a workspace with name '4', on output 'eDP-1' if it does not exists

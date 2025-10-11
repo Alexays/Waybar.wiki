@@ -8,25 +8,25 @@ Addressed by `battery`
 | ---------------- | ------- | ------------- | ----------- |
 | `bat`            | string  |               | The battery to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
 | `adapter`        | string  |               | The adapter to monitor, as in `/sys/class/power_supply/` instead of auto detect. |
-| `design-capacity` | bool    | `false`       | Option to enable the use of the design capacity instead of the actual maximal capacity. Thus, even full, the battery may be at less than 100%. |
-| `full-at`        | integer  |               | Define the max percentage of the battery, useful for an old battery, e.g. 96 |
+| `design-capacity` | bool   | `false`       | Option to enable the use of the design capacity instead of the actual maximal capacity. Thus, even full, the battery may be at less than 100%. |
+| `full-at`        | integer |               | Define the max percentage of the battery, useful for an old battery, e.g. 96 |
 | `interval`       | integer | 60            | The polling interval (in seconds) for the battery status. |
 | `states`         | array   |               | A number of battery states which get activated on certain capacity levels.<br>See [States](https://github.com/Alexays/Waybar/wiki/States) |
 | `format`         | string  | `{capacity}%` | The format, how the information should be displayed. |
-| `format-time`         | string  | `{H} h {M} min` | The format of the estimate of time until full or empty. Use `{m}` for zero-padded minutes. |
-| `format-icons`   | array/object   |               | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
+| `format-time`    | string  | `{H} h {M} min` | The format of the estimate of time until full or empty. Use `{m}` for zero-padded minutes. |
+| `format-icons`   | array/object |          | Based on the current capacity, the corresponding icon gets selected.<br>The order is *low* to *high*.<br>Or by the state if it is an object. |
 | `max-length`     | integer |               | The maximum length (in characters) the module should display. |
-| `rotate`		   | integer | 				| Positive value to rotate the text label. |
+| `rotate`         | integer | 	             | Positive value to rotate the text label. |
 | `on-click`       | string  |               | Command to execute when clicking the module. |
-| `on-click-middle` | string  |              | Command to execute when you middle click on the module using the mousewheel. |
+| `on-click-middle` | string |               | Command to execute when you middle click on the module using the mousewheel. |
 | `on-click-right` | string  |               | Command to execute when you right click on the module. |
 | `on-scroll-up`   | string  |               | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |               | Command to execute when scrolling down on the module. |
-| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
-| `tooltip-format` | string  | `{timeTo}` | The tooltip format. |
-| `weighted-average` | bool | `false` | For devices with multiple batteries, an option to display the percentage as an average weighted by the size of the batteries, rather than a simple average of their percentage levels |
-| `bat-compatibility` | bool | `false` | Option to enable battery compatibility if not detected. |
+| `smooth-scrolling-threshold`| double |     | Threshold to be used when scrolling. |
+| `tooltip`        | bool    | `true`        | Option to enable tooltip on hover. |
+| `tooltip-format` | string  | `{timeTo}`    | The tooltip format. |
+| `weighted-average` | bool  | `false`       | For devices with multiple batteries, an option to display the percentage as an average weighted by the size of the batteries, rather than a simple average of their percentage levels |
+| `bat-compatibility` | bool | `false`       | Option to enable battery compatibility if not detected. |
 
 #### Format replacements:
 

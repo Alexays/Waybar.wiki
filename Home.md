@@ -7,7 +7,7 @@ First of all, **Waybar needs to run under wayland!**
 - [Installation](https://github.com/Alexays/Waybar/wiki/Installation)
 - [FAQ](https://github.com/Alexays/Waybar/wiki/FAQ)
 
-## Seeking for help?
+## Seeking help?
 
 - [Configuration](https://github.com/Alexays/Waybar/wiki/Configuration)
 - [Styling](https://github.com/Alexays/Waybar/wiki/Styling)

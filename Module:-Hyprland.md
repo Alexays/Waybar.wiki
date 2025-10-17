@@ -356,6 +356,7 @@ Addressed by `hyprland/window`
 | option             | typeof  | default | description |
 | ------------------ | ------- | ------- | ----------- |
 | `format`           | string  | `{title}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
+| `max-length`       | integer |         | The maximum length in character the module should display. |
 | `rewrite`          | object  | `{}`    | Rules to rewrite the module format output. The rules are identical to [those for `sway/window`](https://github.com/Alexays/Waybar/wiki/Module:-Sway#rewrite-rules). |
 | `separate-outputs` | bool    | `false`   | Show the active window of the monitor the bar belongs to, instead of the focused window. |
 | `icon`             | bool    | `false`   | Option to disable application icon.|

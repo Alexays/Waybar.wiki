@@ -119,6 +119,18 @@ How to sort workspaces.
 
 #### Persistent workspaces:
 Each entry of `persistent-workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
+
+> [!WARNING]
+> You have to explicitly set `workspace = <num>, monitor:<monitor>, persistent:true` in your Hyprland config in order to actually work<br>
+> Here's an example of how it should set
+> ```py
+> # ... parts of config
+>   workspace = 1, monitor:eDP-1, persistent:true
+>   workspace = 2, monitor:eDP-1, persistent:true
+>   workspace = 3, monitor:eDP-1, persistent:true
+>   workspace = 4, monitor:eDP-1, persistent:true
+> # ... another parts of config
+> ```
 ```jsonc
 "hyprland/workspaces": {
     "persistent-workspaces": {

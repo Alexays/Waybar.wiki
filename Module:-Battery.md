@@ -101,7 +101,7 @@ The tooltip format can be changed similarly to the label format. The best fittin
 - `#battery.<status>`
   - `<status>` is the value of `/sys/class/power_supply/<bat>/status` in lowercase.
 - `#battery.<state>`
-  - `<state>` can be defined in the `config`. For more information see [`states`](#module-battery-config-states)
+  - `<state>` can be defined in the `config`. For more information see [`states`](https://github.com/Alexays/Waybar/wiki/States)
 - `#battery.<status>.<state>`
   - Combination of both `<status>` and `<state>`.
 

@@ -93,7 +93,7 @@ To style a group use group's ID.
 }
 ```
 ```
-#hardware: {
+#hardware {
     background-color: #333333;
 }
 ```

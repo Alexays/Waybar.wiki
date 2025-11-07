@@ -4,73 +4,38 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ---
 
-<div align="center"><h2>🤖 mechabar</h2></div>
+<div align="center">
 
-<table>
-   <tr>
-      <td>
-         <img src="https://github.com/user-attachments/assets/cf0c791a-bc08-4d64-8a05-779df5e22cb8" alt="Social Preview" />
-      </td>
-   </tr>
-</table>
+## 🤖 mechabar
 
-<div align="center"><details>
-   <summary><strong>Themes</strong></summary>
+A mecha-themed, modular Waybar configuration.
 
-   <div align="left"><p>Catppuccin <strong>Mocha</strong> (<i>Default</i>)</p>
-   <table>
-      <tr>
-         <td>
-            <img src="https://github.com/user-attachments/assets/cf0c791a-bc08-4d64-8a05-779df5e22cb8" alt="Catppuccin Mocha" />
-         </td>
-      </tr>
-   </table>
-
-   <p>Catppuccin <strong>Macchiato</strong></p>
-   <table>
-      <tr>
-         <td>
-            <img src="https://github.com/user-attachments/assets/8f997a57-7da4-4a25-b7ae-c3d6b16463bf" alt="Catppuccin Macchiato" />
-         </td>
-      </tr>
-   </table>
-
-   <p>Catppuccin <strong>Frappe</strong></p>
-   <table>
-      <tr>
-         <td>
-            <img src="https://github.com/user-attachments/assets/b650266f-2f8c-44a1-b9a5-b2c6e98ad62a" alt="Catppuccin Frappe" />
-         </td>
-      </tr>
-   </table>
-
-   <p>Catppuccin <strong>Latte</strong></p>
-   <table>
-      <tr>
-         <td>
-            <img src="https://github.com/user-attachments/assets/2adffe36-d996-4ffe-95f0-d6313d4da556" alt="Catppuccin Latte" />
-         </td>
-      </tr>
-   </table></div>
-</details>
+| ![Mechabar](https://github.com/user-attachments/assets/b8787a7c-cb2b-4220-9249-1ee70f243955) |
+| -------------------------------------------------------------------------------------------- |
 
 <details>
-   <summary><strong>Variants</strong></summary>
+<summary><b>Themes</b></summary>
+<br>
 
-   <div align="left"><p><strong>pacman</strong> (<i>Pac-Man</i>)</p>
-   <table>
-      <tr>
-         <td>
-            <img src="https://github.com/user-attachments/assets/0eecfecc-9af0-4281-9b05-cf175bfca238" alt="Pac-Man Variant" />
-         </td>
-      </tr>
-   </table>
-   <blockquote>Variants also come in 4 themes.</blockquote>
+**Catppuccin:**
 
-   <p>More variants soon!</p></div>
+|                                          Mocha _(default)_                                           |
+| :--------------------------------------------------------------------------------------------------: |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/b8787a7c-cb2b-4220-9249-1ee70f243955) |
+
+|                                                Macchiato                                                 |
+| :------------------------------------------------------------------------------------------------------: |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/7d26d6b5-35a0-425a-9ac3-c99ed96e57e6) |
+
+|                                                Frappe                                                 |
+| :---------------------------------------------------------------------------------------------------: |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/90a74baf-6f00-45dd-a001-50c4695d16bf) |
+
+|                                                Latte                                                 |
+| :--------------------------------------------------------------------------------------------------: |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/2ec5452f-8804-45cf-8d70-b5e36f0253ec) |
+
 </details>
-
-<a href="https://github.com/sejjy/mechabar">https://github.com/sejjy/mechabar</a> 
 </div>
 
 ---

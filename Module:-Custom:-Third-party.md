@@ -41,3 +41,4 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-alsa](https://github.com/zen2/waybar-alsa/) full alsa control for waybar [bash]  
 * [waybar-privacy-dots](https://github.com/alibaghernejad/waybar-privacy-dots) (A privacy-first module for your status bar.)
 * [gdanko](https://github.com/gdanko)'s [Waybar module collection](https://github.com/gdanko/waybar)
+* [waybar-weather](https://github.com/wneessen/waybar-weather) - Open-Meteo module that automatically retrieves your geo location using geoclue (single binary written in Go)

@@ -4,6 +4,24 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ---
 
+## Sunny's simple waybar
+
+Normal view:
+![preview](https://github.com/user-attachments/assets/042370a4-291c-4184-8f34-8470dee165b0)
+
+Expanded view:
+![preview](https://github.com/user-attachments/assets/b2b5f4ea-0918-4896-aa5d-af3ee3b9bb9d)
+
+System info on hovering on module:
+![preview](https://github.com/user-attachments/assets/57d39e3c-7dc3-4599-8771-b81d580c8f25)
+
+Desktop:
+![preview](https://github.com/user-attachments/assets/7d722a94-8797-4c57-a279-4850181ddb13)
+
+[configuration and style here](https://git.gay/sunworms/nixos-files/src/branch/main/users/sunny/desktop/waybar)
+
+---
+
 <div align="center">
 
 ## 🤖 mechabar

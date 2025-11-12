@@ -122,6 +122,11 @@ Addressed by `clock: calendar: format`
 
 - `#clock`
 
+
+#### Displaying seconds causes other modules to shift/be nudged side to side
+
+This is a common issue with proportional fonts; the width of numeric glyphs varies wildly. If your font supports it, you may add `font-feature-settings: "tnum";` to your `#clock` style, or wherever you set font styling for the whole bar. A supported font will then use fixed-width numbers.
+
 ### Troubleshooting
 
 If clock module is disabled at startup with `locale::facet::_S_create_c_locale name not valid` error message try one of the followings:

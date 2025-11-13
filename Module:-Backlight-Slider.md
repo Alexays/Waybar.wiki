@@ -59,11 +59,11 @@ The slider is a component with multiple CSS Nodes, of which the following are ex
     min-height: 10px;
     min-width: 80px;
     border-radius: 5px;
-    background-color: black;
+    background: black;
 }
 #backlight-slider highlight {
     min-width: 10px;
     border-radius: 5px;
-    background-color: red;
+    background: red;
 }
 ```

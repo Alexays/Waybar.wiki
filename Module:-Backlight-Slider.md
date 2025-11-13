@@ -54,6 +54,7 @@ The slider is a component with multiple CSS Nodes, of which the following are ex
     background-image: none;
     border: none;
     box-shadow: none;
+    background: none;
 }
 #backlight-slider trough {
     min-height: 10px;

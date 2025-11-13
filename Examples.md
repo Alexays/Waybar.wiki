@@ -459,7 +459,8 @@ Bottom Bar
 [Wallusty Waybar](https://github.com/saatvik333/niri-dotfiles/tree/feat/vertical-waybar/waybar)
 
 ## Harsh's waybar and wofi config with countdown and todo-lists (a good starting point for ricing)
-* [config files] (https://github.com/Harsh-bin/waybar-config)
+
+* [config and styles here](https://github.com/Harsh-bin/waybar-config)
 <img width="222" height="229" alt="todo-2" src="https://github.com/user-attachments/assets/a84eb7b2-d276-4d02-ad8c-920eb70000a5" />
 <img width="437" height="229" alt="countdown-2" src="https://github.com/user-attachments/assets/437f9d56-3b55-451c-a47d-666985348845" />
 
@@ -467,20 +468,14 @@ Bottom Bar
 
 https://github.com/user-attachments/assets/a5669307-f10f-4f5d-b627-59969db78f1a
 
-**All styles with matching wofi theme**
+**some styles with matching wofi theme**
 
-
-
-<img width="1366" height="768" alt="style_1" src="https://github.com/user-attachments/assets/5551e64c-501f-4939-b6e7-df1a53f8fd9e" />
-<img width="1366" height="768" alt="style_2" src="https://github.com/user-attachments/assets/bce3d625-7043-4e5f-b4ee-38fa2b6f1625" />
 <img width="1366" height="768" alt="style_3" src="https://github.com/user-attachments/assets/dd6c80e7-148b-4f2a-a8a7-00aa2ba4014e" />
-<img width="1366" height="768" alt="style_4" src="https://github.com/user-attachments/assets/7dfc039c-a33b-4245-8ab8-6ba86dc6f786" />
-<img width="1366" height="768" alt="style_5" src="https://github.com/user-attachments/assets/c1dd2176-367d-49ce-a0ac-0afe3ff02675" />
-<img width="1366" height="768" alt="style_6" src="https://github.com/user-attachments/assets/6f6738ce-8afa-4842-99b5-59ce152eaaac" />
 <img width="1366" height="768" alt="style_7" src="https://github.com/user-attachments/assets/af6f9d43-011e-48a3-b504-dfbf5b07ba59" />
 <img width="1366" height="768" alt="style_8" src="https://github.com/user-attachments/assets/8e34cf5f-bebd-4b7b-b619-1a60e9c418e4" />
 <img width="1366" height="768" alt="style_9" src="https://github.com/user-attachments/assets/baa695bc-0e4f-4031-99a9-b3fa44381cc9" />
 <img width="1366" height="768" alt="style_10" src="https://github.com/user-attachments/assets/438c24bb-019e-41b1-8a79-eb1238c8cc1a" />
 <img width="1366" height="768" alt="style_11" src="https://github.com/user-attachments/assets/bb734167-c711-4c94-a7eb-a7f62649f275" />
 
+[config and styles here](https://github.com/Harsh-bin/waybar-config)
 

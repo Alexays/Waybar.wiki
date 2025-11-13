@@ -479,3 +479,14 @@ https://github.com/user-attachments/assets/a5669307-f10f-4f5d-b627-59969db78f1a
 
 [config and styles here](https://github.com/Harsh-bin/waybar-config)
 
+## Sudhir's minimal Gruvbox Waybar (Vertical for Niri)
+
+<img height="700" src="https://github.com/user-attachments/assets/b91c3b75-7eef-4388-9f40-09dc948fd38f">
+
+<img width="1366" height="40" alt="Screenshot from 2025-11-13 18-55-53" src="https://github.com/user-attachments/assets/8bb61a91-03d0-41e1-aa01-226270d6dfb5" />
+
+Both versions can be found in the dotfiles - <br/>
+[Horizontal](https://github.com/Sudhboi/niri-rice-dotfiles/tree/main/.config/waybar_old_2)<br/>
+[Vertical](https://github.com/Sudhboi/niri-rice-dotfiles/tree/main/.config/waybar)<br/>
+Colour Themes can be changed super easily in the vertical waybar.
+

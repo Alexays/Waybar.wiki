@@ -42,3 +42,5 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-privacy-dots](https://github.com/alibaghernejad/waybar-privacy-dots) (A privacy-first module for your status bar.)
 * [gdanko](https://github.com/gdanko)'s [Waybar module collection](https://github.com/gdanko/waybar)
 * [waybar-weather](https://github.com/wneessen/waybar-weather) - Open-Meteo module that automatically retrieves your geo location using geoclue (single binary written in Go)
+* [waybar-upower](https://github.com/stefano-m/lua-waybar-upower) (Battery monitor without polling using UPower, DBus and Lua)
+* [waybar-connman](https://github.com/stefano-m/lua-waybar-connman) (Network monitor without polling using Connman, DBus and Lua)

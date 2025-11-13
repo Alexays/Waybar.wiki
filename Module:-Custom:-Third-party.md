@@ -44,3 +44,7 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-weather](https://github.com/wneessen/waybar-weather) - Open-Meteo module that automatically retrieves your geo location using geoclue (single binary written in Go)
 * [waybar-upower](https://github.com/stefano-m/lua-waybar-upower) (Battery monitor without polling using UPower, DBus and Lua)
 * [waybar-connman](https://github.com/stefano-m/lua-waybar-connman) (Network monitor without polling using Connman, DBus and Lua)
+* [waybar-todo-lists](https://github.com/Harsh-bin/waybar-todo-lists) (Bash script, customizable todo list manager with tooltip, click action etc..)
+* [waybar-countdown](https://github.com/Harsh-bin/waybar-countdown) (Bash script that provides countdowns (for days)`set your target dates`. scroll action to show different target date on bar.)
+<img width="222" height="229" alt="todo-2" src="https://github.com/user-attachments/assets/af3e3533-cf40-4ad2-8ebe-a34f6c586ca2" />
+<img width="437" height="229" alt="countdown-2" src="https://github.com/user-attachments/assets/6d149023-ac57-4735-b626-58796e73c2e2" />

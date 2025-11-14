@@ -470,12 +470,12 @@ https://github.com/user-attachments/assets/a5669307-f10f-4f5d-b627-59969db78f1a
 
 **some styles with matching wofi theme**
 
-<img width="1366" height="768" alt="style_3" src="https://github.com/user-attachments/assets/dd6c80e7-148b-4f2a-a8a7-00aa2ba4014e" />
-<img width="1366" height="768" alt="style_7" src="https://github.com/user-attachments/assets/af6f9d43-011e-48a3-b504-dfbf5b07ba59" />
-<img width="1366" height="768" alt="style_8" src="https://github.com/user-attachments/assets/8e34cf5f-bebd-4b7b-b619-1a60e9c418e4" />
-<img width="1366" height="768" alt="style_9" src="https://github.com/user-attachments/assets/baa695bc-0e4f-4031-99a9-b3fa44381cc9" />
-<img width="1366" height="768" alt="style_10" src="https://github.com/user-attachments/assets/438c24bb-019e-41b1-8a79-eb1238c8cc1a" />
-<img width="1366" height="768" alt="style_11" src="https://github.com/user-attachments/assets/bb734167-c711-4c94-a7eb-a7f62649f275" />
+![preview](https://github.com/user-attachments/assets/dd6c80e7-148b-4f2a-a8a7-00aa2ba4014e)
+![preview](https://github.com/user-attachments/assets/af6f9d43-011e-48a3-b504-dfbf5b07ba59)
+![preview](https://github.com/user-attachments/assets/8e34cf5f-bebd-4b7b-b619-1a60e9c418e4)
+![preview](https://github.com/user-attachments/assets/baa695bc-0e4f-4031-99a9-b3fa44381cc9)
+![preview](https://github.com/user-attachments/assets/438c24bb-019e-41b1-8a79-eb1238c8cc1a)
+![preview](https://github.com/user-attachments/assets/bb734167-c711-4c94-a7eb-a7f62649f275)
 
 [config and styles here](https://github.com/Harsh-bin/waybar-config)
 

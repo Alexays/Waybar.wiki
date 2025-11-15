@@ -48,3 +48,6 @@ This page contains a list, in chronological order, of third-party custom modules
 * [waybar-countdown](https://github.com/Harsh-bin/waybar-countdown) (Bash script that provides countdowns (for days)`set your target dates`. scroll action to show different target date on bar.)
 <img width="222" height="229" alt="todo-2" src="https://github.com/user-attachments/assets/af3e3533-cf40-4ad2-8ebe-a34f6c586ca2" />
 <img width="437" height="229" alt="countdown-2" src="https://github.com/user-attachments/assets/6d149023-ac57-4735-b626-58796e73c2e2" />
+
+* [waybar-claude-code](https://github.com/hxreborn/waybar-claude-code) (Claude Code usage stats: requests, tokens, cost, using `ccusage`. Written in Go)
+

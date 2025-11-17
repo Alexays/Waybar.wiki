@@ -49,6 +49,7 @@ Addressed by `temperature`
 ### Style
 
 - `#temperature`
+- `temperature.warning`
 - `#temperature.critical`
 
 ### Debugging

@@ -23,7 +23,7 @@ Addressed by `cpu`
 
 | string             | replacement |
 | ------------------ | ----------- |
-| `{load}`         | Current cpu load. |
+| `{load}`         | The 1 minute cpu load average. |
 | `{usage}`         | Current cpu usage (% view). |
 | `{usageN}`         | _Nth_ cpu core usage (% view). |
 | `{icon}`         | Current cpu usage (icon view). |

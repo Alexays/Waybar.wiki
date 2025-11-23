@@ -63,7 +63,7 @@ A mecha-themed, modular Waybar configuration.
 </br>
 ![preview](https://github.com/user-attachments/assets/45a9ee41-d69d-49b3-b9d5-c7a8295938ee)
 </br>
-![🖹 Configuration 🖹](https://github.com/MBestKing/dotfiles.git)
+[🖹 Configuration 🖹](https://github.com/MBestKing/dotfiles.git)
 
 ---
 

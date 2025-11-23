@@ -58,6 +58,15 @@ A mecha-themed, modular Waybar configuration.
 
 ---
 
+## 🔷 Cool Blue Waybar by MBestKing 🔷
+![preview](https://github.com/user-attachments/assets/224f63f9-8db4-44a5-9bd1-4fb0b481fc4f)
+</br>
+![preview](https://github.com/user-attachments/assets/45a9ee41-d69d-49b3-b9d5-c7a8295938ee)
+</br>
+![🖹 Configuration 🖹](https://github.com/MBestKing/dotfiles.git)
+
+---
+
 ## 🎨 Beautiful Waybar Theme
 *Modern, minimalist status bar for Hyprland*
 

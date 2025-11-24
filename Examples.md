@@ -28,32 +28,34 @@ Desktop:
 
 A mecha-themed, modular Waybar configuration.
 
-| ![Mechabar](https://github.com/user-attachments/assets/b8787a7c-cb2b-4220-9249-1ee70f243955) |
-| -------------------------------------------------------------------------------------------- |
+| ![Mechabar](https://github.com/user-attachments/assets/fcfa79b9-4302-4dfc-bee8-d5d529a2fa64) |
+| :------------------------------------------------------------------------------------------: |
 
 <details>
 <summary><b>Themes</b></summary>
-<br>
 
-**Catppuccin:**
+<ins><b>Catppuccin:</b></ins>
 
-|                                          Mocha _(default)_                                           |
+|                                           Mocha (default)                                            |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/b8787a7c-cb2b-4220-9249-1ee70f243955) |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/fcfa79b9-4302-4dfc-bee8-d5d529a2fa64) |
 
 |                                                Macchiato                                                 |
 | :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/7d26d6b5-35a0-425a-9ac3-c99ed96e57e6) |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/ba571bba-38ba-4224-a594-1226627ad9ea) |
 
 |                                                Frappe                                                 |
 | :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/90a74baf-6f00-45dd-a001-50c4695d16bf) |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/5f9d32a8-c78c-4ab3-bf37-f23eed804b4c) |
 
 |                                                Latte                                                 |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/2ec5452f-8804-45cf-8d70-b5e36f0253ec) |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/0c4f1a18-2726-4b13-854d-63e22ae4e4b2) |
 
 </details>
+
+https://github.com/sejjy/mechabar
+
 </div>
 
 ---

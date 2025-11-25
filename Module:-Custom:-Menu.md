@@ -18,8 +18,7 @@ A module that implements a `menu` needs 3 properties defined in its config :
 The   menu-file   is  an  `.xml`  file  representing  a  GtkBuilder.  Documentation  for  it  can  be  found  here  :
 https://docs.gtk.org/gtk4/class.Builder.html
 
-Here, it needs to have an element of type GtkMenu with id "menu". Eeach actions in menu-actions are  linked  to  ele‐
-ments in the menu-file file by the id of the elements.
+Here, it needs to have an element of type GtkMenu with id "menu". Each actions in menu-actions are  linked  to  elements in the menu-file file by the id of the elements.
 
 #### Example:
 

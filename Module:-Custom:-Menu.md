@@ -51,7 +51,7 @@ Module config:
             </object>
         </child>
         <child>
-            <object class="GtkMenuItem" id="hibernat">
+            <object class="GtkMenuItem" id="hibernate">
                 <property name="label">Hibernate</property>
             </object>
         </child>

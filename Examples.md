@@ -110,10 +110,10 @@ Bottom Bar
 **Waybar macOS Sequoia** brings macOS 15's sleek design to Linux, featuring dynamic light/dark themes, Mission Control-inspired workspaces, and Sonoma-style system indicators. Optimized for Wayland compositors (Hyprland/Sway), it blends Apple's aesthetics with Waybar's flexibility for macOS enthusiasts on Linux.  
 [Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
 
-## woioeow's Configuration:
-![preview](https://github.com/woioeow/hyprland-dotfiles/blob/main/assets/style1_4.png)
-![preview1](https://github.com/woioeow/hyprland-dotfiles/blob/main/assets/style2_2.png)
-[Config and Style](https://github.com/woioeow/hyprland-dotfiles/tree/main)
+## newempeor221's Configuration:
+![preview](https://github.com/newempeor221/hyprland-dotfiles/blob/main/assets/style1_4.png)
+![preview1](https://github.com/newempeor221/hyprland-dotfiles/blob/main/assets/style2_2.png)
+[Config and Style](https://github.com/newempeor221/hyprland-dotfiles/tree/main)
 
 ## Kian's minimalistic configuration:
 ![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)

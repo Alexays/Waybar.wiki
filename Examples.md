@@ -111,9 +111,10 @@ Bottom Bar
 [Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
 
 ## newempeor221's Configuration:
-![preview](https://github.com/newempeor221/hyprland-dotfiles/blob/main/assets/style1_4.png)
-![preview1](https://github.com/newempeor221/hyprland-dotfiles/blob/main/assets/style2_2.png)
-[Config and Style](https://github.com/newempeor221/hyprland-dotfiles/tree/main)
+![preview](https://github.com/newemperor221/hyprland-dotfiles/blob/main/assets/style1_4.png)
+![preview1](https://github.com/newemperor221/hyprland-dotfiles/blob/main/assets/style2_2.png)
+[Config and Style](https://github.com/newemperor221/hyprland-dotfiles)
+
 
 ## Kian's minimalistic configuration:
 ![2025-05-14-104724_hyprshot](https://github.com/user-attachments/assets/7c21167a-c2e9-4fb8-8aa7-8ad2c9ba2a1b)

@@ -41,6 +41,8 @@ All valid options for the modules are listed on the [modules page](https://githu
 | `id`      | string|  | `bar_id` for the Sway IPC. Use this if you need to override the value passed with the `-b bar_id` commandline argument for the specific bar instance. |
 | `include` | array |  | Paths to additional configuration files.<br/>Each file can contain a single object with any of the bar configuration options. In case of duplicate options, the first defined value takes precedence, i.e. including file -> first included file -> etc. Nested includes are permitted, but make sure to avoid circular imports.<br/>For a multi-bar config, the `include` directive affects only current bar configuration object. |
 | `reload_style_on_change` | bool | `false` | Option to enable reloading the css style if a modification is detected on the style sheet file or any imported css files. |
+| `on-sigusr1` | string | `toggle` | Action that is performed when receiving SIGUSR1 kill signal. Possible values: `show`, `hide`, `toggle`, `reload`, `noop`. |
+| `on-sigusr2` | string | `reload` | Action that is performed when receiving SIGUSR2 kill signal. Possible values: `show`, `hide`, `toggle`, `reload`, `noop`.  |
 
 ## Module Config
 It's suggested not to have multiple configurations for the same mouse button.

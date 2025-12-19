@@ -18,3 +18,72 @@ fragment_shader = spectrogram.frag`
 5. Set `continuous_rendering` to 1 to enable smooth rendering; set it to 0 otherwise. It is recommended to keep it set to 1.
 6. `background`, `foreground`, and `gradient_color_N` (where N is a number between 1 and 8) must be defined using hex code
 
+#### Example 1
+1. waybar module config
+```jsonc
+    "cava": {
+        "cava_config": "$XDG_CONFIG_HOME/cava/waybar_cava#1.conf",
+        "input_delay": 2,
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```
+2. cava config for waybar -> 
+[waybar_cava#1.conf.tar.gz](https://github.com/user-attachments/files/24260316/waybar_cava.1.conf.tar.gz)
+
+#### Example 2
+1. waybar module config
+```jsonc
+    "cava": {
+        "cava_config": "$XDG_CONFIG_HOME/cava/waybar_cava#2.conf",
+        "input_delay": 2,
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```
+2. cava config for waybar -> 
+[waybar_cava#2.conf.tar.gz](https://github.com/user-attachments/files/24260344/waybar_cava.2.conf.tar.gz)
+
+#### Example 3
+1. waybar module config
+```jsonc
+    "cava": {
+        "cava_config": "$XDG_CONFIG_HOME/cava/waybar_cava#3.conf",
+        "input_delay": 2,
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```
+2. cava config for waybar -> 
+[waybar_cava#3.conf.tar.gz](https://github.com/user-attachments/files/24260349/waybar_cava.3.conf.tar.gz)
+
+#### Example 4
+1. waybar module config
+```jsonc
+    "cava": {
+        "cava_config": "$XDG_CONFIG_HOME/cava/waybar_cava#4.conf",
+        "input_delay": 2,
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```
+2. cava config for waybar -> 
+[waybar_cava#4.conf.tar.gz](https://github.com/user-attachments/files/24260354/waybar_cava.4.conf.tar.gz)
+
+#### Example 5
+1. waybar module config
+```jsonc
+    "cava": {
+        "cava_config": "$XDG_CONFIG_HOME/cava/waybar_cava#5.conf",
+        "input_delay": 2,
+        "actions": {
+                   "on-click-right": "mode"
+                   }
+    },
+```
+2. cava config for waybar -> 
+[waybar_cava#5.conf.tar.gz](https://github.com/user-attachments/files/24260359/waybar_cava.5.conf.tar.gz)

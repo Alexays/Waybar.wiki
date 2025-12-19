@@ -42,7 +42,7 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `foreground` | string | | GLSL actual. Support hex code colors only. Must be within '' |
 | `gradient` | integer | 0 | GLSL actual. Gradient mode(0/1 - on/off) |
 | `gradient_count` | integer | 0 | GLSL actual. The count of colors for the gradient |
-| `gradient_color_N` | string | | GLSL actual. N - the number of the gradient color. Only hex defined colors are supported |
+| `gradient_color_N` | string | | GLSL actual. N - the number of the gradient color between 1 and 8. Only hex defined colors are supported. Must be within '' |
 | `sdl_width` | integer | | GLSL actual. Manages the width of the waybar cava GLSL frontend module |
 | `sdl_height` | integer | | GLSL actual. Manages the height of the waybar cava GLSL frontend module |
 | `continuous_rendering` | integer | 0 | GLSL actual. Keep rendering even if no audio. Recommended to set to 1 |

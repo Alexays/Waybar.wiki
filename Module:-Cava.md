@@ -38,11 +38,14 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `bar_spacing`    |  integer   |        |  Bars' space between bars in number of characters  |
 | `bar_width`    |  integer   |        |  Bars' width between bars in number of characters |
 | `bar_height`    |  integer   |        |  Useless. bar_height is only used for output in "noritake" format |
+| `background` | string | | GLSL actual. Support hex code colors only. Must be within '' |
+| `foreground` | string | | GLSL actual. Support hex code colors only. Must be within '' |
 | `gradient` | integer | 0 | GLSL actual. Gradient mode(0/1 - on/off) |
 | `gradient_count` | integer | 0 | GLSL actual. The count of colors for the gradient |
 | `gradient_color_N` | string | | GLSL actual. N - the number of the gradient color. Only hex defined colors are supported |
 | `sdl_width` | integer | | GLSL actual. Manages the width of the waybar cava GLSL frontend module |
 | `sdl_height` | integer | | GLSL actual. Manages the height of the waybar cava GLSL frontend module |
+| `continuous_rendering` | integer | 0 | GLSL actual. Keep rendering even if no audio. Recommended to set to 1 |
 
 
 

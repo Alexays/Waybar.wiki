@@ -1,21 +1,24 @@
 The `cava` module for [karlstav/cava](https://github.com/karlstav/cava)
 
+The Waybar Cava module supports two different frontends starting from the 0.15.0 release. Which frontend will be used is managed by the `method` parameter in the Cava configuration file.
+
 ### Config
 
 Addressed by `cava`. Repeats and refers to the original [Cava configuration](https://github.com/karlstav/cava#configuration). For any unclear option please check original cava documentation
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `cava_config`            | string  |               | Path where cava configuration file is placed to |
+| `method` [output]            | string  |               | Manages which frontend Waybar cava module should use. Values: raw, sdl_glsl |
 | `framerate`            | integer  |    30           | Frames per second. Is used as a replacement for `interval` |
 | `autosens`            | integer  |    1           | Will attempt to decrease sensitivity if the bars peak  |
-| `sensitivity`            | integer  |    100           | Manual sensitivity in %. It's recommended to be omitted when `autosens` = 1 |
+| `sensitivity`            | integer  |    100           | Manual sensitivity in %. If autosens is enabled, this will only be the initial value. 200 means double height. Accepts only non-negative values |
 | `bars`            | integer  |    12           | The number of bars |
 | `lower_cutoff_freq`            | long integer  |    50           | Lower cutoff frequencies for lowest bars the bandwidth of the visualizer |
 | `higher_cutoff_freq`            | long integer  |    10000           | Higher cutoff frequencies for highest bars the bandwidth of the visualizer |
 | `sleep_timer`            | integer  |    5           | Seconds with no input before cava main thread goes to sleep mode |
 | `hide_on_silence`  | bool  | false  | Hides the widget if no input is present (after `sleep_timer` elapsed)  |
 | `format_silent`  | string |  | Widget's text after sleep_timer elapsed (`hide_on_silence` has to be false)  |
-| `method`            | string  |    pulse           | Audio capturing method. Possible methods are: pipewire, pulse, alsa, fifo, sndio or shmem |
+| `method` [input]          | string  |    pulse           | Audio capturing method. Possible methods are: pipewire, pulse, alsa, fifo, sndio or shmem |
 | `source`            | string  |    auto           | See cava configuration |
 | `sample_rate`            | long integer  |    44100           | See cava configuration |
 | `sample_bits`            | integer  |    16           | See cava configuration |
@@ -24,14 +27,24 @@ Addressed by `cava`. Repeats and refers to the original [Cava configuration](htt
 | `bar_delimiter`            | integer  |    0           | Each bar is separated by a delimiter. Use decimal value in ascii table(i.e. 59 = ";"). 0 means no delimiter |
 | `monstercat`            | bool  |    false           | Disables or enables the so-called "Monstercat smoothing" with of without "waves" |
 | `waves`            | bool  |    false           | Disables or enables the so-called "Monstercat smoothing" with of without "waves" |
-| `noise_reduction`            | double  |    0.77           | Range between 0 - 1. The raw visualization is very noisy, this factor adjust the integral and gravity filters to keep the signal smooth. 1 - will be very slow and smooth, 0 -  will be fast but noisy |
+| `noise_reduction`            | int  |    77           | The raw visualization is very noisy, this factor adjusts the integral and gravity filters to keep the signal smooth. 100 will be very slow and smooth, 0 will be fast but noisy |
 | `input_delay`            | int  |    2           | Sets the delay before fetching audio source thread start working. On author machine Waybar starts much faster then pipewire audio server, and without a little delay cava module fails due to pipewire is not ready |
 | `ascii_max_range`            | int  |    7           | Impossible to set directly. The value is dictated by the number of icons in the array `format-icons`|
-| `data_format`            | string  |    asci           | Impossible to set. Waybar sets it to = asci for internal needs |
-| `raw_target`            | string  |    /dev/stdout           | Impossible to set. Waybar sets it to = /dev/stdout for internal needs |
+| `data_format`            | string  |    asci           | # Raw data format. Can be 'binary' or 'ascii' |
+| `raw_target`            | string  |    /dev/stdout           | # Raw output target. A fifo will be created if target does not exist |
 | `menu`            |  string  |        |  Action that popups the menu  |
 | `menu-file`       |  string  |        |  Location  of  the  menu descriptor file. There need to be an element of type GtkMenu with id `menu`  |
 | `menu-actions`    |  array   |        |  The actions corresponding to the buttons of the menu  |
+| `bar_spacing`    |  integer   |        |  Bars' space between bars in number of characters  |
+| `bar_width`    |  integer   |        |  Bars' width between bars in number of characters |
+| `bar_height`    |  integer   |        |  Useless. bar_height is only used for output in "noritake" format |
+| `gradient` | integer | 0 | GLSL actual. Gradient mode(0/1 - on/off) |
+| `gradient_count` | integer | 0 | GLSL actual. The count of colors for the gradient |
+| `gradient_color_N` | string | | GLSL actual. N - the number of the gradient color. Only hex defined colors are supported |
+| `sdl_width` | integer | | GLSL actual. Manages the width of the waybar cava GLSL frontend module |
+| `sdl_height` | integer | | GLSL actual. Manages the height of the waybar cava GLSL frontend module |
+
+
 
 ***
 Configuration can be provided as:
@@ -49,6 +62,7 @@ Configuration can be provided as:
 ```
 iniparser
 fftw3
+epoxy(for GLSL frontend)
 ```
 
 ### Solving issues

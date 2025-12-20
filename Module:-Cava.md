@@ -1,10 +1,10 @@
 The `cava` module for [karlstav/cava](https://github.com/karlstav/cava)
 
-The Waybar Cava module supports two different frontends starting from the 0.15.0 release. The frontend that will be used is managed by the `method` parameter in the [output] section of the Cava configuration file.
+The Waybar cava module supports two different frontends starting from the 0.15.0 release. The frontend that will be used is managed by the `method` parameter in the [output] section of the cava configuration file.
 
 ### Config
 
-Addressed by `cava`. Repeats and refers to the original [Cava configuration](https://github.com/karlstav/cava#configuration). For any unclear option please check original cava documentation
+Addressed by `cava`. Repeats and refers to the original [cava configuration](https://github.com/karlstav/cava#configuration). For any unclear option please check original cava documentation
 | option           | typeof  | default       | description |
 | ---------------- | ------- | ------------- | ----------- |
 | `cava_config`            | string  |               | Path where cava configuration file is placed to |

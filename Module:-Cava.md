@@ -27,9 +27,9 @@ Addressed by `cava`. Repeats and refers to the original [cava configuration](htt
 | `bar_delimiter`            | integer  |    0           | Each bar is separated by a delimiter. Use decimal value in ascii table(i.e. 59 = ";"). 0 means no delimiter |
 | `monstercat`            | bool  |    false           | Disables or enables the so-called "Monstercat smoothing" with of without "waves" |
 | `waves`            | bool  |    false           | Disables or enables the so-called "Monstercat smoothing" with of without "waves" |
-| `noise_reduction`            | int  |    77           | The raw visualization is very noisy, this factor adjusts the integral and gravity filters to keep the signal smooth. 100 will be very slow and smooth, 0 will be fast but noisy |
-| `input_delay`            | int  |    2           | Sets the delay before fetching audio source thread start working. On author machine Waybar starts much faster then pipewire audio server, and without a little delay cava module fails due to pipewire is not ready |
-| `ascii_max_range`            | int  |    7           | Impossible to set directly. The value is dictated by the number of icons in the array `format-icons`|
+| `noise_reduction`            | integer |    77           | The raw visualization is very noisy, this factor adjusts the integral and gravity filters to keep the signal smooth. 100 will be very slow and smooth, 0 will be fast but noisy |
+| `input_delay`            | integer |    2           | Sets the delay before fetching audio source thread start working. On author machine Waybar starts much faster then pipewire audio server, and without a little delay cava module fails due to pipewire is not ready |
+| `ascii_max_range`            | integer |    7           | Impossible to set directly. The value is dictated by the number of icons in the array `format-icons`|
 | `data_format`            | string  |    asci           | # Raw data format. Can be 'binary' or 'ascii' |
 | `raw_target`            | string  |    /dev/stdout           | # Raw output target. A fifo will be created if target does not exist |
 | `menu`            |  string  |        |  Action that popups the menu  |

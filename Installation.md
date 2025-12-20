@@ -64,7 +64,7 @@ On openSUSE, Waybar is in the official repositories. Install with `zypper in way
 
 On NixOS, you can try out Waybar with: `nix-shell -p waybar`, then run `waybar` once you are inside the shell.  This will launch a default waybar immediately and imperatively.
 
-You can persistently add it to your configuration with [NixOS](https://search.nixos.org/options?channel=unstable&query=waybar) or [Home-Manager}(https://home-manager-options.extranix.com/?query=waybar) options.
+You can persistently add it to your configuration with [NixOS](https://search.nixos.org/options?channel=unstable&query=waybar) or [Home-Manager](https://home-manager-options.extranix.com/?query=waybar) options.
 
 NOTE: they may sound similar, but are entirely different scopes and those options cannot be mixed together. Use NixOS options only in system configs and Home-Manage ones only in home configs.  You can add your home config to your system config, see Home-Manager documentation for more information on this.
 

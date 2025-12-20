@@ -32,6 +32,8 @@ fragment_shader = spectrogram.frag`
 2. cava config for waybar -> 
 [waybar_cava#1.conf.tar.gz](https://github.com/user-attachments/files/24260316/waybar_cava.1.conf.tar.gz)
 
+https://github.com/user-attachments/assets/52ddd326-e254-4571-b1e9-72b19e57f0c7
+
 #### Example 2
 1. waybar module config
 ```jsonc
@@ -45,6 +47,8 @@ fragment_shader = spectrogram.frag`
 ```
 2. cava config for waybar -> 
 [waybar_cava#2.conf.tar.gz](https://github.com/user-attachments/files/24260344/waybar_cava.2.conf.tar.gz)
+
+https://github.com/user-attachments/assets/ee7a7b7e-2e02-4190-92d8-b9fd72414950
 
 #### Example 3
 1. waybar module config
@@ -60,6 +64,8 @@ fragment_shader = spectrogram.frag`
 2. cava config for waybar -> 
 [waybar_cava#3.conf.tar.gz](https://github.com/user-attachments/files/24260349/waybar_cava.3.conf.tar.gz)
 
+https://github.com/user-attachments/assets/303f5444-e4a0-43ac-83b3-5471b65edf3c
+
 #### Example 4
 1. waybar module config
 ```jsonc
@@ -74,6 +80,8 @@ fragment_shader = spectrogram.frag`
 2. cava config for waybar -> 
 [waybar_cava#4.conf.tar.gz](https://github.com/user-attachments/files/24260354/waybar_cava.4.conf.tar.gz)
 
+https://github.com/user-attachments/assets/9a9d3e3a-ddc6-4f32-b386-736a7e6059b8
+
 #### Example 5
 1. waybar module config
 ```jsonc
@@ -87,3 +95,5 @@ fragment_shader = spectrogram.frag`
 ```
 2. cava config for waybar -> 
 [waybar_cava#5.conf.tar.gz](https://github.com/user-attachments/files/24260359/waybar_cava.5.conf.tar.gz)
+
+https://github.com/user-attachments/assets/ef4fcddc-47a6-4651-87c4-96907eb99f5c

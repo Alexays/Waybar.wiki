@@ -62,46 +62,22 @@ On openSUSE, Waybar is in the official repositories. Install with `zypper in way
 
 ## NixOS
 
-On NixOS, you can try out Waybar with: `nix-shell -p waybar`, then run `waybar` once you are inside the shell.
+On NixOS, you can try out Waybar with: `nix-shell -p waybar`, then run `waybar` once you are inside the shell.  This will launch a default waybar immediately and imperatively.
 
-Alternatively you can install it directly as a flake by adding this to your `flake.nix`:
-``` nix
-{
-    inputs = {
-        nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
-        waybar.url = "github:Alexays/Waybar/master";
-        # Your other inputs here
-    };
-    outputs = {self, ...}@inputs:{
-    nixosConfigurations.YourHostHere = nixpkgs-unstable.lib.nixosSystem {
-        # Your other configs here
-        modules = [
-            # Define custom `waybar_git` package here
-            ({ pkgs, ... }:{
-                nixpkgs.overlays = [
-                    (_: _: { waybar_git = inputs.waybar.packages.${pkgs.stdenv.hostPlatform.system}.waybar; })
-                ];
-            })
-            # Your other modules here
-        ];
-    };};
-}
+You can persistently add it to your configuration with [NixOS](https://search.nixos.org/options?channel=unstable&query=waybar) or [Home-Manager}(https://home-manager-options.extranix.com/?query=waybar) options.
+
+NOTE: they may sound similar, but are entirely different scopes and those options cannot be mixed together. Use NixOS options only in system configs and Home-Manage ones only in home configs.  You can add your home config to your system config, see Home-Manager documentation for more information on this.
+
+In NixOS:
+
+```nix
+  programs.waybar.enable = true;
 ```
+This will install the bar, to which you can configure as you would on any other distribution via classic dotfiles.
 
-You can then reference `pkgs.waybar_git` anywhere else you want to use it instead of `pkgs.waybar`.
 
-For example in home manager:
-``` nix
-home-manager.users.YourUserNameHere = { config, pkgs, ...}: {
-    programs.waybar = {
-        enable = true;
-        package = pkgs.waybar_git;
-    };
-}
-```
+Home-Manager allows for more declarative configuration of waybar itself in your configuration.  Check the options for the most up-to-date information on how to accomplish this.
 
-#### Note:
-You don't have to use the default: `waybar.url = "github:Alexays/Waybar/master"`, you can use your own fork such as `waybar.url = "github:yuannan/Waybar/master"`, if you want to apply your own patches.
 
 ## Ubuntu and Debian
 

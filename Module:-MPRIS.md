@@ -5,7 +5,7 @@ The `mpris` module displays currently playing media via `libplayerctl`.
 | option                        | typeof  | default                        | description |
 | ----------------------------- | ------- | ------------------------------ | ----------- |
 | `player` | string | playerctld | Name of the MPRIS player to attach to. Using the default value always follows the currenly active player. |
-| `ignored-players` | []string | | Ignore updates of the listed players, when using playerctld. |
+| `ignored-players` | array[string] | | Ignore updates of the listed players, when using playerctld. |
 | `interval` | integer | | Refresh MPRIS information on a timer.
 | `format` | string | `{player} ({status}) {dynamic}` | The text format.
 | `format-[status]` | string | | The status-specific text format.

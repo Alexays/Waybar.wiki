@@ -1,4 +1,5 @@
-The cava raw frontend uses ASCII characters to visualize incoming audio data. Each ASCII symbol position is corresponding to the value of the audio power pulse. For example: 
+The cava raw frontend uses ASCII characters to visualize incoming audio data. Each ASCII symbol position corresponds to the value of the audio power pulse.
+Under the hood:
 1. Incoming audio power pulse list is : 12684
 2. See [format-icons](https://github.com/Alexays/Waybar/wiki/Module:-Cava#example).Configured array of ASCII codes is: ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█" ]
 So raw cava frontend will give: ▁▂▆█▄

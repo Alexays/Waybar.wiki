@@ -30,8 +30,8 @@ Addressed by `cava`. Repeats and refers to the original [cava configuration](htt
 | `noise_reduction`            | integer |    77           | The raw visualization is very noisy, this factor adjusts the integral and gravity filters to keep the signal smooth. 100 will be very slow and smooth, 0 will be fast but noisy |
 | `input_delay`            | integer |    2           | Sets the delay before fetching audio source thread start working. On author machine Waybar starts much faster then pipewire audio server, and without a little delay cava module fails due to pipewire is not ready |
 | `ascii_max_range`            | integer |    7           | Impossible to set directly. The value is dictated by the number of icons in the array `format-icons`|
-| `data_format`            | string  |    asci           | # Raw data format. Can be 'binary' or 'ascii' |
-| `raw_target`            | string  |    /dev/stdout           | # Raw output target. A fifo will be created if target does not exist |
+| `data_format`            | string  |    asci           | Raw data format. Can be 'binary' or 'ascii' |
+| `raw_target`            | string  |    /dev/stdout           | Raw output target. A fifo will be created if target does not exist |
 | `menu`            |  string  |        |  Action that popups the menu  |
 | `menu-file`       |  string  |        |  Location  of  the  menu descriptor file. There need to be an element of type GtkMenu with id `menu`  |
 | `menu-actions`    |  array   |        |  The actions corresponding to the buttons of the menu  |

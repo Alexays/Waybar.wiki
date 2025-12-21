@@ -1,6 +1,7 @@
 - [Mode](#mode)
 - [Window](#window)
 - [Workspaces](#workspaces)
+- [Scratchpad](#scratchpad)
 - [Language](#language)
 
 ***
@@ -294,6 +295,52 @@ n.b.: the list of outputs can be obtained from command line using `swaymsg -t ge
 - `#workspaces button.empty`
 - `#workspaces button.current_output`
 - `#workspaces button#sway-workspace-${name}`  
+
+
+## Scratchpad
+
+The `scratchpad` module displays the scratchpad status in Sway.
+
+### Configuration
+
+Addressed by `sway/scratchpad`
+
+| option           | typeof | default | description |
+| ---------------- | ------ | ------- | ----------- |
+| `format`         | string | `{icon} {count}` | The format, how information should be displayed. |
+| `show-empty`     | bool   | `false`| Option to show module when scratchpad is empty. |
+| `format-icons`   | array/object |  | Based on the current scratchpad window counts, the corresponding icon gets selected. |
+| `tooltip`        | bool   | `true` | Option to disable tooltip on hover. |
+| `tooltip-format` | string | `{app}: {title}` | The format, how information in the tooltip should be displayed. |
+| `menu`           | string |        | Action that popups the menu. |
+| `menu-file`      | string |        | Location of the menu descriptor file. There need to be an element of type GtkMenu with id `menu` |
+| `menu-actions`   | array  |        | The actions corresponding to the buttons of the menu. |
+
+#### Format Replacements
+
+| string    | replacement |
+| --------- | ----------- |
+| `{icon}`  | Icon, as defined in `format-icons`.         |
+| `{count}` | Number of windows in the scratchpad.        |
+| `{app}`   | Name of the application in the scratchpad.  |
+| `{title}` | Title of the application in the scratchpad. |
+
+#### Example
+
+```json
+"sway/scratchpad": {
+    "format": "{icon} {count}",
+    "show-empty": false,
+    "format-icons": ["", ""],
+    "tooltip": true,
+    "tooltip-format": "{app}: {title}"
+}
+```
+
+### Style
+
+- `#scratchpad`
+- `#scratchpad.empty`
 
 ## Language
 [sway/language](https://github.com/Alexays/Waybar/wiki/Module:-Language)

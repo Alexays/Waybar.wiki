@@ -26,6 +26,7 @@ Additionally you can control the volume by scrolling *up* or *down* while the cu
 | `reverse-scrolling`          | bool    | false        | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc)  |
 | `reverse-mouse-scrolling`    | bool    | false        | Option to reverse the scroll direction for mice |
 | `node-type`| string | `Audio/Sink` | The type of node. Can be `Audio/Sink` or `Audio/Source`. |
+| `only-physical`| bool | false | Option to follow the links to the first physical output node if the default output is virtual (has no device.id). |
 
 #### Format replacements:
 

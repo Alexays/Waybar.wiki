@@ -502,3 +502,15 @@ Both versions can be found in the dotfiles - <br/>
 [Vertical](https://github.com/Sudhboi/niri-rice-dotfiles/tree/main/.config/waybar)<br/>
 Colour Themes can be changed super easily in the vertical waybar.
 
+## Lynndroid21's ghastly status bar!~
+
+### Top Bar
+
+<img width="2559" height="57" alt="topbar2025-12-25_14-11" src="https://github.com/user-attachments/assets/acd9eb14-f1a9-4cb4-9330-e435bb932cf3" />
+
+### Left and Right Bars
+
+<img width="66" height="1377" alt="leftbar2025-12-25_14-12" src="https://github.com/user-attachments/assets/09fce51f-e80c-4a3d-9cb3-c2ec0b693c58" />
+<img width="70" height="1386" alt="rightbar2025-12-25_14-12" src="https://github.com/user-attachments/assets/d6182ae9-53f7-496f-b453-5344dc98ab33" />
+
+Dotfiles: [Niri](https://github.com/Lynndroid21/Niri21) [MangoWC](https://github.com/Lynndroid21/Mango21) [Sway](https://github.com/Lynndroid21/Sway21)

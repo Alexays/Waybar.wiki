@@ -25,7 +25,7 @@ Addressed by `battery`
 | `smooth-scrolling-threshold`| double |     | Threshold to be used when scrolling. |
 | `tooltip`        | bool    | `true`        | Option to enable tooltip on hover. |
 | `tooltip-format` | string  | `{timeTo}`    | The tooltip format. |
-| `weighted-average` | bool  | `false`       | For devices with multiple batteries, an option to display the percentage as an average weighted by the size of the batteries, rather than a simple average of their percentage levels |
+| `weighted-average` | bool  | `true`       | For devices with multiple batteries, an option to display the percentage as an average weighted by the size of the batteries, rather than a simple average of their percentage levels |
 | `bat-compatibility` | bool | `false`       | Option to enable battery compatibility if not detected. |
 
 #### Format replacements:

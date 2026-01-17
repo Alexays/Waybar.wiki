@@ -514,3 +514,8 @@ Colour Themes can be changed super easily in the vertical waybar.
 <img width="70" height="1386" alt="rightbar2025-12-25_14-12" src="https://github.com/user-attachments/assets/d6182ae9-53f7-496f-b453-5344dc98ab33" />
 
 Dotfiles: [Niri](https://github.com/Lynndroid21/Niri21) [MangoWC](https://github.com/Lynndroid21/Mango21) [Sway](https://github.com/Lynndroid21/Sway21)
+
+---
+![preview](https://github.com/manish12ys/waybar/blob/main/images/waybar)
+</br>
+[Configuration](https://github.com/manish12ys/waybar/)

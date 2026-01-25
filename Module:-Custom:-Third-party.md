@@ -50,4 +50,12 @@ This page contains a list, in chronological order, of third-party custom modules
 <img width="437" height="229" alt="countdown-2" src="https://github.com/user-attachments/assets/6d149023-ac57-4735-b626-58796e73c2e2" />
 
 * [waybar-claude-code](https://github.com/hxreborn/waybar-claude-code) (Claude Code usage stats: requests, tokens, cost, using `ccusage`. Written in Go)
+* [ScrollMPRIS](https://github.com/BEST8OY/ScrollMPRIS) (Scrolling MPRIS module. Written in Rust)
+
+<img width="430" height="74" alt="image" src="https://github.com/user-attachments/assets/3d16ef41-464a-40b6-ab88-749b1e98a9e1" />
+
+* [waybar-module-music](https://github.com/Andeskjerf/waybar-module-music) (Dynamic player controls module for Waybar, using DBus & MPRIS. Written in Rust)
+
+<img width="472" height="48" alt="image" src="https://github.com/user-attachments/assets/e9e3d408-5415-4d12-9d8f-13f93d9de17d" />
+
 

@@ -13,8 +13,8 @@ Addressed by `clock`
 | option           | typeof  | default    | description |
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
-| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed; see format options [here](https://fmt.dev/latest/syntax/#chrono-format-specifications). Split braces like `{0:%H}text{0:%M}` |
-| `format-alt`     | string  |            | On click, toggle to alternative format |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed; see format options [here](https://fmt.dev/latest/syntax/#chrono-format-specifications). Split braces like `{0:%H}text{0:%M}`. |
+| `format-alt`     | string  |            | Toggle to this alternative format on click, if specified. |
 | `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |
 | `locale`         | string  |            | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format. |
@@ -26,7 +26,7 @@ Addressed by `clock`
 | `on-scroll-up`   | string  |            | Command to execute when scrolling up on the module. |
 | `on-scroll-down` | string  |            | Command to execute when scrolling down on the module. |
 | `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip`        | bool    | true       | Option to enable tooltip on hover |
+| `tooltip`        | bool    | true       | Option to enable tooltip on hover. |
 | `tooltip-format` | string  | same as format | Tooltip on hover. Can also show a list of clocks in other timezones. See below the example using the property `tz_list`. |
 
 Addressed by `clock: calendar`

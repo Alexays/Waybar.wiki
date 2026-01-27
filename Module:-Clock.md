@@ -13,7 +13,7 @@ Addressed by `clock`
 | option           | typeof  | default    | description |
 | ---------------- | ------- | ---------- | ----------- |
 | `interval`       | integer | 60         | The interval in which the information gets polled. |
-| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed. See format options [here](https://fmt.dev/latest/syntax/#chrono-format-specifications). |
+| `format`         | string  | `{:%H:%M}` | The format, how the date and time should be displayed; see format options [here](https://fmt.dev/latest/syntax/#chrono-format-specifications). Split braces like `{0:%H}text{0:%M}` |
 | `format-alt`     | string  |            | On click, toggle to alternative format |
 | `timezone`       | string  |            | The timezone to display the time in, e.g. America/New_York. See [Wikipedia's unofficial list of timezones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). |
 | `timezones`      | list of strings  |   | A list of timezones (as in `timezone`) to use for time display, changed using the scroll wheel. Do not specify `timezone` option when `timezones` is specified. |

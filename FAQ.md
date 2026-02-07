@@ -40,7 +40,7 @@ Additionally, to remove all hover effects from workspaces, add the following in 
 
 ## How can I generate a debug build?
 
-A debug build can be helpfull when fixing bugs, because it generates a backtrace with debugging symbols.
+A debug build can be helpful when fixing bugs, because it generates a backtrace with debugging symbols.
 
 This can be done with:
 ```sh

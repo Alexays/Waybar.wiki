@@ -5,7 +5,7 @@
 
 ---
 
-##Workspaces
+## Workspaces
 
 The `workspaces` module displays the currently used workspaces in wayfire.
 
@@ -24,7 +24,7 @@ Addressed by `wayfire/workspaces`
 | `expand`         | bool   | `false`   | Allows the module to consume leftover space dynamically                   |
 
 
-###Formats replacements
+### Formats replacements
 
 | String | Replacements |
 |------------|-------------|
@@ -32,7 +32,7 @@ Addressed by `wayfire/workspaces`
 | `{index}`  | Index of the workspace on its output. |
 | `{output}` | Output where the workspace is located. |
 
-###Icons
+### Icons
 Additional to workspace name matching, the following format-icons can be set.
 
 |port | note |
@@ -40,7 +40,7 @@ Additional to workspace name matching, the following format-icons can be set.
 | `default` | Will be shown, when no string matches are found. |
 | `focused` |Will be shown, when workspace is focused. |
 
-###Examples
+### Examples
 
 ```jsonc
 "wayfire/workspaces": {
@@ -65,7 +65,7 @@ Additional to workspace name matching, the following format-icons can be set.
 
 ---
 
-##Window
+## Window
 
 ### Description
 

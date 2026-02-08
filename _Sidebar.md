@@ -48,6 +48,7 @@
     - [Tray](./Module:-Tray)
     - [UPower](./Module:-UPower)
     - [User](./Module:-User)
+    - [Wayfire](./Module:-Wayfire)
     - [WirePlumber](./Module:-WirePlumber)
     - [Workspaces](./Module:-Workspaces)
 - [Writing Modules](./Writing-Modules)

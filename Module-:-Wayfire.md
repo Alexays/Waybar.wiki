@@ -1,4 +1,4 @@
-##Module: Wayfire
+## Module: Wayfire
 
 - [Workspaces](#workspaces)
 - [Window](#window)

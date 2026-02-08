@@ -16,11 +16,11 @@ Addressed by `wayfire/workspaces`
 | Option           | Type   | Default   | Description                                                               |
 | ---------------- | ------ | --------- | ------------------------------------------------------------------------- |
 | `format`         | string | `{value}` | The format that defines how information is displayed                      |
-| `format-icons`   | array  | —         | Selects an icon based on workspace name, index, and state (see **Icons**) |
+| `format-icons`   | array  |           | Selects an icon based on workspace name, index, and state (see **Icons**) |
 | `disable-click`  | bool   | `false`   | If `true`, clicking to change workspaces is disabled                      |
 | `disable-markup` | bool   | `false`   | If `true`, button labels will escape Pango markup                         |
 | `current-only`   | bool   | `false`   | If `true`, only the active or focused workspace is shown                  |
-| `on-update`      | string | —         | Command to execute when the module updates                                |
+| `on-update`      | string |           | Command to execute when the module updates                                |
 | `expand`         | bool   | `false`   | Allows the module to consume leftover space dynamically                   |
 
 

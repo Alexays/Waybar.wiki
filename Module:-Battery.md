@@ -95,6 +95,20 @@ The tooltip format can be changed similarly to the label format. The best fittin
 }
 ```
 
+Custom icon set depending on `<state>`:
+
+```jsonc
+"battery": {
+    "bat": "BAT2",
+    "interval": 60,
+    "format": "{capacity}% {icon}",
+    "format-icons": {
+        "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+    },
+}
+```
+
 ### Style
 
 - `#battery`

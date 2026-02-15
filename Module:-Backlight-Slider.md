@@ -14,6 +14,10 @@ The brightness can be controlled by dragging the slider across the bar, or click
 > [!NOTE]
 > As well as the JSON configuration, the slider modules are special in the sense that they **require** styling to work. Read more about it [here](https://github.com/Alexays/Waybar/wiki/FAQ#slider-looks-small). The TL;DR is that you **need** to set `min-width` and/or `min-height` (depending on whether your slider is vertical or not) for it to display correctly. That's a GTK detail, not an issue with Waybar.
 
+> [!WARNING]
+> If `min` is set to `0` (default), the slider can set brightness to `0`, which may completely disable the backlight on some devices.
+> This can make the screen fully black. Consider setting a small minimum value (e.g. `10`) or configuring brightness keybinds as a fallback.
+
 ## EXAMPLES
 
 ```json

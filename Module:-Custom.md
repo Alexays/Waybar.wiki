@@ -99,6 +99,10 @@ If the output of the custom script specifies a value in the `tooltip` field, thi
 - `#custom-<name>.<class>`
   - `<class>` can be set by the script. For more information see [`return-type`](#module-custom-config-return-type)
 
+### Output name
+
+The `exec` script will have `WAYBAR_OUTPUT_NAME` set to the name of the output the bar is on.
+
 ### Troubleshooting
 
 #### Self-looping module don't show up

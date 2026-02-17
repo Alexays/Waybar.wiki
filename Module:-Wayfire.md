@@ -9,7 +9,7 @@
 
 The `workspaces` module displays the currently used workspaces in wayfire.
 
-###Configuration
+### Configuration
 
 Addressed by `wayfire/workspaces`
 

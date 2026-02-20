@@ -239,6 +239,11 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 
 <a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>
 
+## ben's config:
+![](https://raw.githubusercontent.com/benny-e/waybar-config/main/assets/waybar.png)
+
+[Configuration and Style](https://github.com/benny-e/waybar-config)
+
 ## Joe's configuration:
 
 <a href="https://gitlab.com/jbauernberger/covid_status/-/raw/master/waybar_screenshot.png"><img src="https://gitlab.com/jbauernberger/covid_status/-/raw/master/waybar_screenshot.png" title="source: gitlab.com" /></a>

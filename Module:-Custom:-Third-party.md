@@ -58,4 +58,5 @@ This page contains a list, in chronological order, of third-party custom modules
 
 <img width="472" height="48" alt="image" src="https://github.com/user-attachments/assets/e9e3d408-5415-4d12-9d8f-13f93d9de17d" />
 
+* [bartop](https://github.com/njfletcher215/bartop) (btop for waybar: highly configurable system monitoring modules -- using glances, written in bash)
 

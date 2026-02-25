@@ -71,10 +71,11 @@ Additional to workspace name matching, the following `format-icons` can be set.
 | ------------ | ---- |
 | `active`     | Will be shown when workspace is active |
 | `default`    | Will be shown when no string matches is found. |
-| `empty` | Will be shown on active empty workspaces |
+| `empty`      | Will be shown on active empty workspaces |
 | `persistent` | Will be shown on non-active persistent workspaces |
 | `special`    | Will be shown on non-active special workspaces |
-| `urgent`    | Will be shown on non-active urgent workspaces |
+| `urgent`     | Will be shown on non-active urgent workspaces |
+| `visible`    | Will be shown when workspace is visible on any monitor |
 
 #### Sort:
 

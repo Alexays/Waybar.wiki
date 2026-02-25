@@ -68,7 +68,7 @@ Invalid expressions (e.g., mismatched parentheses) are ignored.
     },
     "rewrite": {
         "Firefox Web Browser": "Firefox",
-        "Foot Server": "Terminal"
+        "Foot Server": "Terminal",
         ".*(steam_app_[0-9]+).*": "Game"
 
     }

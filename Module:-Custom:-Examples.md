@@ -267,11 +267,11 @@ Supports vlc, mpv, RhythmBox, web browsers, cmus, mpd, spotify and others.
     "return-type": "json",
     "format-icons": {
         "Playing": " ",
-        "Paused": " ",
+        "Paused": " "
     },
     "max-length":70,
     "exec": "playerctl -a metadata --format '{\"text\": \"{{playerName}}: {{artist}} - {{markup_escape(title)}}\", \"tooltip\": \"{{playerName}} : {{markup_escape(title)}}\", \"alt\": \"{{status}}\", \"class\": \"{{status}}\"}' -F",
-    "on-click": "playerctl play-pause",
+    "on-click": "playerctl play-pause"
 }
 ```
 

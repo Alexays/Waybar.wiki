@@ -38,6 +38,7 @@ For now, it only works with actual image files, not font-based icons. It might n
 
 - `#tray`
 - `#tray menu` for the context menu
+- `#tray widget>image` for icons
 - `#tray > .passive` for icons with status `Passive`
 - `#tray > .active` for icons with status `Active`
 - `#tray > .needs-attention` for icons with status `NeedsAttention`

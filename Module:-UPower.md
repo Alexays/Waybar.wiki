@@ -4,8 +4,9 @@ Addressed by `upower`
 
 | option            | typeof  | default             | description |
 | ----------------- | ------- | ------------------- | ----------- |
-| `native-path`     | string  |                     |  The battery to monitor. Refer to the [Upower native-path](https://upower.freedesktop.org/docs/UpDevice.html#UpDevice--native-path). Can be obtained using `upower --dump`|
-| `icon-size`       | integer | 20                  | Defines the size of the icons. |
+| `native-path`     | string  |                     | The battery to monitor. Refer to the [Upower native-path](https://upower.freedesktop.org/docs/UpDevice.html#UpDevice--native-path). Can be obtained using `upower --dump` |
+| `model`           | string  |                     | The battery to monitor, based on the model. (this option is ignored if native-path is given). Can be obtained using `upower --dump` |
+| `icon-size`       | integer | 20                  | Defines the size of the icons. Set `0` for auto size. |
 | `format`          | string  | {percentage}        | The text format. |
 | `format-alt`      | string  | {percentage} {time} | The text format when toggled. |
 | `hide-if-empty`   | bool    | true                | Defines visibility of the module if no devices can be found. |
@@ -21,6 +22,8 @@ Addressed by `upower`
 | ----------------------| ----------- |
 | `{percentage}`        | The battery capacity in percentage. |
 | `{time}`              | An estimated time either until empty or until fully charged depending on the charging state. |
+| `{temperature}`       | The temperature of the device in degrees Celsius. |
+| `{model}`             | Name of the model of this battery. |
 
 #### Example:
 
@@ -31,7 +34,9 @@ Addressed by `upower`
      "tooltip": true,
      "tooltip-spacing": 20
 }
+```
 
+```jsonc
 "upower": {
      "native-path": "/org/bluez/hci0/dev_D4_AE_41_38_D0_EF",
      "icon-size": 20,
@@ -39,7 +44,9 @@ Addressed by `upower`
      "tooltip": true,
      "tooltip-spacing": 20
 }
+```
 
+```jsonc
 "upower": {
      "native-path": "battery_sony_controller_battery_d0o27o88o32ofcoee",
      "icon-size": 20,
@@ -47,7 +54,9 @@ Addressed by `upower`
      "tooltip": true,
      "tooltip-spacing": 20
 }
+```
 
+```jsonc
 "upower": {
      "show-icon": false,
      "hide-if-empty": true,
@@ -61,4 +70,6 @@ Addressed by `upower`
 - `#upower`
 - `#upower.charging`
 - `#upower.discharging`
+- `#upower.full`
+- `#upower.empty`
 - `#upower.unknown-status`

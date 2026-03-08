@@ -14,7 +14,7 @@ Addressed by `gamemode`
 | `use-icon`         | bool    | `true`                   | Defines if the module should display a GTK icon instead of the specified glyph. |
 | `glyph`            | string  | ``                        | The string icon to display. Only visible if use-icon is set to false. |
 | `icon-name`        | string  | `input-gaming-symbolic`  | The GTK icon to display. Only visible if use-icon is set to true. |
-| `icon-size`        | integer | `20`                       | Defines the size of the icons. Set 0 for auto size. |
+| `icon-size`        | integer | `20`                       | Defines the size of the icons. Set `0` for auto size. |
 | `icon-spacing`     | integer | `4`                        | Defines the spacing between the icon and the text. |
 
 #### Format replacements:

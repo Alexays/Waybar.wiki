@@ -7,7 +7,7 @@ Addressed by `privacy`
 | option                | typeof           | default                                           | description |
 | --------------------- | ---------------- | ------------------------------------------------- | ----------- |
 | `icon-spacing`        | integer          | `4`                                               | The spacing between each privacy icon. |
-| `icon-size`           | integer          | `20`                                              | The size of each privacy icon. |
+| `icon-size`           | integer          | `20`                                              | The size of each privacy icon. Set `0` for auto size. |
 | `transition-duration` | integer          | `250`                                             | The reveal and hide transition duration |
 | `modules`             | array of objects | `[{"type": "screenshare"}, {"type": "audio-in"}]` | Which privacy modules to monitor. See *Modules Configuration* for more information. |
 | `expand`              | bool             | `false`                                           | Enables this module to consume all left over space dynamically. |

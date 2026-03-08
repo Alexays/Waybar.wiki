@@ -140,16 +140,15 @@ The `locale` option must be set for {calendar} to use the correct start-of-week,
 
 #### Calendar in Chinese. Alignment
 In order to have aligned Chinese calendar there are some useful recommendations:
-1. Use "WenQuanYi Zen Hei Mono" which is provided in most Linux distributions
-2. Try different font sizes and find best for you. size = 9pt should be fine
-3. In case when "WenQuanYi Zen Hei Mono" font is used disable monospace font pango tag
+1. Use a monospace font that supports Chinese character set, such as "Maple Mono CN"
+2. If you use pango tag `<span>` to specify a monospace font, do not use monospace font pango tag `<tt>`
 
 Example of working config
 ```json
 "clock": {
         "format": "{:%H:%M}  ",
         "format-alt": "{:L%A, %B %d, %Y (%R)}  ",
-        "tooltip-format": "\n<span size='9pt' font='WenQuanYi Zen Hei Mono'>{calendar}</span>",
+        "tooltip-format": "<span font='Maple Mono CN'>{calendar}</span>",
         "calendar": {
                     "mode"          : "year",
                     "mode-mon-col"  : 3,
@@ -172,4 +171,3 @@ Example of working config
                     }
     },
 ```
-![calendar-chinese](https://github.com/Alexays/Waybar/assets/6098822/aa537991-3ea2-4c45-9bc6-12c1adf9663e)

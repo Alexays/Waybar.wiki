@@ -525,3 +525,16 @@ Dotfiles: [Niri](https://github.com/Lynndroid21/Niri21) [MangoWC](https://github
 ![preview](https://github.com/manish12ys/waybar/blob/main/images/waybar.png)
 </br>
 [Configuration](https://github.com/manish12ys/waybar/)
+
+
+---
+### zen0x Waybar
+
+Bar:
+![preview](https://github.com/user-attachments/assets/9e6416f1-9f50-402f-866a-a459b4723d71)
+
+Desktop:
+![preview](https://github.com/user-attachments/assets/0309f138-c5b6-4f0a-91ac-1823814f7e9e)
+
+
+[Config and Style](https://github.com/zen0x00/dotfiles/tree/main/themes/waybar/Default)

@@ -54,6 +54,10 @@ This page contains a list, in chronological order, of third-party custom modules
 
 <img width="430" height="74" alt="image" src="https://github.com/user-attachments/assets/3d16ef41-464a-40b6-ab88-749b1e98a9e1" />
 
+* [waybar-mpd-module](https://github.com/MichaelMarkovsky/waybar-mpd-module) – A scrolling MPD module for Waybar with the ability to add the currently playing song to a playlist (shell script).
+
+<img width="287" height="23" alt="2026-03-11_20-19" src="https://github.com/user-attachments/assets/6646a67a-c1f0-4257-838d-0384f3360e59" />
+
 * [waybar-module-music](https://github.com/Andeskjerf/waybar-module-music) (Dynamic player controls module for Waybar, using DBus & MPRIS. Written in Rust)
 
 <img width="472" height="48" alt="image" src="https://github.com/user-attachments/assets/e9e3d408-5415-4d12-9d8f-13f93d9de17d" />

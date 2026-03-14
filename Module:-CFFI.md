@@ -48,4 +48,6 @@ If you develop your own module, please add it here.
 
 - [Rust](https://crates.io/crates/waybar-cffi)
 
+- [Zig](https://codeberg.org/d3bug64/cffi_blk/src/commit/57b1bc0ead4a985a9f3494cbb9c6979fed9277f9) Initial commit is starting point for zig.
+
 

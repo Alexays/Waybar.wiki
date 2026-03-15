@@ -41,6 +41,8 @@ The list of symbols to define can be found in [resources/custom_modules/cffi_exa
 
 - [libwaybar_cffi_lyrics](https://github.com/switchToLinux/libwaybar_cffi_lyrics) , 一个歌词显示插件，支持 musicfox 和支持mpris协议的播放器。
 
+- [Waybar Shader Widget](https://codeberg.org/Frieder_Hannenheim/waybar_shader_widget) - Widget showing a custom shader. Shaders can be ported from shadertoy
+
 
 If you develop your own module, please add it here.
 

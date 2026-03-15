@@ -441,7 +441,7 @@ Bottom Bar
 [configs](https://gitlab.com/saibhargav/arch-hyprland-custom0.git)
 
 ## cxOrz's waybar
-![pic](https://github.com/user-attachments/assets/bdffdef5-a693-4834-b144-2ad11f6cd515)
+![pic](https://github.com/user-attachments/assets/ea03470a-2392-4e3a-b19b-b2b3e0330e93)
 [Config and Style](https://github.com/cxOrz/dotfiles-hyprland)
 
 ## notscripter's Configuration:

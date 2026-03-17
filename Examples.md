@@ -90,6 +90,11 @@ https://github.com/sejjy/mechabar
 
 ---
 
+## Modular Waybar Setup:
+![](https://raw.githubusercontent.com/benny-e/waybar-config/main/assets/waybar.png)
+
+[Configuration and Style](https://github.com/benny-e/waybar-config)
+
 ## A simple WaybarTheme
 ![preview](https://github.com/soaddevgit/WaybarTheme/blob/main/preview.png)
 
@@ -238,11 +243,6 @@ Changing colorscheme is trivial thankfully to `@define-color`.
 [Configuration and style](https://git.sr.ht/~oscarcp/ghostfiles/tree/master/waybar)
 
 <a href="https://i.imgur.com/jfgabe3.png"><img src="https://i.imgur.com/jfgabe3.png" /></a>
-
-## ben's config:
-![](https://raw.githubusercontent.com/benny-e/waybar-config/main/assets/waybar.png)
-
-[Configuration and Style](https://github.com/benny-e/waybar-config)
 
 ## Joe's configuration:
 

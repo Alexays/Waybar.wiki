@@ -19,7 +19,9 @@ Desktop:
 ![preview](https://github.com/user-attachments/assets/7d722a94-8797-4c57-a279-4850181ddb13)
 
 (configuration link removed — original link returned 404)
-
+<!-- Original link (broken):
+https://git.gay/sunworms/nixos-files/src/branch/main/users/sunny/desktop/waybar
+-->
 ---
 
 <div align="center">

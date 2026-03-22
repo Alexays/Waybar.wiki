@@ -18,7 +18,7 @@ System info on hovering on module:
 Desktop:
 ![preview](https://github.com/user-attachments/assets/7d722a94-8797-4c57-a279-4850181ddb13)
 
-[configuration and style here](https://git.gay/sunworms/nixos-files/src/branch/main/users/sunny/desktop/waybar)
+configuration and style (link no longer available)
 
 ---
 

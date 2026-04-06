@@ -21,6 +21,30 @@ Addressed by `privacy`
 | `type`              | string  | Can be `screenshare`, `audio-in`, or `audio-out` | Specifies which module to use and configure. |
 | `tooltip`           | bool    | `true`                                           | Option to disable tooltip on hover. |
 | `tooltip-icon-size` | integer | `24`                                             | The size of each icon in the tooltip. |
+| `icon-name` | string | — | Overrides the default icon for the module. Accepts any valid GTK icon name. |
+
+### icon-name
+
+You can override the default icon for each privacy module item using `icon-name`.
+
+Example:
+
+```json
+"privacy": {
+  "modules": [
+    {
+      "type": "screenshare",
+      "icon-name": "screen-share-symbolic"
+    },
+    {
+      "type": "audio-in",
+      "icon-name": "microphone-sensitivity-high-symbolic"
+    }
+  ]
+}
+```
+
+Note: The icon is only visible when the resource is actively in use. The item is hidden when idle.
 
 #### Ignore Configuration
 

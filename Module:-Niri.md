@@ -22,6 +22,7 @@ Addressed by `niri/workspaces`
 | `disable-click` | bool | `false` | If set to false, you can click to change workspace. If set to true this behaviour is disabled. |
 | `disable-markup` | bool | `false` | If set to true, button label will escape pango markup. |
 | `current-only` | bool | `false` | If set to true, only the active or focused workspace will be shown. |
+| `hide-empty` | bool | `false` | If set to true, empty workspaces will not be shown |
 | `on-update` | string | | Command to execute when the module is updated. |
 
 #### Format replacements:

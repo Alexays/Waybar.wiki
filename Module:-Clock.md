@@ -36,6 +36,7 @@ Addressed by `clock: calendar`
 | `mode-mon-col`   | integer | 3          | Relevant for `mode=year`. Count of months per row|
 | `weeks-pos`      | string  |            | The position where week numbers should be displayed. Disabled when is empty. Possible values: left\|right|
 | `on-scroll`      | integer | 1          | Value to scroll months/years forward/backward. Can be negative. Is configured under `on-scroll` option|
+| `iso8601`        | bool    | false      | When enabled, the calendar follows the ISO 8601 standard: weeks begin on Monday, and the first week of the year is numbered 1. The default week format is '{:%V}'|
 
 Addressed by `clock: calendar: format`
 | option           | typeof  | default    | description |

@@ -43,6 +43,8 @@ The list of symbols to define can be found in [resources/custom_modules/cffi_exa
 
 - [Waybar Shader Widget](https://codeberg.org/Frieder_Hannenheim/waybar_shader_widget) - Widget showing a custom shader. Shaders can be ported from shadertoy
 
+- [Waybar Workspace Taskbar](https://github.com/stevekanger/waybar-workspace-taskbar) - Taskbar that displays windows only from the active workspace. Supports Niri, Sway, and Hyprland.
+
 
 If you develop your own module, please add it here.
 

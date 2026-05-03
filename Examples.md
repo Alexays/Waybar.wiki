@@ -57,6 +57,23 @@ https://github.com/sejjy/mechabar
 
 </div>
 
+--- 
+
+## Cebem1nt's dynamic waybar
+
+![Preview](https://github.com/user-attachments/assets/82a35066-4ca0-4ff8-a93e-d8744fc91335)
+
+Normal
+![Normal](https://github.com/user-attachments/assets/415aa11e-d836-4714-811e-a76dfd23f095)
+
+Expanded
+![Expanded](https://github.com/user-attachments/assets/e3bc0553-2b0a-456d-8f6a-6cc580de6307)
+
+Desktop:
+![Desktop](https://github.com/user-attachments/assets/279a2aec-7b21-4ab7-a4e5-520e65fbbd2a)
+
+<div align='center'> <a href="https://github.com/cebem1nt/dotfiles/tree/main/.config/waybar">Configuration files</div>
+
 ---
 
 ## 🔷 Cool Blue Waybar by MBestKing 🔷

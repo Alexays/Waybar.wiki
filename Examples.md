@@ -3,6 +3,20 @@ Post your example configurations!!
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
 ---
+## HANCORE's waybar collection
+[Profil](https://github.com/HANCORE-linux)
+[Waybar-Repo](https://github.com/HANCORE-linux/waybar-themes) 
+
+<img src="https://github.com/user-attachments/assets/b249bf70-2edf-4b6e-86cf-c75ea74426e5" />
+<img src="https://github.com/user-attachments/assets/6252ffcb-6655-4e4b-90a9-e80ff12da0a4" />
+<img src="https://github.com/user-attachments/assets/f8fc304b-e52d-4cbb-8050-abd9e565bcbe" />
+<img src="https://github.com/user-attachments/assets/7faa9a22-48cb-4245-8b0e-99ed33bd0f72" />
+<img src="https://github.com/user-attachments/assets/24385bf8-367e-43ec-890f-fa32919cce6c" />
+<img src="https://github.com/user-attachments/assets/4b63c5f7-7c14-4526-a397-aa354144db52" />
+<img src="https://github.com/user-attachments/assets/3162e4df-da86-47a8-9cf7-bd5e0d74f545" />
+
+
+---
 
 ## Sunny's simple waybar
 

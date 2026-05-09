@@ -32,7 +32,7 @@ System info on hovering on module:
 Desktop:
 ![preview](https://github.com/user-attachments/assets/7d722a94-8797-4c57-a279-4850181ddb13)
 
-### [sunworms](https://git.gay/sunworms/nixos-files/src/branch/main/users/sunny/desktop/waybar)
+### [sunworms](https://git.gay/sunworms/nixos-files/src/commit/23a9fa5e440a13f6d7c2aefdd3c2cf8ecbb019a9/users/sunny/desktop/waybar)
 
 
 <div align="center">

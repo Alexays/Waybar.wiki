@@ -3,6 +3,31 @@ Post your example configurations!!
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
 ---
+## Athena: Waybar & Matugen
+[Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/waybar)
+
+### Dynamic Color Schemes
+*Generated automatically by Matugen based on wallpaper.*
+
+| **Minimal Look** |
+| :---: |
+| ![1](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example.png) |
+
+| **Vibrant Variant** |
+| :---: |
+| ![2](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example_1.png) |
+
+| **Dark Aesthetic** |
+| :---: |
+| ![3](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example_2.png) |
+
+### Full Desktop Harmony
+![Desktop](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/full_desktop_waybar.png)
+
+Detailed feature list and configuration guide available in the **[Waybar folder](https://github.com/haikal-hakim/athena/tree/main/waybar)**.
+
+---
+
 ## HANCORE's waybar collection
 [Profil](https://github.com/HANCORE-linux)
 [Waybar-Repo](https://github.com/HANCORE-linux/waybar-themes) 

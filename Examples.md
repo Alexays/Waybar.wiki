@@ -6,18 +6,17 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ## Athena: Waybar & Matugen
 [Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/waybar)
 
-### Dynamic Color Schemes
 *Generated automatically by Matugen based on wallpaper.*
 
-| **Minimal Look** |
+| **Example 1** |
 | :---: |
 | ![1](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example.png) |
 
-| **Vibrant Variant** |
+| **Example 2** |
 | :---: |
 | ![2](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example_1.png) |
 
-| **Dark Aesthetic** |
+| **Example 3** |
 | :---: |
 | ![3](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example_2.png) |
 

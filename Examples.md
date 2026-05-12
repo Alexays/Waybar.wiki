@@ -20,7 +20,7 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 | :---: |
 | ![3](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/dynamic_example_2.png) |
 
-***Full Desktop Harmony***
+**Full Desktop Harmony**
 ![Desktop](https://github.com/haikal-hakim/athena/raw/main/assets/waybar/full_desktop_waybar.png)
 
 Detailed feature list and configuration guide available in the **[Waybar folder](https://github.com/haikal-hakim/athena/tree/main/waybar)**.

@@ -4,7 +4,7 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ---
 ## Athena: Waybar & Matugen
-[Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/waybar)
+[Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/.config/waybar)
 
 *Generated automatically by Matugen based on wallpaper.*
 

@@ -10,14 +10,14 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 | **Example 1** |
 | :---: |
-| <img width="2880" height="94" alt="dynamic_example" src="https://github.com/user-attachments/assets/edabe0df-ed1d-4edc-b4ee-2dc60ac8b3ba" /> |
+| <img src="https://github.com/user-attachments/assets/edabe0df-ed1d-4edc-b4ee-2dc60ac8b3ba" /> |
 
 | **Example 2** |
 | :---: |
-| <img width="2880" height="98" alt="dynamic_example_1" src="https://github.com/user-attachments/assets/a8225852-18da-45e2-b321-297b21f621ff" /> |
+| <img src="https://github.com/user-attachments/assets/a8225852-18da-45e2-b321-297b21f621ff" /> |
 
 **Full Desktop Harmony**
-<img width="2880" height="1800" alt="full_desktop_waybar" src="https://github.com/user-attachments assets/56573adf-8fcb-4913-9925-5dee132d2181" />
+<img src="https://github.com/user-attachments assets/56573adf-8fcb-4913-9925-5dee132d2181" />
 
 Detailed feature list and configuration guide available in the **[Waybar folder](https://github.com/haikal-hakim/athena/tree/main/waybar)**.
 

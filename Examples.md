@@ -31,13 +31,25 @@ Detailed feature list and configuration guide available in the **[Waybar folder]
 [Profil](https://github.com/HANCORE-linux)
 [Waybar-Repo](https://github.com/HANCORE-linux/waybar-themes) 
 
-<img src="https://github.com/user-attachments/assets/b249bf70-2edf-4b6e-86cf-c75ea74426e5" />
-<img src="https://github.com/user-attachments/assets/6252ffcb-6655-4e4b-90a9-e80ff12da0a4" />
-<img src="https://github.com/user-attachments/assets/f8fc304b-e52d-4cbb-8050-abd9e565bcbe" />
-<img src="https://github.com/user-attachments/assets/7faa9a22-48cb-4245-8b0e-99ed33bd0f72" />
-<img src="https://github.com/user-attachments/assets/24385bf8-367e-43ec-890f-fa32919cce6c" />
-<img src="https://github.com/user-attachments/assets/4b63c5f7-7c14-4526-a397-aa354144db52" />
-<img src="https://github.com/user-attachments/assets/3162e4df-da86-47a8-9cf7-bd5e0d74f545" />
+| **[V2.1-1](https://github.com/HANCORE-linux/waybar-themes#v21-1)** |
+| :---: |
+| <img src="https://github.com/user-attachments/assets/b249bf70-2edf-4b6e-86cf-c75ea74426e5" /> |
+
+| **[V2.9a](https://github.com/HANCORE-linux/waybar-themes#v29a)** |
+| :---: |
+| <img src="https://github.com/user-attachments/assets/6252ffcb-6655-4e4b-90a9-e80ff12da0a4" /> |
+
+| **[V7](https://github.com/HANCORE-linux/waybar-themes#v7)** |
+| :---: |
+| <img src="https://github.com/user-attachments/assets/f8fc304b-e52d-4cbb-8050-abd9e565bcbe" /> |
+
+| **[V2.5c](https://github.com/HANCORE-linux/waybar-themes#v25c)** |
+|:---:|
+| <img width="1300" src="https://github.com/user-attachments/assets/8b25a5fc-4ca9-4346-99d2-874d328ed421" /> |
+
+| **[V2.9e](https://github.com/HANCORE-linux/waybar-themes#v29e)** |
+| :---: |
+| <img src="https://github.com/user-attachments/assets/3162e4df-da86-47a8-9cf7-bd5e0d74f545" /> |
 
 
 ---

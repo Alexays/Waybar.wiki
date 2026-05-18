@@ -8,13 +8,13 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 *Generated automatically by Matugen based on wallpaper.*
 
-| **Example 1** |
+| **Example** |
 | :---: |
 | <img src="https://github.com/user-attachments/assets/edabe0df-ed1d-4edc-b4ee-2dc60ac8b3ba" /> |
 
-| **Example 2** |
+| **Showcase** |
 | :---: |
-| <img src="https://github.com/user-attachments/assets/a8225852-18da-45e2-b321-297b21f621ff" /> |
+| https://github.com/user-attachments/assets/150b7b3d-9b5d-4a0f-a7a4-47977d99e9e5 |
 
 **Full Desktop Harmony**
 <img src="https://github.com/user-attachments/assets/b85b1b44-2a13-48e0-8881-60d4ec29f14b" />

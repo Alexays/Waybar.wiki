@@ -6,10 +6,7 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ## Athena: Waybar & Matugen
 [Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/.config/waybar)
 
-*Generated automatically by Matugen based on wallpaper.*
-
 **Showcase**
-
 https://github.com/user-attachments/assets/7d83f22a-a95f-40a7-ac31-e2cf84bd2a10
 
 **Full Desktop Harmony**

@@ -17,8 +17,8 @@ Waybar with Desktop
 
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/c994b8cc-5aad-42dc-9f57-1d342c669f2f" />
 
-
-
+Repo: 
+https://github.com/repixel1/waybar-config
 
 ---
 ## Athena: Waybar & Matugen

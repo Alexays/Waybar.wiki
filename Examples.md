@@ -4,18 +4,15 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ## repixel1's Waybar
 
-My custom waybar configuration
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/fd571acd-2907-4d5d-a7e8-49a52beb8f3a" />
 
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/6c027c83-e4c0-4601-bc2b-90e50e2fd897" />
+Alternative layout
 
-Alternative
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e561a703-dd5f-47f7-bd03-64e41875aec0" />
 
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e1983659-c130-47eb-b866-deaab45dcd42" />
+Desktop with waybar
 
-
-Waybar with Desktop
-
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/c994b8cc-5aad-42dc-9f57-1d342c669f2f" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/5b0f9bb9-2439-4654-b35e-67ab9aa6e0d4" />
 
 Repo: 
 https://github.com/repixel1/waybar-config

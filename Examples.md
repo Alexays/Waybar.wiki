@@ -2,20 +2,6 @@ Post your example configurations!!
 
 Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim) in combination with [slurp](https://github.com/emersion/slurp) to select a screen area.
 
-## repixel1's Waybar
-
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/fd571acd-2907-4d5d-a7e8-49a52beb8f3a" />
-
-Alternative layout
-
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e561a703-dd5f-47f7-bd03-64e41875aec0" />
-
-Desktop with waybar
-
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/5b0f9bb9-2439-4654-b35e-67ab9aa6e0d4" />
-
-Repo: 
-https://github.com/repixel1/waybar-config
 
 ---
 ## Athena: Waybar & Matugen

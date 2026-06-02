@@ -7,7 +7,7 @@
 
 ## Mode
 
-The `mode` module displays current mapping mode of [river](https://github.com/ifreund/river).
+The `mode` module displays current mapping mode of [river-classic](https://codeberg.org/river/river-classic).
 
 ### Config
 
@@ -40,7 +40,7 @@ Addressed by `river/mode`
 
 ## Tags
 
-The `tags` module displays the current tag state of [river](https://github.com/ifreund/river).
+The `tags` module displays the current tag state of [river-classic](https://codeberg.org/river/river-classic).
 
 ### Config
 
@@ -85,7 +85,7 @@ both occupied and focused at the same time.
 
 ## Window
 
-The `window` module displays the title of the currently focused window of [river](https://github.com/ifreund/river).
+The `window` module displays the title of the currently focused window of [river-classic](https://codeberg.org/river/river-classic).
 
 ### Config
 
@@ -121,7 +121,7 @@ The `.focused` class is applied when the same output as the bar's is focused. Th
 
 ## Layout
 
-The `layout` module displays the current [river](https://github.com/ifreund/river) layout as defined by the layout generator. 
+The `layout` module displays the current [river-classic](https://codeberg.org/river/river-classic) layout as defined by the layout generator. 
 
 ### Config
 

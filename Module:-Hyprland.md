@@ -508,6 +508,11 @@ Addressed by `hyprland/language`
 | `format-<lang>`  | string  |         | Provide an alternative name to display per language where <lang> is the language of your choosing. Can be passed multiple times with multiple languages as shown by the example below.| 
 | `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "at-translated-set..."|
 
+#### Format replacements:
+- `{long}`
+- `{short}`
+- `{shortDescription}`
+- `{variant}`
 
 #### Example:
 

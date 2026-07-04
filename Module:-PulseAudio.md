@@ -64,53 +64,31 @@ Additionally, you can control the volume by scrolling **up** or **down** while t
 
 The following strings for **format-icons** are supported.
 
-> ·
->
-> the device name
+- the device name
 
 The device name looks something like **alsa_output.pci-0000_00_1f.3.analog-stereo**. You can find it with a PulseAudio frontend such as **pacmd list-sinks** or **pamixer --list-sinks**.
 
 If they are found in the current PulseAudio port name, the corresponding icons will be selected.
 
-> ·
->
-> **default** (Shown, when no other port is found)
+- **default** (Shown, when no other port is found)
 
-> ·
->
-> **headphone**
+- **headphone**
 
-> ·
->
-> **speaker**
+- **speaker**
 
-> ·
->
-> **hdmi**
+- **hdmi**
 
-> ·
->
-> **headset**
+- **headset**
 
-> ·
->
-> **hands-free**
+- **hands-free**
 
-> ·
->
-> **portable**
+- **portable**
 
-> ·
->
-> **car**
+- **car**
 
-> ·
->
-> **hifi**
+- **hifi**
 
-> ·
->
-> **phone**
+- **phone**
 
 Additionally, suffixing a device name or port with **-muted** will cause the icon to be selected when the corresponding audio device is muted. This applies to **default** as well.
 
@@ -138,22 +116,12 @@ Additionally, suffixing a device name or port with **-muted** will cause the ico
 
 # STYLE
 
-> ·
->
-> **\#pulseaudio**
+- **\#pulseaudio**
 
-> ·
->
-> **\#pulseaudio.bluetooth**
+- **\#pulseaudio.bluetooth**
 
-> ·
->
-> **\#pulseaudio.muted**
+- **\#pulseaudio.muted**
 
-> ·
->
-> **\#pulseaudio.sink-muted**
+- **\#pulseaudio.sink-muted**
 
-> ·
->
-> **\#pulseaudio.source-muted**
+- **\#pulseaudio.source-muted**

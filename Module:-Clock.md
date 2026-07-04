@@ -9,13 +9,9 @@
 
 There are two implementations:
 
-> ·
->
-> **clock**: Full-featured implementation, including the calendar and timezone support described below. Enabled at build time when either C++20 concepts (\_\_cpp_concepts \>= 201907, gcc \>= 13) are available, or the HowardHinnant date library \<https://github.com/HowardHinnant/date\> is installed.
+- **clock**: Full-featured implementation, including the calendar and timezone support described below. Enabled at build time when either C++20 concepts (\_\_cpp_concepts \>= 201907, gcc \>= 13) are available, or the HowardHinnant date library \<https://github.com/HowardHinnant/date\> is installed.
 
-> ·
->
-> **simpleclock**: Fallback that provides date and time display only. Used when the above build conditions are not met.
+- **simpleclock**: Fallback that provides date and time display only. Used when the above build conditions are not met.
 
 # CONFIGURATION
 
@@ -82,17 +78,11 @@ View all valid format options in **strftime(3)** or have a look https://en.cppre
 
 # FORMAT REPLACEMENTS
 
-> ·
->
-> **{calendar}**: Current month calendar
+- **{calendar}**: Current month calendar
 
-> ·
->
-> **{tz_list}**: List of time in the rest timezones, if more than one timezone is set in the config
+- **{tz_list}**: List of time in the rest timezones, if more than one timezone is set in the config
 
-> ·
->
-> **{ordinal_date}**: The current day in (English) ordinal form, e.g. 21st
+- **{ordinal_date}**: The current day in (English) ordinal form, e.g. 21st
 
 # EXAMPLES
 
@@ -174,46 +164,30 @@ View all valid format options in **strftime(3)** or have a look https://en.cppre
 
 # STYLE
 
-> ·
->
-> **\#clock**
+- **\#clock**
 
 If displaying seconds causes other modules to shift side to side, the cause is usually proportional-width digits. If your font supports it, add **font-feature-settings: "tnum";** to the **\#clock** style (or wherever you set the bar font) to use fixed-width numbers.
 
 The following classes are used only inside the **{calendar}** tooltip. Their foreground **color** is read and applied to the corresponding calendar cells in the tooltip markup:
 
-> ·
->
-> **.calendar-today**: The current day
+- **.calendar-today**: The current day
 
-> ·
->
-> **.calendar-days**: The day numbers
+- **.calendar-days**: The day numbers
 
-> ·
->
-> **.calendar-weeks**: The week numbers
+- **.calendar-weeks**: The week numbers
 
-> ·
->
-> **.calendar-weekdays**: The weekday header (Su, Mo, ...)
+- **.calendar-weekdays**: The weekday header (Su, Mo, ...)
 
-> ·
->
-> **.calendar-months**: The month header (January, February, ...)
+- **.calendar-months**: The month header (January, February, ...)
 
 # Troubleshooting
 
 If clock module is disabled at startup with locale::facet::\_S_create_c_locale  
 name not valid error message try one of the following:
 
-> ·
->
-> check if LC_TIME is set properly (glibc)
+- check if LC_TIME is set properly (glibc)
 
-> ·
->
-> set locale to C in the config file (musl)
+- set locale to C in the config file (musl)
 
 When using **clock** instead of **simpleclock**, the locale defaults to **C** regardless of the locale settings. To override this, prepend **L** to the format string, e.g. **{:%a %m %d}** becomes **{:L%a %m %d}**.
 

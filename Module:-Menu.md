@@ -99,13 +99,9 @@ Module config :
 
 # STYLING MENUS
 
-> ·
->
-> **menu** Style for the menu
+- **menu** Style for the menu
 
-> ·
->
-> **menuitem** Style for items in the menu
+- **menuitem** Style for items in the menu
 
 # EXAMPLE:
 

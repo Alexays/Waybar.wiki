@@ -83,48 +83,30 @@ The tooltip format can be customized the same way. The best fitting from **toolt
 
 # STATES
 
-> ·
->
-> Every entry (**state**) consists of a **\<name\>** (typeof: **string**) and a **\<value\>** (typeof: **integer**).
+- Every entry (**state**) consists of a **\<name\>** (typeof: **string**) and a **\<value\>** (typeof: **integer**).
 
-> ·
->
-> The state can be addressed as a CSS class in the **style.css**. The name of the CSS class is the **\<name\>** of the state. Each class gets activated when the current capacity is equal to or below the configured **\<value\>**.
+- The state can be addressed as a CSS class in the **style.css**. The name of the CSS class is the **\<name\>** of the state. Each class gets activated when the current capacity is equal to or below the configured **\<value\>**.
 
-> ·
->
-> Also each state can have its own **format**. Those can be configured via **format-\<name\>**. Or if you want to differentiate a bit more even as **format-\<status\>-\<state\>**. For more information see **custom-formats**.
+- Also each state can have its own **format**. Those can be configured via **format-\<name\>**. Or if you want to differentiate a bit more even as **format-\<status\>-\<state\>**. For more information see **custom-formats**.
 
 # EVENTS
 
 Every entry in the **events** object consists of a **\<event-name\>** (typeof: **string**) and a **\<command\>** (typeof: **string**).  
 **\<event-name\>** can be in one of the following formats:
 
-> ·
->
-> **on-\<status\>-\<state\>**
+- **on-\<status\>-\<state\>**
 
-> ·
->
-> **on-\<status\>-\<capacity\>**
+- **on-\<status\>-\<capacity\>**
 
-> ·
->
-> **on-\<status\>**
+- **on-\<status\>**
 
 Where:
 
-> ·
->
-> **\<status\>** is either **charging** or **discharging**,
+- **\<status\>** is either **charging** or **discharging**,
 
-> ·
->
-> **\<state\>** is the name of one of the states specified in the **states** object,
+- **\<state\>** is the name of one of the states specified in the **states** object,
 
-> ·
->
-> **\<capacity\>** is a battery level value (between **0-100**).
+- **\<capacity\>** is a battery level value (between **0-100**).
 
 # EXAMPLES
 
@@ -161,48 +143,14 @@ Custom icon set depending on the status (**format-icons** as an object):
 
 # STYLE
 
-> ·
->
-> **\#battery**
+- **\#battery**
 
-> ·
->
-> **\#battery.\<status\>**
->
-> > 
->
-> > ·
-> >
-> > **\<status\>** is the value of /sys/class/power_supply/\<bat\>/status in lowercase.
+- **\#battery.\<status\>** > > · > > **\<status\>** is the value of /sys/class/power_supply/\<bat\>/status in lowercase.
 
-> ·
->
-> **\#battery.\<state\>**
->
-> > 
->
-> > ·
-> >
-> > **\<state\>** can be defined in the **config**. For more information see **states**.
+- **\#battery.\<state\>** > > · > > **\<state\>** can be defined in the **config**. For more information see **states**.
 
-> ·
->
-> **\#battery.\<status\>.\<state\>**
->
-> > 
->
-> > ·
-> >
-> > Combination of both **\<status\>** and **\<state\>**.
+- **\#battery.\<status\>.\<state\>** > > · > > Combination of both **\<status\>** and **\<state\>**.
 
 The following classes are applied to the entire Waybar rather than just the battery widget:
 
-> ·
->
-> **window#waybar.battery-\<state\>**
->
-> > 
->
-> > ·
-> >
-> > **\<state\>** can be defined in the **config**, as previously mentioned.
+- **window#waybar.battery-\<state\>** > > · > > **\<state\>** can be defined in the **config**, as previously mentioned.

@@ -46,42 +46,24 @@ Note: custom **icons** only work with actual image files, not font-based icons. 
 
 # STYLE
 
-> ·
->
-> **\#tray**
+- **\#tray**
 
-> ·
->
-> **\#tray menu** for the context menu
+- **\#tray menu** for the context menu
 
-> ·
->
-> **\#tray widget\>image** for icons
+- **\#tray widget\>image** for icons
 
-> ·
->
-> **\#tray \> .passive** for icons with status **Passive**
+- **\#tray \> .passive** for icons with status **Passive**
 
-> ·
->
-> **\#tray \> .active** for icons with status **Active**
+- **\#tray \> .active** for icons with status **Active**
 
-> ·
->
-> **\#tray \> .needs-attention** for icons with status **NeedsAttention**
+- **\#tray \> .needs-attention** for icons with status **NeedsAttention**
 
 # TRAY APPLETS
 
 The following applets are known to work with the **tray** module:
 
-> ·
->
-> **NetworkManager**: install networkmanager, enable it with **systemctl enable NetworkManager.service**, and start the applet with **nm-applet --indicator**.
+- **NetworkManager**: install networkmanager, enable it with **systemctl enable NetworkManager.service**, and start the applet with **nm-applet --indicator**.
 
-> ·
->
-> **Blueman**: enable the Bluetooth daemon, install blueman, and start **blueman-applet**.
+- **Blueman**: enable the Bluetooth daemon, install blueman, and start **blueman-applet**.
 
-> ·
->
-> **Electron apps**: apps like Slack, Telegram, Caprine and Discord should work out of the box.
+- **Electron apps**: apps like Slack, Telegram, Caprine and Discord should work out of the box.

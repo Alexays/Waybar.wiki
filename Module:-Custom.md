@@ -142,25 +142,15 @@ Under the premise that interval is not defined, you can use the signal and updat
 
 ## STYLE
 
-> ·
->
-> **\#custom-\<name\>**
+- **\#custom-\<name\>**
 
-> ·
->
-> **\#custom-\<name\>.\<class\>**
+- **\#custom-\<name\>.\<class\>**
 
-> ·
->
-> **\<class\>** can be set by the script. For more information see **return-type**
+- **\<class\>** can be set by the script. For more information see **return-type**
 
-> ·
->
-> **.flat** and **.text-button** are always applied to the module's label.
+- **.flat** and **.text-button** are always applied to the module's label.
 
-> ·
->
-> **.image-button** is always applied to the module's image (see **image-path**/**image-name**).
+- **.image-button** is always applied to the module's image (see **image-path**/**image-name**).
 
 ## CONTINUOUS SCRIPTS
 
@@ -178,13 +168,9 @@ The **exec** script is run with the **WAYBAR_OUTPUT_NAME** environment variable 
 
 If your module is self-looping and it does not even show up in the bar, check that:
 
-> ·
->
-> Its configuration does **not** include an **interval** parameter.
+- Its configuration does **not** include an **interval** parameter.
 
-> ·
->
-> Output to stdout is not buffered.
+- Output to stdout is not buffered.
 
 **Custom json class not displayed**
 
@@ -279,14 +265,8 @@ mem.sh:
 
 ## STYLE
 
-> ·
->
-> **\#custom-graph-\<name\>**
+- **\#custom-graph-\<name\>**
 
-> ·
->
-> **\#custom-graph-\<name\>.\<class\>**
+- **\#custom-graph-\<name\>.\<class\>**
 
-> ·
->
-> **\<class\>** can be set by the script. For more information see **return-type**
+- **\<class\>** can be set by the script. For more information see **return-type**

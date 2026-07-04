@@ -74,6 +74,4 @@ Addressed by **memory**
 
 # STYLE
 
-> ·
->
-> **\#memory**
+- **\#memory**

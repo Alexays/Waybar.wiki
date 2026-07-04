@@ -107,22 +107,12 @@ The **wireplumber** module displays the current volume reported by WirePlumber.
 
 # STYLE
 
-> ·
->
-> **\#wireplumber**
+- **\#wireplumber**
 
-> ·
->
-> **\#wireplumber.muted**
+- **\#wireplumber.muted**
 
-> ·
->
-> **\#wireplumber.sink-muted**
+- **\#wireplumber.sink-muted**
 
-> ·
->
-> **\#wireplumber.source-muted**
+- **\#wireplumber.source-muted**
 
-> ·
->
-> **\#wireplumber.bluetooth**
+- **\#wireplumber.bluetooth**

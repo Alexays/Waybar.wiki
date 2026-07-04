@@ -51,10 +51,6 @@ Feral Gamemode optimizations.
 
 # STYLE
 
-> ·
->
-> **\#gamemode**
+- **\#gamemode**
 
-> ·
->
-> **\#gamemode.running**
+- **\#gamemode.running**

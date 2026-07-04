@@ -84,14 +84,8 @@ empty values
 
 # STYLE
 
-> ·
->
-> **\#mpris**
+- **\#mpris**
 
-> ·
->
-> **\#mpris.\${status}**
+- **\#mpris.\${status}**
 
-> ·
->
-> **\#mpris.\${player}**
+- **\#mpris.\${player}**

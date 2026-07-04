@@ -60,18 +60,10 @@ Addressed by **jack**
 
 # STYLE
 
-> ·
->
-> **\#jack**
+- **\#jack**
 
-> ·
->
-> **\#jack.connected**
+- **\#jack.connected**
 
-> ·
->
-> **\#jack.disconnected**
+- **\#jack.disconnected**
 
-> ·
->
-> **\#jack.xrun**
+- **\#jack.xrun**

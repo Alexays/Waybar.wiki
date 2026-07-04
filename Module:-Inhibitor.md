@@ -40,17 +40,11 @@ The **inhibitor** module allows one to take an inhibitor lock that logind provid
 
 # STYLE
 
-> ·
->
-> **\#inhibitor**
+- **\#inhibitor**
 
-> ·
->
-> **\#inhibitor.activated**
+- **\#inhibitor.activated**
 
-> ·
->
-> **\#inhibitor.deactivated**
+- **\#inhibitor.deactivated**
 
 # EXAMPLES
 

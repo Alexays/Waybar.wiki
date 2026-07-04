@@ -82,34 +82,18 @@ libmm-glib lives in:
 
 # STYLE
 
-> ·
->
-> **\#wwan**
+- **\#wwan**
 
-> ·
->
-> **\#wwan.failed** Applied when the modem cannot start.
+- **\#wwan.failed** Applied when the modem cannot start.
 
-> ·
->
-> **\#wwan.locked** Applied when the SIM on the modem is locked.
+- **\#wwan.locked** Applied when the SIM on the modem is locked.
 
-> ·
->
-> **\#wwan.disabled** Applied when the modem is disabled.
+- **\#wwan.disabled** Applied when the modem is disabled.
 
-> ·
->
-> **\#wwan.enabled** Applied when the modem is enabled, but isn't registered to any carrier network.
+- **\#wwan.enabled** Applied when the modem is enabled, but isn't registered to any carrier network.
 
-> ·
->
-> **\#wwan.searching** Applied when the modem is looking for a carrier network to register to.
+- **\#wwan.searching** Applied when the modem is looking for a carrier network to register to.
 
-> ·
->
-> **\#wwan.registered** Applied when the modem is registered to a network, but no data connection is active.
+- **\#wwan.registered** Applied when the modem is registered to a network, but no data connection is active.
 
-> ·
->
-> **\#wwan.connected** Applied when the modem is registered to a network, and there is an active data connection.
+- **\#wwan.connected** Applied when the modem is registered to a network, and there is an active data connection.

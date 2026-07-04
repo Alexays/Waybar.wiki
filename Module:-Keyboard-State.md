@@ -41,19 +41,13 @@ The following **format-icons** can be set.
 
 ## Common format-icons for all lock types:
 
-> ·
->
-> **locked**: Will be shown when the keyboard state is locked. Default "locked".
+- **locked**: Will be shown when the keyboard state is locked. Default "locked".
 
-> ·
->
-> **unlocked**: Will be shown when the keyboard state is not locked. Default "unlocked".
+- **unlocked**: Will be shown when the keyboard state is not locked. Default "unlocked".
 
 ## Per-lock-type format-icons:
 
-> ·
->
-> **numlock**, **capslock**, **scrolllock**: Object containing "locked" and "unlocked" keys for lock-type-specific icons. Defaults to {"locked": "locked", "unlocked": "unlocked"} for each lock type.
+- **numlock**, **capslock**, **scrolllock**: Object containing "locked" and "unlocked" keys for lock-type-specific icons. Defaults to {"locked": "locked", "unlocked": "unlocked"} for each lock type.
 
 # EXAMPLE:
 
@@ -95,38 +89,20 @@ The following **format-icons** can be set.
 
 # STYLE
 
-> ·
->
-> **\#keyboard-state**
+- **\#keyboard-state**
 
-> ·
->
-> **\#keyboard-state label**
+- **\#keyboard-state label**
 
-> ·
->
-> **\#keyboard-state label.locked**
+- **\#keyboard-state label.locked**
 
-> ·
->
-> **\#keyboard-state label.numlock**
+- **\#keyboard-state label.numlock**
 
-> ·
->
-> **\#keyboard-state label.numlock.locked**
+- **\#keyboard-state label.numlock.locked**
 
-> ·
->
-> **\#keyboard-state label.capslock**
+- **\#keyboard-state label.capslock**
 
-> ·
->
-> **\#keyboard-state label.capslock.locked**
+- **\#keyboard-state label.capslock.locked**
 
-> ·
->
-> **\#keyboard-state label.scrolllock**
+- **\#keyboard-state label.scrolllock**
 
-> ·
->
-> **\#keyboard-state label.scrolllock.locked**
+- **\#keyboard-state label.scrolllock.locked**

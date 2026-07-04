@@ -59,39 +59,23 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
-> ·
->
-> **window#waybar.empty \#window** When no windows are in the workspace
+- **window#waybar.empty \#window** When no windows are in the workspace
 
 The following classes are applied to the entire Waybar rather than just the window widget:
 
-> ·
->
-> **window#waybar.empty** When no windows are in the workspace
+- **window#waybar.empty** When no windows are in the workspace
 
-> ·
->
-> **window#waybar.solo** When one tiled window is visible in the workspace (floating windows may be present)
+- **window#waybar.solo** When one tiled window is visible in the workspace (floating windows may be present)
 
-> ·
->
-> **window#waybar.\<app_id\>** Where **\<app_id\>** is the **class** (e.g. **chromium**) of the solo tiled window in the workspace (use **hyprctl clients** to see classes)
+- **window#waybar.\<app_id\>** Where **\<app_id\>** is the **class** (e.g. **chromium**) of the solo tiled window in the workspace (use **hyprctl clients** to see classes)
 
-> ·
->
-> **window#waybar.floating** When there are only floating windows in the workspace
+- **window#waybar.floating** When there are only floating windows in the workspace
 
-> ·
->
-> **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
+- **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
 
-> ·
->
-> **window#waybar.swallowing** When there is a swallowed window in the workspace
+- **window#waybar.swallowing** When there is a swallowed window in the workspace
 
 # hyprland/workspaces
 
@@ -176,33 +160,19 @@ When the config contains **at least one** "title-only" or "hybrid" rule, then al
 
 Additional to workspace name matching, the following **format-icons** can be set.
 
-> ·
->
-> **default**: Will be shown, when no string match is found and none of the below conditions have defined icons.
+- **default**: Will be shown, when no string match is found and none of the below conditions have defined icons.
 
-> ·
->
-> **active**: Will be shown, when workspace is active
+- **active**: Will be shown, when workspace is active
 
-> ·
->
-> **special**: Will be shown on non-active special workspaces
+- **special**: Will be shown on non-active special workspaces
 
-> ·
->
-> **empty**: Will be shown on non-active, non-special empty persistent workspaces
+- **empty**: Will be shown on non-active, non-special empty persistent workspaces
 
-> ·
->
-> **visible**: Will be shown on workspaces that are visible but not active. For example: this is useful if you want your visible workspaces on other monitors to have the same look as active.
+- **visible**: Will be shown on workspaces that are visible but not active. For example: this is useful if you want your visible workspaces on other monitors to have the same look as active.
 
-> ·
->
-> **persistent**: Will be shown on non-empty persistent workspaces
+- **persistent**: Will be shown on non-empty persistent workspaces
 
-> ·
->
-> **urgent**: Will be shown on non-active urgent workspaces
+- **urgent**: Will be shown on non-active urgent workspaces
 
 ## EXAMPLES
 
@@ -304,61 +274,33 @@ Additional to workspace name matching, the following **format-icons** can be set
 
 ## Style
 
-> ·
->
-> **\#workspaces**
+- **\#workspaces**
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.active**
+- **\#workspaces button.active**
 
-> ·
->
-> **\#workspaces button.empty**
+- **\#workspaces button.empty**
 
-> ·
->
-> **\#workspaces button.visible**
+- **\#workspaces button.visible**
 
-> ·
->
-> **\#workspaces button.persistent**
+- **\#workspaces button.persistent**
 
-> ·
->
-> **\#workspaces button.special**
+- **\#workspaces button.special**
 
-> ·
->
-> **\#workspaces button.urgent**
+- **\#workspaces button.urgent**
 
-> ·
->
-> **\#workspaces button.workspace-hover** (applied while the pointer is over the button)
+- **\#workspaces button.workspace-hover** (applied while the pointer is over the button)
 
-> ·
->
-> **\#workspaces button.\<workspace-name\>** (per-workspace class derived from the workspace name, sanitized to a valid CSS class name, e.g. a workspace named "1" yields '.ws-1'; special workspaces also get the raw name class)
+- **\#workspaces button.\<workspace-name\>** (per-workspace class derived from the workspace name, sanitized to a valid CSS class name, e.g. a workspace named "1" yields '.ws-1'; special workspaces also get the raw name class)
 
-> ·
->
-> **\#workspaces button.hosting-monitor** (gets applied if workspace-monitor == waybar-monitor)
+- **\#workspaces button.hosting-monitor** (gets applied if workspace-monitor == waybar-monitor)
 
-> ·
->
-> **\#workspaces .workspace-label**
+- **\#workspaces .workspace-label**
 
-> ·
->
-> **\#workspaces .taskbar-window** (each window in the taskbar, only if 'workspace-taskbar.enable' is true)
+- **\#workspaces .taskbar-window** (each window in the taskbar, only if 'workspace-taskbar.enable' is true)
 
-> ·
->
-> **\#workspaces .taskbar-window.active** (applied to the focused window, only if 'workspace-taskbar.update-active-window' is true)
+- **\#workspaces .taskbar-window.active** (applied to the focused window, only if 'workspace-taskbar.update-active-window' is true)
 
 # hyprland/submap
 
@@ -415,13 +357,9 @@ Option to set the submap name to display when not in an active submap.
 
 ## STYLE
 
-> ·
->
-> **\#submap**
+- **\#submap**
 
-> ·
->
-> **\#submap.\<name\>**
+- **\#submap.\<name\>**
 
 # hyprland/windowcount
 
@@ -443,19 +381,13 @@ Addressed by **hyprland/windowcount**
 
 ## STYLE
 
-> ·
->
-> **\#windowcount**
+- **\#windowcount**
 
 The following classes are applied to the entire Waybar rather than just the windowcount widget:
 
-> ·
->
-> **window#waybar.empty** When no windows are in the workspace
+- **window#waybar.empty** When no windows are in the workspace
 
-> ·
->
-> **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
+- **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
 
 ## Screenshots
 

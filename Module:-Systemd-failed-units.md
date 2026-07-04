@@ -65,14 +65,8 @@ The **tooltip-unit-format** string supports the following replacements:
 
 # STYLE
 
-> ·
->
-> **\#systemd-failed-units**
+- **\#systemd-failed-units**
 
-> ·
->
-> **\#systemd-failed-units.ok**
+- **\#systemd-failed-units.ok**
 
-> ·
->
-> **\#systemd-failed-units.degraded**
+- **\#systemd-failed-units.degraded**

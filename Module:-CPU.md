@@ -89,9 +89,7 @@ Automatically determine number of icons according to number of logical cores:
 
 ## STYLE
 
-> ·
->
-> **\#cpu**
+- **\#cpu**
 
 # cpu/graph
 
@@ -128,18 +126,10 @@ Basic configuration:
 
 ## STYLE
 
-> ·
->
-> **\#cpu_graph**
+- **\#cpu_graph**
 
-> ·
->
-> **.cpu-intensive**
+- **.cpu-intensive**
 
-> ·
->
-> **.cpu-high**
+- **.cpu-high**
 
-> ·
->
-> **.cpu-moderate**
+- **.cpu-moderate**

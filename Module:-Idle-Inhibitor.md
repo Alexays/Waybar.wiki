@@ -100,14 +100,8 @@ With wait-for-activity feature:
 
 # STYLE
 
-> ·
->
-> **\#idle_inhibitor**
+- **\#idle_inhibitor**
 
-> ·
->
-> **\#idle_inhibitor.activated**
+- **\#idle_inhibitor.activated**
 
-> ·
->
-> **\#idle_inhibitor.deactivated**
+- **\#idle_inhibitor.deactivated**

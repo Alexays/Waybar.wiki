@@ -67,13 +67,9 @@ Where **album_art.sh** looks like this:
 
 # STYLE
 
-> ·
->
-> **\#image**
+- **\#image**
 
-> ·
->
-> **\#image.empty**
+- **\#image.empty**
 
 # CONFIGURATION
 
@@ -153,22 +149,12 @@ where imageProvider.py looks like this
 
 # STYLE
 
-> ·
->
-> **\#image**
+- **\#image**
 
-> ·
->
-> **\#image**.empty /\*when image could not be rendered\*/
+- **\#image**.empty /\*when image could not be rendered\*/
 
-> ·
->
-> **\#image** button /\*when on-click is provided; a Gtk::Button is matched by the element selector, not a class\*/
+- **\#image** button /\*when on-click is provided; a Gtk::Button is matched by the element selector, not a class\*/
 
-> ·
->
-> **\#image**.**marker** /\*where **marker** is parameter from config\*/
+- **\#image**.**marker** /\*where **marker** is parameter from config\*/
 
-> ·
->
-> **\#image** button.**marker**
+- **\#image** button.**marker**

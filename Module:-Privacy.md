@@ -95,26 +95,14 @@ more information.
 
 # STYLE
 
-> ·
->
-> **\#privacy**
+- **\#privacy**
 
-> ·
->
-> **\#privacy-item**
+- **\#privacy-item**
 
-> ·
->
-> **\#privacy-item.screenshare**
+- **\#privacy-item.screenshare**
 
-> ·
->
-> **\#privacy-item.audio-in**
+- **\#privacy-item.audio-in**
 
-> ·
->
-> **\#privacy-item.audio-out**
+- **\#privacy-item.audio-out**
 
-> ·
->
-> **\#privacy-item.location**
+- **\#privacy-item.location**

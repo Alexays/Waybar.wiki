@@ -48,13 +48,9 @@ Addressed by **ext/workspaces**
 
 In addition to workspace name matching, the following **format-icons** can be set.
 
-> ·
->
-> **default**: Will be shown, when no string match is found.
+- **default**: Will be shown, when no string match is found.
 
-> ·
->
-> **active**: Will be shown, when workspace is active
+- **active**: Will be shown, when workspace is active
 
 # EXAMPLES
 
@@ -74,22 +70,12 @@ In addition to workspace name matching, the following **format-icons** can be se
 
 # Style
 
-> ·
->
-> **\#workspaces**
+- **\#workspaces**
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.active**
+- **\#workspaces button.active**
 
-> ·
->
-> **\#workspaces button.urgent**
+- **\#workspaces button.urgent**
 
-> ·
->
-> **\#workspaces button.hidden**
+- **\#workspaces button.hidden**

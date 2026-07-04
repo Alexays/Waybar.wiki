@@ -51,27 +51,17 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
-> ·
->
-> **window#waybar.empty \#window** When no windows are on the workspace
+- **window#waybar.empty \#window** When no windows are on the workspace
 
 The following classes are applied to the entire Waybar rather than just the window widget:
 
-> ·
->
-> **window#waybar.empty** When no windows are in the workspace
+- **window#waybar.empty** When no windows are in the workspace
 
-> ·
->
-> **window#waybar.solo** When only one window is on the workspace
+- **window#waybar.solo** When only one window is on the workspace
 
-> ·
->
-> **window#waybar.\<app-id\>** Where **app-id** is the app ID of the only window on the workspace
+- **window#waybar.\<app-id\>** Where **app-id** is the app ID of the only window on the workspace
 
 # wayfire/workspaces
 
@@ -107,13 +97,9 @@ Addressed by **wayfire/workspaces**
 
 Additional to workspace name matching, the following **format-icons** can be set.
 
-> ·
->
-> **default**: Will be shown, when no string matches are found.
+- **default**: Will be shown, when no string matches are found.
 
-> ·
->
-> **focused**: Will be shown, when workspace is focused.
+- **focused**: Will be shown, when workspace is focused.
 
 ## EXAMPLES
 
@@ -132,18 +118,10 @@ Additional to workspace name matching, the following **format-icons** can be set
 
 ## Style
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.focused**: The single focused workspace.
+- **\#workspaces button.focused**: The single focused workspace.
 
-> ·
->
-> **\#workspaces button.empty**: The workspace is empty.
+- **\#workspaces button.empty**: The workspace is empty.
 
-> ·
->
-> **\#workspaces button.current_output**: The workspace is from the same output as the bar that it is displayed on.
+- **\#workspaces button.current_output**: The workspace is from the same output as the bar that it is displayed on.

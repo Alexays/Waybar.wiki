@@ -57,27 +57,17 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
-> ·
->
-> **window#waybar.empty \#window** When no windows are on the workspace
+- **window#waybar.empty \#window** When no windows are on the workspace
 
 The following classes are applied to the entire Waybar rather than just the window widget:
 
-> ·
->
-> **window#waybar.empty** When no windows are in the workspace
+- **window#waybar.empty** When no windows are in the workspace
 
-> ·
->
-> **window#waybar.solo** When only one window is on the workspace
+- **window#waybar.solo** When only one window is on the workspace
 
-> ·
->
-> **window#waybar.\<app-id\>** Where **app-id** is the app ID of the only window on the workspace
+- **window#waybar.\<app-id\>** Where **app-id** is the app ID of the only window on the workspace
 
 # niri/workspaces
 
@@ -139,25 +129,15 @@ If none of the sorting options are enabled, workspaces keep their output/index o
 
 Additional to workspace name matching, the following **format-icons** can be set.
 
-> ·
->
-> **default**: Will be shown, when no string matches are found.
+- **default**: Will be shown, when no string matches are found.
 
-> ·
->
-> **focused**: Will be shown, when workspace is focused.
+- **focused**: Will be shown, when workspace is focused.
 
-> ·
->
-> **active**: Will be shown, when workspace is active on its output.
+- **active**: Will be shown, when workspace is active on its output.
 
-> ·
->
-> **urgent**: Will be shown, when workspace has urgent windows.
+- **urgent**: Will be shown, when workspace has urgent windows.
 
-> ·
->
-> **empty**: Will be shown, when workspace is empty.
+- **empty**: Will be shown, when workspace is empty.
 
 ## EXAMPLES
 
@@ -194,42 +174,22 @@ Additional to workspace name matching, the following **format-icons** can be set
 
 ## Style
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.focused**: The single focused workspace.
+- **\#workspaces button.focused**: The single focused workspace.
 
-> ·
->
-> **\#workspaces button.active**: The workspace is active (visible) on its output.
+- **\#workspaces button.active**: The workspace is active (visible) on its output.
 
-> ·
->
-> **\#workspaces button.urgent**: The workspace has one or more urgent windows.
+- **\#workspaces button.urgent**: The workspace has one or more urgent windows.
 
-> ·
->
-> **\#workspaces button.empty**: The workspace is empty.
+- **\#workspaces button.empty**: The workspace is empty.
 
-> ·
->
-> **\#workspaces button.current_output**: The workspace is from the same output as the bar that it is displayed on.
+- **\#workspaces button.current_output**: The workspace is from the same output as the bar that it is displayed on.
 
-> ·
->
-> **\#workspaces button#niri-workspace-\<name\>**: Workspaces named this, or index for unnamed workspaces.
+- **\#workspaces button#niri-workspace-\<name\>**: Workspaces named this, or index for unnamed workspaces.
 
-> ·
->
-> **\#workspaces button.niri-workspace**: The main container for the workspace.
+- **\#workspaces button.niri-workspace**: The main container for the workspace.
 
-> ·
->
-> **\#workspaces button .niri-taskbar-btn**: The icon buttons within the taskbar.
+- **\#workspaces button .niri-taskbar-btn**: The icon buttons within the taskbar.
 
-> ·
->
-> **\#workspaces button .niri-taskbar-btn.focused**: The taskbar icon button of the currently focused window.
+- **\#workspaces button .niri-taskbar-btn.focused**: The taskbar icon button of the currently focused window.

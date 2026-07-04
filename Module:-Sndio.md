@@ -47,10 +47,6 @@ Additionally, you can control the volume by scrolling **up** or **down** while t
 
 # STYLE
 
-> ·
->
-> **\#sndio**
+- **\#sndio**
 
-> ·
->
-> **\#sndio.muted**
+- **\#sndio.muted**

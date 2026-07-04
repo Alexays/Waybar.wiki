@@ -74,26 +74,14 @@ depending on the charging state.
 
 # STYLE
 
-> ·
->
-> **\#upower**
+- **\#upower**
 
-> ·
->
-> **\#upower.charging**
+- **\#upower.charging**
 
-> ·
->
-> **\#upower.discharging**
+- **\#upower.discharging**
 
-> ·
->
-> **\#upower.full**
+- **\#upower.full**
 
-> ·
->
-> **\#upower.empty**
+- **\#upower.empty**
 
-> ·
->
-> **\#upower.unknown-status**
+- **\#upower.unknown-status**

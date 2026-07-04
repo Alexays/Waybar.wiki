@@ -66,25 +66,15 @@ If set to false, you can scroll to cycle through workspaces without mouse warpin
 
 Additional to workspace name matching, the following **format-icons** can be set.
 
-> ·
->
-> **default**: Will be shown, when no string matches are found.
+- **default**: Will be shown, when no string matches are found.
 
-> ·
->
-> **urgent**: Will be shown, when workspace is flagged as urgent
+- **urgent**: Will be shown, when workspace is flagged as urgent
 
-> ·
->
-> **focused**: Will be shown, when workspace is focused
+- **focused**: Will be shown, when workspace is focused
 
-> ·
->
-> **persistent**: Will be shown, when workspace is persistent.
+- **persistent**: Will be shown, when workspace is persistent.
 
-> ·
->
-> **high-priority-named**: Icons by names will be shown always for those workspaces, independent by state.
+- **high-priority-named**: Icons by names will be shown always for those workspaces, independent by state.
 
 ## PERSISTENT WORKSPACES
 
@@ -138,41 +128,23 @@ n.b.: the list of outputs can be obtained from command line using **swaymsg -t g
 
 ## Style
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.visible**
+- **\#workspaces button.visible**
 
-> ·
->
-> **\#workspaces button.focused**
+- **\#workspaces button.focused**
 
-> ·
->
-> **\#workspaces button.urgent**
+- **\#workspaces button.urgent**
 
-> ·
->
-> **\#workspaces button.persistent**
+- **\#workspaces button.persistent**
 
-> ·
->
-> **\#workspaces button.empty**
+- **\#workspaces button.empty**
 
-> ·
->
-> **\#workspaces button.current_output**
+- **\#workspaces button.current_output**
 
-> ·
->
-> **\#workspaces button#sway-workspace-\${name}**
+- **\#workspaces button#sway-workspace-\${name}**
 
-> ·
->
-> **\#workspaces button.\${output-class}**
+- **\#workspaces button.\${output-class}**
 
 # sway/window
 
@@ -245,39 +217,23 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
 The following classes are applied to the entire Waybar rather than just the window widget:
 
-> ·
->
-> **window#waybar.empty** When no windows are in the workspace, or screen is not focused and offscreen-css option is not set
+- **window#waybar.empty** When no windows are in the workspace, or screen is not focused and offscreen-css option is not set
 
-> ·
->
-> **window#waybar.solo** When one tiled window is in the workspace
+- **window#waybar.solo** When one tiled window is in the workspace
 
-> ·
->
-> **window#waybar.floating** When there are only floating windows in the workspace
+- **window#waybar.floating** When there are only floating windows in the workspace
 
-> ·
->
-> **window#waybar.stacked** When there is more than one window in the workspace and the workspace layout is stacked
+- **window#waybar.stacked** When there is more than one window in the workspace and the workspace layout is stacked
 
-> ·
->
-> **window#waybar.tabbed** When there is more than one window in the workspace and the workspace layout is tabbed
+- **window#waybar.tabbed** When there is more than one window in the workspace and the workspace layout is tabbed
 
-> ·
->
-> **window#waybar.tiled** When there is more than one window in the workspace and the workspace layout is splith or splitv
+- **window#waybar.tiled** When there is more than one window in the workspace and the workspace layout is splith or splitv
 
-> ·
->
-> **window#waybar.\<app_id\>** Where **app_id** is the app_id or **instance** name like (**chromium**) of the only window in the workspace
+- **window#waybar.\<app_id\>** Where **app_id** is the app_id or **instance** name like (**chromium**) of the only window in the workspace
 
 These additional classes are applied to the whole Waybar (an element with the name **window** and the id **waybar**) rather than to the module widget itself (an element with the name **box** and the id **window**). In most cases you therefore want to target **window#waybar.\<stylename\> \#window** to style the module.
 
@@ -323,9 +279,7 @@ Addressed by **sway/mode**
 
 ## STYLE
 
-> ·
->
-> **\#mode**
+- **\#mode**
 
 # sway/scratchpad
 
@@ -371,10 +325,6 @@ Addressed by **sway/scratchpad**
 
 ## STYLE
 
-> ·
->
-> **\#scratchpad**
+- **\#scratchpad**
 
-> ·
->
-> **\#scratchpad.empty**
+- **\#scratchpad.empty**

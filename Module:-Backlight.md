@@ -58,6 +58,4 @@ The **backlight** module displays the current backlight level.
 
 # STYLE
 
-> ·
->
-> **\#backlight**
+- **\#backlight**

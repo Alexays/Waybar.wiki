@@ -45,23 +45,15 @@ If the title matches a regular expression from the **rewrite** object, it is rep
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
 The following classes are set on the module's event box (the container that wraps **\#window**), not on **\#window** itself. Target them directly or with a descendant selector such as **.solo \#window**:
 
-> ·
->
-> **.empty** – applied when no window is focused (module hidden by default)
+- **.empty** – applied when no window is focused (module hidden by default)
 
-> ·
->
-> **.solo** – applied when only one window is present on the active workspace
+- **.solo** – applied when only one window is present on the active workspace
 
-> ·
->
-> **.\<app-id\>** – applied when a single window with the given app ID is on the workspace.RE
+- **.\<app-id\>** – applied when a single window with the given app ID is on the workspace.RE
 
 # mango/workspaces
 
@@ -102,23 +94,15 @@ Addressed by **mango/workspaces**
 
 When a tag button is clicked, the action from **on-click** (or its middle/right variants) is evaluated. Supported actions:
 
-> ·
->
-> **activate**: dispatch view,\<index\>
+- **activate**: dispatch view,\<index\>
 
-> ·
->
-> **toggle**: dispatch toggleview,\<index\>
+- **toggle**: dispatch toggleview,\<index\>
 
 When the overview button is clicked, the actions change to:
 
-> ·
->
-> **activate**: dispatch overview
+- **activate**: dispatch overview
 
-> ·
->
-> **toggle**: dispatch toggleoverview
+- **toggle**: dispatch toggleoverview
 
 ## EXAMPLES
 
@@ -139,29 +123,17 @@ When the overview button is clicked, the actions change to:
 
 ## STYLE
 
-> ·
->
-> **\#workspaces button**
+- **\#workspaces button**
 
-> ·
->
-> **\#workspaces button.active** – the workspace is active (visible) on its output.
+- **\#workspaces button.active** – the workspace is active (visible) on its output.
 
-> ·
->
-> **\#workspaces button.urgent** – the workspace has at least one urgent window.
+- **\#workspaces button.urgent** – the workspace has at least one urgent window.
 
-> ·
->
-> **\#workspaces button.empty** – the workspace contains no clients.
+- **\#workspaces button.empty** – the workspace contains no clients.
 
-> ·
->
-> **\#workspaces button.current_output** – the workspace belongs to the output where the bar is shown.
+- **\#workspaces button.current_output** – the workspace belongs to the output where the bar is shown.
 
-> ·
->
-> **\#workspaces button.overview** – the overview button (visible in overview mode)..RE
+- **\#workspaces button.overview** – the overview button (visible in overview mode)..RE
 
 # mango/keymode
 
@@ -195,9 +167,7 @@ Addressed by **mango/keymode**
 
 ## STYLE
 
-> ·
->
-> **\#keymode**
+- **\#keymode**
 
 A CSS class with the current mode name (e.g. **.resize**) is added to the widget, allowing per‑mode styling:
 

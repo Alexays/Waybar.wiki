@@ -86,6 +86,4 @@ Addressed by **disk**
 
 # STYLE
 
-> ·
->
-> **\#disk**
+- **\#disk**

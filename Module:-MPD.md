@@ -138,22 +138,12 @@ Currently, no format replacements when disconnected.
 
 # STYLE
 
-> ·
->
-> **\#mpd**
+- **\#mpd**
 
-> ·
->
-> **\#mpd.disconnected**
+- **\#mpd.disconnected**
 
-> ·
->
-> **\#mpd.stopped**
+- **\#mpd.stopped**
 
-> ·
->
-> **\#mpd.playing**
+- **\#mpd.playing**
 
-> ·
->
-> **\#mpd.paused**
+- **\#mpd.paused**

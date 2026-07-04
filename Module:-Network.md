@@ -124,26 +124,14 @@ Addressed by **network**
 
 # STYLE
 
-> ·
->
-> **\#network**
+- **\#network**
 
-> ·
->
-> **\#network.disconnected**
+- **\#network.disconnected**
 
-> ·
->
-> **\#network.disabled**
+- **\#network.disabled**
 
-> ·
->
-> **\#network.linked**
+- **\#network.linked**
 
-> ·
->
-> **\#network.ethernet**
+- **\#network.ethernet**
 
-> ·
->
-> **\#network.wifi**
+- **\#network.wifi**

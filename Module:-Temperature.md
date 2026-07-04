@@ -67,17 +67,11 @@ Addressed by **temperature**
 
 # STYLE
 
-> ·
->
-> **\#temperature**
+- **\#temperature**
 
-> ·
->
-> **\#temperature.warning**
+- **\#temperature.warning**
 
-> ·
->
-> **\#temperature.critical**
+- **\#temperature.critical**
 
 # TROUBLESHOOTING
 

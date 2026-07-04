@@ -123,38 +123,20 @@ Split keyboard with separate central/peripheral batteries (e.g., ZMK):
 
 # STYLE
 
-> ·
->
-> **\#bluetooth**
+- **\#bluetooth**
 
-> ·
->
-> **\#bluetooth.disabled**
+- **\#bluetooth.disabled**
 
-> ·
->
-> **\#bluetooth.off**
+- **\#bluetooth.off**
 
-> ·
->
-> **\#bluetooth.on**
+- **\#bluetooth.on**
 
-> ·
->
-> **\#bluetooth.connected**
+- **\#bluetooth.connected**
 
-> ·
->
-> **\#bluetooth.no-controller**
+- **\#bluetooth.no-controller**
 
-> ·
->
-> **\#bluetooth.discoverable**
+- **\#bluetooth.discoverable**
 
-> ·
->
-> **\#bluetooth.discovering**
+- **\#bluetooth.discovering**
 
-> ·
->
-> **\#bluetooth.pairable**
+- **\#bluetooth.pairable**

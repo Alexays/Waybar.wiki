@@ -102,53 +102,31 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 # Style
 
-> ·
->
-> **\#taskbar**
+- **\#taskbar**
 
-> ·
->
-> **\#taskbar.empty**
+- **\#taskbar.empty**
 
-> ·
->
-> **\#taskbar button**
+- **\#taskbar button**
 
-> ·
->
-> **\#taskbar button.maximized**
+- **\#taskbar button.maximized**
 
-> ·
->
-> **\#taskbar button.minimized**
+- **\#taskbar button.minimized**
 
-> ·
->
-> **\#taskbar button.active**
+- **\#taskbar button.active**
 
-> ·
->
-> **\#taskbar button.fullscreen**
+- **\#taskbar button.fullscreen**
 
 # Bar state style
 
 When **bar-css-states** is enabled, the following classes are added to **window#waybar**:
 
-> ·
->
-> **window#waybar.toplevel-active**
+- **window#waybar.toplevel-active**
 
-> ·
->
-> **window#waybar.toplevel-maximized**
+- **window#waybar.toplevel-maximized**
 
-> ·
->
-> **window#waybar.toplevel-minimized**
+- **window#waybar.toplevel-minimized**
 
-> ·
->
-> **window#waybar.toplevel-fullscreen**
+- **window#waybar.toplevel-fullscreen**
 
 The active, minimized classes describe the active application. The maximized and fullscreen classes are set if any non-minimized application known to belong to the active workspace has that state.
 

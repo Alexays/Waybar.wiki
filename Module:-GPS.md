@@ -82,26 +82,14 @@ libgps lives in:
 
 # STYLE
 
-> ·
->
-> **\#gps**
+- **\#gps**
 
-> ·
->
-> **\#gps.disabled** Applied when GPS is disabled.
+- **\#gps.disabled** Applied when GPS is disabled.
 
-> ·
->
-> **\#gps.disconnected** Applied when no GPS receiver is present.
+- **\#gps.disconnected** Applied when no GPS receiver is present.
 
-> ·
->
-> **\#gps.fix-none** Applied when GPS is present, but there is no fix.
+- **\#gps.fix-none** Applied when GPS is present, but there is no fix.
 
-> ·
->
-> **\#gps.fix-2d** Applied when there is a 2D fix.
+- **\#gps.fix-2d** Applied when there is a 2D fix.
 
-> ·
->
-> **\#gps.fix-3d** Applied when there is a 3D fix.
+- **\#gps.fix-3d** Applied when there is a 3D fix.

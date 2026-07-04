@@ -73,17 +73,11 @@ libcava lives in:
 
 Configuration can be provided as:
 
-> ·
->
-> The only cava configuration file which is provided through **cava_config**. The rest configuration can be skipped
+- The only cava configuration file which is provided through **cava_config**. The rest configuration can be skipped
 
-> ·
->
-> Without cava configuration file. In such case cava should be configured through provided list of the configuration option
+- Without cava configuration file. In such case cava should be configured through provided list of the configuration option
 
-> ·
->
-> Mix. When provided both And cava configuration file And configuration options. In such case, waybar applies configuration file first and then overrides particular options by the provided list of configuration options
+- Mix. When provided both And cava configuration file And configuration options. In such case, waybar applies configuration file first and then overrides particular options by the provided list of configuration options
 
 # ACTIONS
 
@@ -93,17 +87,11 @@ Configuration can be provided as:
 
 # DEPENDENCIES
 
-> ·
->
-> iniparser
+- iniparser
 
-> ·
->
-> fftw3
+- fftw3
 
-> ·
->
-> epoxy (GLSL frontend only)
+- epoxy (GLSL frontend only)
 
 # SOLVING ISSUES
 
@@ -159,29 +147,17 @@ In case when cava releases new version and you're wanna get it, it should be rai
 
 # STYLE
 
-> ·
->
-> **\#cava** Raw frontend widget
+- **\#cava** Raw frontend widget
 
-> ·
->
-> **\#cava.silent** Applied after no sound has been detected for sleep_timer seconds
+- **\#cava.silent** Applied after no sound has been detected for sleep_timer seconds
 
-> ·
->
-> **\#cava.updated** Applied when a new frame is shown
+- **\#cava.updated** Applied when a new frame is shown
 
-> ·
->
-> **\#cavaGLSL** GLSL frontend widget (used instead of **\#cava** when the cava **method** is **sdl_glsl**)
+- **\#cavaGLSL** GLSL frontend widget (used instead of **\#cava** when the cava **method** is **sdl_glsl**)
 
-> ·
->
-> **\#cavaGLSL.silent** Applied after no sound has been detected for sleep_timer seconds
+- **\#cavaGLSL.silent** Applied after no sound has been detected for sleep_timer seconds
 
-> ·
->
-> **\#cavaGLSL.updated** Applied when a new frame is shown
+- **\#cavaGLSL.updated** Applied when a new frame is shown
 
 # FRONTENDS
 

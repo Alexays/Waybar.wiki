@@ -26,45 +26,25 @@ Addressed by **user**
 
 # FORMAT REPLACEMENTS
 
-> ·
->
-> **{user}**: The login name of the currently logged in user, in uppercase
+- **{user}**: The login name of the currently logged in user, in uppercase
 
-> ·
->
-> **{work_d}**: Whole days the system has been up
+- **{work_d}**: Whole days the system has been up
 
-> ·
->
-> **{work_H}**: Hours part of the system uptime (00-23)
+- **{work_H}**: Hours part of the system uptime (00-23)
 
-> ·
->
-> **{work_M}**: Minutes part of the system uptime (00-59)
+- **{work_M}**: Minutes part of the system uptime (00-59)
 
-> ·
->
-> **{work_S}**: Seconds part of the system uptime (00-59)
+- **{work_S}**: Seconds part of the system uptime (00-59)
 
-> ·
->
-> **{up_H}**: Hour the system was booted (00-23)
+- **{up_H}**: Hour the system was booted (00-23)
 
-> ·
->
-> **{up_M}**: Minute the system was booted (00-59)
+- **{up_M}**: Minute the system was booted (00-59)
 
-> ·
->
-> **{up_d}**: Day of the month the system was booted (01-31)
+- **{up_d}**: Day of the month the system was booted (01-31)
 
-> ·
->
-> **{up_m}**: Month the system was booted (01-12)
+- **{up_m}**: Month the system was booted (01-12)
 
-> ·
->
-> **{up_Y}**: Year the system was booted
+- **{up_Y}**: Year the system was booted
 
 # EXAMPLES
 
@@ -80,6 +60,4 @@ Addressed by **user**
 
 # STYLE
 
-> ·
->
-> **\#user**
+- **\#user**

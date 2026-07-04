@@ -44,29 +44,17 @@ Sticky tag: this enables 5 tags and, to support a sticky tag (tag 32), **set-tag
 
 ## STYLE
 
-> ·
->
-> **\#tags button**
+- **\#tags button**
 
-> ·
->
-> **\#tags button.occupied**
+- **\#tags button.occupied**
 
-> ·
->
-> **\#tags button.focused**
+- **\#tags button.focused**
 
-> ·
->
-> **\#tags button.urgent**
+- **\#tags button.urgent**
 
-> ·
->
-> **\#tags button.output**
+- **\#tags button.output**
 
-> ·
->
-> **\#tags button.tag-N**
+- **\#tags button.tag-N**
 
 Note that occupied/focused/urgent/output status may overlap. That is, a tag may be both occupied and focused at the same time.
 
@@ -114,13 +102,9 @@ Addressed by **river/mode**
 
 ## STYLE
 
-> ·
->
-> **\#mode**
+- **\#mode**
 
-> ·
->
-> **\#mode.\<mode\>**
+- **\#mode.\<mode\>**
 
 # river/window
 
@@ -157,13 +141,9 @@ Addressed by **river/window**
 
 ## STYLE
 
-> ·
->
-> **\#window**
+- **\#window**
 
-> ·
->
-> **\#window.focused** Applied when the output this module's bar belongs to is focused.
+- **\#window.focused** Applied when the output this module's bar belongs to is focused.
 
 # river/layout
 
@@ -225,17 +205,11 @@ With icons, this sets icons for the 4 layouts available in rivertile:
 
 ## STYLE
 
-> ·
->
-> **\#layout**
+- **\#layout**
 
-> ·
->
-> **\#layout.focused** Applied when the output this module's bar belongs to is focused.
+- **\#layout.focused** Applied when the output this module's bar belongs to is focused.
 
-> ·
->
-> **\#layout.\<layout\>** Applied when the output this module's bar belongs uses this layout.
+- **\#layout.\<layout\>** Applied when the output this module's bar belongs uses this layout.
 
 ## SEE ALSO
 

@@ -52,13 +52,9 @@ Addressed by **sway/language**
 
 ## STYLE
 
-> ·
->
-> **\#language**
+- **\#language**
 
-> ·
->
-> **\#language.\<layout-short-name\>** Where **layout-short-name** is the short name of the active layout (e.g. **\#language.us** or **\#language.de**).
+- **\#language.\<layout-short-name\>** Where **layout-short-name** is the short name of the active layout (e.g. **\#language.us** or **\#language.de**).
 
 # hyprland/language
 
@@ -133,13 +129,9 @@ Like **format-\<lang\>** but also matches the layout variant, taking precedence 
 
 ## STYLE
 
-> ·
->
-> **\#language**
+- **\#language**
 
-> ·
->
-> **\#language.\<layout\>** (per-layout class derived from the layout short name, e.g. '.us')
+- **\#language.\<layout\>** (per-layout class derived from the layout short name, e.g. '.us')
 
 # niri/language
 
@@ -190,9 +182,7 @@ Like **format-\<lang\>** but also matches the layout variant, taking precedence 
 
 ## STYLE
 
-> ·
->
-> **\#language**
+- **\#language**
 
 Additionally, a CSS class matching the current layout's short name is added to the widget. This allows per-language styling, for example:
 
@@ -240,9 +230,7 @@ Addressed by **mango/language**
 
 ## STYLE
 
-> ·
->
-> **\#language**
+- **\#language**
 
 A CSS class matching the current layout's short name is added to the widget. This allows per‑layout styling:
 

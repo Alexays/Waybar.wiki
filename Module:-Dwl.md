@@ -31,29 +31,17 @@ Addressed by **dwl/tags**
 
 ## STYLE
 
-> ·
->
-> **\#tags button**
+- **\#tags button**
 
-> ·
->
-> **\#tags button.occupied**
+- **\#tags button.occupied**
 
-> ·
->
-> **\#tags button.empty**
+- **\#tags button.empty**
 
-> ·
->
-> **\#tags button.focused**
+- **\#tags button.focused**
 
-> ·
->
-> **\#tags button.urgent**
+- **\#tags button.urgent**
 
-> ·
->
-> **\#tags button.output**
+- **\#tags button.output**
 
 Note that occupied/focused/urgent/output status may overlap. That is, a tag may be both occupied and focused at the same time.
 
@@ -116,9 +104,7 @@ Invalid expressions (e.g., mismatched parentheses) are skipped.
 
 ## STYLE
 
-> ·
->
-> **\#window.active**
+- **\#window.active**
 
 ## EXAMPLES
 

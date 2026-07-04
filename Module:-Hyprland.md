@@ -1,581 +1,717 @@
-- [Workspaces](#workspaces)
-- [Window](#window)
-- [Window Count](#window-count)
-- [Language](#language)
-- [Submap](#submap)
-
-***
-
-## Workspaces
-
-The `workspaces` module displays the currently used workspaces in hyprland compositor.
-
-### Configuration
-
-Addressed by `hyprland/workspaces`
-
-| option             | typeof  | default | description |
-| ------------------ | ------- | ------- | ----------- |
-| `active-only`      | bool    | `false` | If set to true only active workspace will be shown on bar. Unless a workspace is persistent, visible, or special. Otherwise all workspace groups are shown.|
-| `hide-active`      | bool    | `false` | If set to true, the active workspace will be hidden. Unless a workspace is persistent or special |
-| `all-outputs`      | bool    | `false` | If set to false workspaces group will be shown only in assigned output. Otherwise all workspace groups are shown.|
-| `format`           | string  | `{id}`    | The format, how information should be displayed.|
-| `format-icons`   | object   |          | Based on the workspace name and state, the corresponding icon gets selected.<br>See [`Icons`](#module-hyprland-configuration-icons)|
-| `persistent-workspaces` | object |    | Lists workspaces that should always be shown, even when nonexistent.<br>See[`Persistent workspaces`](#persistent-workspaces) |
-| `workspace-taskbar` | object |    | Show per-workspace taskbars with app icons (similar to `wlr/taskbar`) instead of text representations.<br>See[`Workspace taskbars`](#workspace-taskbars) |
-| `persistent-only` | bool | `false` | If set to true only persistent workspaces will be shown on bar |
-| `show-special`     | bool    | `false` | If set to true, will display special workspaces alongside regular workspaces|
-| `special-visible-only`     | bool    | `false` | If this and show-special are to true, special workspaces will be shown only if visible.|
-| `sort-by` | string | `DEFAULT` | How to sort workspaces |
-| `window-rewrite` | object (see [example](#module-hyprland-window-rewrite-example)) | empty | An object of regexes to match against window classes (and/or titles, [see below](#module-hyprland-window-rewrite) and map to a new representation. Mapping `firefox` → ` `, for example.
-| `window-rewrite-default` | string | `?` | The default representation to be used when a window does not match any rules configured in `window-rewrite`.
-| `format-window-separator` | string | `<space>` | The string used to separate window representations from eachother.
-| `move-to-monitor` | bool | `false` | If set to true, open the workspace on the current monitor when clicking on a workspace button. Otherwise, the workspace will open on the monitor where it was previously assigned. Analog to using `focusworkspaceoncurrentmonitor` dispatcher instead of `workspace` in Hyprland.
-| `ignore-workspaces` | array | empty | An array of regexes to match against workspace names. If there's a match, the workspace will be ignored and won't be shown in your bar.
-| `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
-| `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
-
-#### Format replacements:
-| string | replacement |
-|--------|-------------|
-| `{icon}` | Icon, as defined in *format-icons*. |
-| `{name}` | Name of workspace assigned by compositor. |
-| `{windows}` | All windows representations (ex. window icons) as configured by the user, separated by whichever separator the user configured. |
-
-<a name="module-hyprland-window-rewrite"></a>
-
-#### Window Rewrite Rules
-
-The rules are regexes that may match against class, title, or both in order to fine tune window representation. In order to understand them, let's break the possible rules in 4 categories:
-
-| How it appears in config | Category |
-| --- | --- |
-| `something` | Vague |
-| `class<something>` | Class-only |
-| `title<something>` | Title-only |
-| `class<something1> title<something2>` | Hybrid |
-
-When a user's config only contains "vague" rules, they will be used to match against windows **classes**. This is both for backwards compatibility and performance reasons: this feature originally supported only classes, since they *usually* don't change during a program's lifetime. When the title config was introduced, matching previously existing rules to both classes and titles wound cause a whole lot of "wrong" matches, so it's disabled by default. Additionally, matching against the title requires listening to window title changes via Hyprland's IPC, which is not necessary when not in use. 
-
-When the config contains **at least one** "title-only" or "hybrid" rewrite rule, then all of the "vague" rules will match against **both class and title**. Though confusing at first, this is in place to allow users to define vague rules, where it doesn't matter whether the class or title matched.
-
-Examples that use all 4 categories are available [below](#module-hyprland-window-rewrite-example).
-
-<a name="module-hyprland-configuration-icons"></a>
-
-#### Icons:
-
-Additional to workspace name matching, the following `format-icons` can be set.
-
-| port name    | note |
-| ------------ | ---- |
-| `active`     | Will be shown when workspace is active |
-| `default`    | Will be shown when no string matches is found. |
-| `empty`      | Will be shown on active empty workspaces |
-| `persistent` | Will be shown on non-active persistent workspaces |
-| `special`    | Will be shown on non-active special workspaces |
-| `urgent`     | Will be shown on non-active urgent workspaces |
-| `visible`    | Will be shown when workspace is visible on any monitor |
-
-#### Sort:
-
-How to sort workspaces.
-
-| name    | note |
-| ------------ | ---- |
-| `default`    | Default hyprland/workspaces sorting algorithm with custom prioritization |
-| `id` | Sort workspaces by id |
-| `name` | Sort workspaces by name |
-| `number`     | Sort workspaces by number |
-| `special-centered` | Default sorting with special workspaces in the center |
-
-<a name="module-hyprland-window-rewrite-example"></a>
-
-#### Window Rewrite Example
-
-```jsonc
-"hyprland/workspaces": {
-  "format": "<sub>{icon}</sub>\n{windows}",
-  "format-window-separator": "\n",
-  "window-rewrite-default": "",
-  "window-rewrite": {
-    "title<.*youtube.*>": "", // Windows whose titles contain "youtube"
-    "class<firefox>": "", // Windows whose classes are "firefox"
-    "class<firefox> title<.*github.*>": "", // Windows whose class is "firefox" and title contains "github". Note that "class" always comes first.
-    "foot": "", // Windows that contain "foot" in either class or title. For optimization reasons, it will only match against a title if at least one other window explicitly matches against a title.
-    "code": "󰨞",
-	},
-  ...
-}
-```
-
-<details>
-
-<summary>Screenshot</summary>
-
-![](https://user-images.githubusercontent.com/25804378/270065881-acef7b73-e528-4648-82c1-ba70ea9f7804.png)
-
-
-</details>
-
-#### Persistent workspaces:
-Each entry of `persistent-workspace` names a workspace that should always be shown. Associated with that value is a list of outputs indicating *where* the workspace should be shown, an empty list denoting all outputs
-
-> [!WARNING]
-> You have to explicitly set `workspace = <num>, monitor:<monitor>, persistent:true` in your Hyprland config in order to actually work<br>
-> Here's an example of how it should set
-> ```py
-> # ... parts of config
->   workspace = 1, monitor:eDP-1, persistent:true
->   workspace = 2, monitor:eDP-1, persistent:true
->   workspace = 3, monitor:eDP-1, persistent:true
->   workspace = 4, monitor:eDP-1, persistent:true
-> # ... another parts of config
-> ```
-```jsonc
-"hyprland/workspaces": {
-    "persistent-workspaces": {
-             "*": 5, // 5 workspaces by default on every monitor
-             "HDMI-A-1": 3 // but only three on HDMI-A-1
-       }
-}
-```
-
-```jsonc
-"hyprland/workspaces": {
-    "persistent-workspaces": {
-      "1": [
-        "DP-3" // workspace 1 shown on DP-3
-      ],
-      "2": [
-        "DP-1" // workspace 2 shown on DP-1
-      ],
-      "3": [
-        "DP-1" // workspace 3 shown on DP-1
-      ],
-    }
-}
-```
-
-```jsonc
-"hyprland/workspaces": {
-   "persistent-workspaces": {
-      "DP-3": [ 1 ], // workspace 1 shown on DP-3
-      "DP-1": [ 2, 3 ], // workspaces 2 and 3 shown on DP-1
-    }
-}
-```
-
-#### Persistent workspaces example
-
-```jsonc
-"hyprland/workspaces": {
-	"format": "{name}: {icon}",
-	"format-icons": {
-		"1": "",
-		"2": "",
-		"3": "",
-		"4": "",
-		"5": "",
-		"active": "",
-		"default": ""
-	},
-       "persistent-workspaces": {
-             "*": 5, // 5 workspaces by default on every monitor
-             "HDMI-A-1": 3 // but only three on HDMI-A-1
-       }
-}
-```
-
-#### Workspace taskbars:
-
-Starting with Waybar 0.14, you can make `hyprland/workspaces` behave like `wlr/taskbar` where the window icons are grouped by workspace.
-
-```jsonc
-"hyprland/workspaces": {
-    "workspace-taskbar": {
-        // Enable the workspace taskbar. Default: false
-        "enable": true,
-
-        // If true, the active/focused window will have an 'active' class. Could cause higher CPU usage due to more frequent redraws. Default: false
-        "update-active-window": true,
-
-        // Format of the windows in the taskbar. Default: "{icon}". Allowed variables: {icon}, {title}
-        "format": "{icon} {title:.20}",
-
-        // Icon size in pixels. Default: 16
-        "icon-size": 16,
-
-        // Either the name of an installed icon theme or an array of themes (ordered by priority). If not set, the default icon theme is used.
-        "icon-theme": "some_icon_theme",
-
-        // Orientation of the taskbar ("horizontal" or "vertical"). Default: "horizontal".
-        "orientation": "horizontal",
-
-        // List of regexes. A window will NOT be shown if its window class or title match one or more items. Default: []
-        "ignore-list": [ "code", "Firefox - .*" ],
-
-        // Command to run when a window is clicked. Default: "" (switch to the workspace as usual). Allowed variables: {address}, {button}
-        "on-click-window": "/some/arbitrary/script {address} {button}"
-    }
-}
-```
-
-If `workspace-taskbar.enable` is set to `false` (or undefined), the other fields in the `workspace-taskbar` object are ignored. If it is set to `true`, the following fields are ignored: `window-rewrite`, `window-rewrite-default`.
-
-You can use the `on-click-window` config to set the command that will be executed when a specific window is clicked. For example: `hyprctl dispatch focuswindow address:{address}`.
-- The pattern `{address}` will be replaced with the Hyprland address of the clicked window.
-- The pattern `{button}` will be replaced with the pressed button number. See [GdkEventButton.button](https://api.gtkd.org/gdk.c.types.GdkEventButton.button.html).
-
-#### Workspace Taskbars example:
-
-![Workspace taskbars example](https://github.com/user-attachments/assets/c5387d8b-6612-442a-83af-2a0d881fa6db)
-
-```jsonc
-"hyprland/workspaces": {
-    "format": "{icon}: {windows}",
-    "format-window-separator": "",
-    "workspace-taskbar": {
-        "enable": true,
-        "update-active-window": true,
-        "format": "{icon} {title:.22}",
-        "icon-size": 18,
-        "on-click-window": "${SCRIPTS}/focus-window.sh {address} {button}"
-    }
-},
-```
-
-<details>
-
-<summary>See CSS</summary>
-
-```css
-#workspaces button {
-    font-family: "Cantarell";
-    font-weight: bold;
-    background-color: transparent;
-    color: #ffffff;
-    box-shadow: none;
-    text-shadow: none;
-    padding: 0px;
-    border-radius: 0;
-    padding-left: 5px;
-    padding-right: 2px;
-}
-
-#workspaces .workspace-label {
-    padding-left: 3px;
-    border-top: 1px solid transparent;
-}
-
-#workspaces .taskbar-window {
-    border-top: 1px solid transparent;
-    font-weight: normal;
-    padding-left: 5px;
-    padding-right: 5px;
-}
-
-#workspaces button.visible .taskbar-window,
-#workspaces button.visible .workspace-label {
-    border-color: white;
-}
-
-#workspaces .taskbar-window.active {
-    background-color: rgba(255, 255, 255, 0.15);
-}
-
-#workspaces .taskbar-window image {
-    margin-top: 1px;
-}
-
-#workspaces button.urgent {
-    background-color: @urgent-color;
-}
-```
-
-</details>
-
-<details>
-
-<summary>See focus-window.sh</summary>
-
-```sh
-#!/bin/sh
-
-address=$1
-
-# https://api.gtkd.org/gdk.c.types.GdkEventButton.button.html
-button=$2
-
-if [ $button -eq 1 ]; then
-    # Left click: focus window
-    hyprctl eval 'hl.config({ cursor = {no_warps=true} })'
-    hyprctl dispatch "hl.dsp.focus({window='address:$address'})"
-    hyprctl eval 'hl.config({ cursor = {no_warps=false} })'
-elif [ $button -eq 2 ]; then
-    # Middle click: close window
-    hyprctl dispatch "hl.dsp.window.close({window='address:$address'})"
-fi
-```
-
-</details>
-
-### Style
-
-- *#workspaces*
-- *#workspaces button*
-- *#workspaces button.active*
-- *#workspaces button.empty*
-- *#workspaces button.persistent*
-- *#workspaces button.special*
-- *#workspaces button.visible*
-- *#workspaces button.urgent*
-- *#workspaces button.hosting-monitor*
-  - Gets applied if workspace-monitor == waybar-monitor
-- *#workspaces .workspace-label*
-- *#workspaces .taskbar-window*
-  - Only if `workspace-taskbar.enable` is `true`
-- *#workspaces .taskbar-window.active*
-  - Gets applied if the window is focused
-  - Only if `workspace-taskbar.enable` and `workspace-taskbar.update-active-window` are `true`
-
-
-#### The way the CSS is evaluated you need to order it in order of importance with last taking precedent.
-
-#### Example: 
-
-This order makes it so that my priority of styling is special cases override the norm. If you wanted to include persistent in here, I'd throw it in before empty, personally. 
-
-![image](https://github.com/Alexays/Waybar/assets/1778670/6421e9ce-50be-4086-8045-688338d5fbe7)
-
-Active Monitor: 
-Green icon for active workspace. 
-![image](https://github.com/Alexays/Waybar/assets/1778670/48c58198-aae4-42ac-802a-33b1e3db5e33)
-
-Inactive Monitor:
-Blue icon for visible but not active. 
-
-
-***
-
-## Window
-
-The `window` module displays the title of the currently focused window of [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
-
-### Configuration
-
-Addressed by `hyprland/window`
-
-| option             | typeof  | default | description |
-| ------------------ | ------- | ------- | ----------- |
-| `format`           | string  | `{title}`    | The format, how information should be displayed. On `{}` the current window title is displayed.|
-| `max-length`       | integer |         | The maximum length in character the module should display. |
-| `rewrite`          | object  | `{}`    | Rules to rewrite the module format output. The rules are identical to [those for `sway/window`](https://github.com/Alexays/Waybar/wiki/Module:-Sway#rewrite-rules). |
-| `separate-outputs` | bool    | `false`   | Show the active window of the monitor the bar belongs to, instead of the focused window. |
-| `icon`             | bool    | `false`   | Option to disable application icon.|
-| `icon-size`        | integer | `24`      | Set the size of application icon.|
-
-#### Format Replacements:
+<!-- AUTOGENERATED from man/waybar-hyprland-window.5.scd, man/waybar-hyprland-workspaces.5.scd, man/waybar-hyprland-submap.5.scd, man/waybar-hyprland-windowcount.5.scd by .github/wiki/generate.py — DO NOT EDIT HERE. Edit the man page(s); the wiki syncs automatically. -->
+
+# hyprland/window
+
+## DESCRIPTION
+
+The **window** module displays the title of the currently focused window in Hyprland.
+
+## CONFIGURATION
+
+Addressed by **hyprland/window**
+
+**format**:  
+typeof: string  
+default: {title}  
+The format, how information should be displayed. On {} the current window title is displayed.
+
+**max-length**:  
+typeof: integer  
+The maximum length in character the module should display.
+
+**rewrite**:  
+typeof: object  
+Rules to rewrite window title. See **rewrite rules**.
+
+**separate-outputs**:  
+typeof: bool  
+Show the active window of the monitor the bar belongs to, instead of the focused window.
+
+**fallback**:  
+typeof: string  
+Text to display when the focused window title is empty (for example when no window is focused).
+
+**tooltip-format**:  
+typeof: string  
+The format of the tooltip shown on hover. Supports the same replacements as **format**. Requires **tooltip** to be enabled. When unset, the tooltip falls back to the formatted label text.  
+default: (the formatted label text)
+
+**icon**:  
+typeof: bool  
+default: false  
+Option to hide the application icon.
+
+**icon-size**:  
+typeof: integer  
+default: 24  
+Option to change the size of the application icon.
+
+**expand**:  
+typeof: bool  
+default: false  
+Enables this module to consume all left over space dynamically.
+
+## FORMAT REPLACEMENTS
+
 See the output of "hyprctl clients" for examples
 
-| string           | replacement                              |
-| ---------------- | ---------------------------------------- |
-| `{class}`        | The current class of the focused window. |
-| `{initialClass}` | The initial class of the focused window. |
-| `{initialTitle}` | The initial title of the focused window. |
-| `{title}`        | The current title of the focused window. |
+**{title}**: The current title of the focused window.
 
-#### Example:
+**{initialTitle}**: The initial title of the focused window.
 
-```json
-"hyprland/window": {
-    "format": "👉 {}",
-    "rewrite": {
-        "(.*) — Mozilla Firefox": "🌎 $1",
-        "(.*) - fish": "> [$1]"
-    },
-    "separate-outputs": true
-}
-```
+**{class}**: The current class of the focused window.
 
-### Style
+**{initialClass}**: The initial class of the focused window.
 
-- `#window`
+## REWRITE RULES
 
-The following classes can apply styles to *the entire Waybar* (see [the Sway module's page](https://github.com/Alexays/Waybar/wiki/Module:-Sway#style-1) for more info):
-- `window#waybar.empty` When no windows are in the workspace
-- `window#waybar.solo` When one tiled window is visible in the workspace (floating windows may be present)
-- `window#waybar.<app_id>` Where `<app_id>` is the class (e.g. `chromium`) of the solo tiled window in the workspace (use *hyprctl clients* to see classes)
-- `window#waybar.floating` When there are only floating windows visible in the workspace
-- `window#waybar.fullscreen` When there is a fullscreen window in the workspace; useful with Hyprland's `fullscreen, 1` mode
-- `window#waybar.swallowing` When there are hidden windows in the workspace; usually occurs due to window swallowing
+**rewrite** is an object where keys are regular expressions and values are rewrite rules if the expression matches. Rules may contain references to captures of the expression.
 
-#### Example:
+Regular expression and replacement follow ECMA-script rules.
 
-This will change the color of the entire bar when either Chromium or kitty occupy the screen.
-```css
-#window {
-    border-radius: 20px;
-    padding-left: 10px;
-    padding-right: 10px;
-}
+If no expression matches, the title is left unchanged.
 
-window#waybar.kitty {
-    background-color: #111111;
-    color: #ffffff;
-}
+Invalid expressions (e.g., mismatched parentheses) are skipped.
 
-window#waybar.chromium {
-    background-color: #eeeeee;
-    color: #000000;
-}
+## EXAMPLES
 
-/* make window module transparent when no windows present */
-window#waybar.empty #window {
-    background-color: transparent;
-}
-```
+    "hyprland/window": {
+    	"format": "{}",
+    	"rewrite": {
+    		"(.*) - Mozilla Firefox": "🌎 $1",
+    		"(.*) - zsh": "> [$1]"
+    	}
+    }
 
-***
+## STYLE
 
-## Window Count
+> ·
+>
+> **\#window**
 
-The `windowcount` module displays the number of windows in the current [Hyprland](https://github.com/hyprwm/Hyprland) workspace.
+> ·
+>
+> **window#waybar.empty \#window** When no windows are in the workspace
 
-### Configuration
+The following classes are applied to the entire Waybar rather than just the window widget:
 
-Addressed by `hyprland/windowcount`.
+> ·
+>
+> **window#waybar.empty** When no windows are in the workspace
 
-| option              | typeof | default | description                                                                                                 |
-| ------------------- | ------ | ------- | ----------------------------------------------------------------------------------------------------------- |
-| `format`            | string | `{}`    | The format for how information should be displayed. On {}, the current workspace window count is displayed. |
-| `format-empty`      | string |         | Override the format when the workspace contains no windows.                                                 |
-| `format-windowed`   | string |         | Override the format when the workspace contains no fullscreen windows.                                      |
-| `format-fullscreen` | string |         | Override the format when the workspace contains a fullscreen window.                                        |
-| `separate-outputs`  | bool   | `true`  | Show the active workspace window count of the monitor the bar belongs to, instead of the focused workspace. |
+> ·
+>
+> **window#waybar.solo** When one tiled window is visible in the workspace (floating windows may be present)
 
-#### Example:
+> ·
+>
+> **window#waybar.\<app_id\>** Where **\<app_id\>** is the **class** (e.g. **chromium**) of the solo tiled window in the workspace (use **hyprctl clients** to see classes)
 
-```jsonc
-"hyprland/windowcount": {
-    "format": "[{}]",
-    "format-empty": "[X]",
-    "format-windowed": "[T]",
-    // "format-fullscreen": "[{}]",
-    "separate-outputs": true
-}
-```
+> ·
+>
+> **window#waybar.floating** When there are only floating windows in the workspace
 
-### Style
+> ·
+>
+> **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
 
-- `#windowcount`
-- `window#waybar.empty #windowcount` When no windows are in the workspace
-- `window#waybar.fullscreen #windowcount` When there is a fullscreen window in the workspace; useful with Hyprland's fullscreen, 1 mode
+> ·
+>
+> **window#waybar.swallowing** When there is a swallowed window in the workspace
 
-#### Example:
+# hyprland/workspaces
 
-```css
-/* Adding margin and padding */
-#windowcount {
-    margin-left: 0px;
-    padding: 0px 5px;
-}
+## DESCRIPTION
 
-/* Different background when empty */
-window#waybar.empty #windowcount {
-    background: darkred;
-}
+The **workspaces** module displays the currently used workspaces in hyprland compositor.
 
-/* Hide the windowcount module when not in windowed mode (i.e. not fullscreen) */
-window#waybar:not(.fullscreen) #windowcount {
-    opacity: 0;
-}
-```
+## CONFIGURATION
 
-*** 
+Addressed by **hyprland/workspaces**
 
-## Language
+**format**:  
+typeof: string  
+default: {name}  
+The format, how information should be displayed.
 
-The `language` module displays the currently selected keyboard language (layout) for [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
+**format-icons**:  
+typeof: object  
+Based on the workspace ID and state, the corresponding icon gets selected. See **icons**.
 
-### Configuration
+**window-rewrite**:  
+typeof: object  
+Regex rules to map window class to an icon or preferred method of representation for a workspace's window.
 
-Addressed by `hyprland/language`
+> Keys are the rules, while the values are the methods of representation. Values may use the placeholders {class} and {title} to use the window's original class and/or title respectively. Rules may specify \`class\<...\>\`, \`title\<...\>\`, or both in order to fine-tune the matching. You may assign an empty value to a rule to have it ignored from generating any representation in workspaces.  
+> This setting is ignored if **workspace-taskbar.enable** is set to true.
 
-| option           | typeof  | default | description |
-| ---------------- | ------- | ------- | ----------- |
-| `format`         | string  | `{}`    | The format, how information should be displayed. On `{}` the current layout's full name is displayed.|
-| `format-<lang>`  | string  |         | Provide an alternative name to display per language where <lang> is the language of your choosing. Can be passed multiple times with multiple languages as shown by the example below.| 
-| `keyboard-name`  | string  |         | Which keyboard to use, from the output of `hyprctl devices`. You should use the option that begins with "at-translated-set..."|
+**window-rewrite-default**:  
+typeof: string  
+default: "?"  
+The default method of representation for a workspace's window. This will be used for windows whose classes do not match any of the rules in **window-rewrite**.  
+This setting is ignored if **workspace-taskbar.enable** is set to true.
 
-#### Format replacements:
-- `{long}`
-- `{short}`
-- `{shortDescription}`
-- `{variant}`
+**format-window-separator**:  
+typeof: string  
+default: " "  
+The separator to be used between windows in a workspace.  
+This setting is ignored if **workspace-taskbar.enable** is set to true.
 
-#### Example:
+**window-rewrite-group-threshold**:  
+typeof: int  
+default: 0  
+When a workspace contains at least this many windows with the same rewrite result, they are collapsed into a single one using **window-rewrite-group-format**.  
+Set to 0 to disable grouping.  
+This setting is ignored if **workspace-taskbar.enable** is set to true.
 
-```json
-"hyprland/language": {
-    "format": "Lang: {}",
-    "format-en": "AMERICA, HELL YEAH!",
-    "format-en-colemak_dh": "AMERICA (Colemak-DH), HELL YEAH",
-    "format-tr": "As bayrakları",
-    "keyboard-name": "at-translated-set-2-keyboard"
-}
-```
+**window-rewrite-group-format**:  
+typeof: string  
+default: "{icon}×{count}"  
+The format used to represent a group of collapsed windows. Available placeholders are {icon} (the icon being grouped) and {count} (how many windows share it).  
+This setting is ignored if **workspace-taskbar.enable** is set to true.
 
-### Style
+**workspace-taskbar**:  
+typeof: object  
+Contains settings for the workspace taskbar, an alternative mode for the workspaces module which displays the window icons as images instead of text.
 
-- *#language*
+> > **enable**:  
+> > typeof: bool  
+> > default: false  
+> > Enables the workspace taskbar mode.
+> >
+> > **update-active-window**:  
+> > typeof: bool  
+> > default: false  
+> > If true, the active/focused window will have an 'active' class. Could cause higher CPU usage due to more frequent redraws.
+> >
+> > **reverse-direction**:  
+> > typeof: bool  
+> > default: false  
+> > If true, the taskbar windows will be added in reverse order (right to left if orientation is horizontal, bottom to top if vertical).
+> >
+> > **active-window-position**:  
+> > typeof: "none" \| "first" \| "last"  
+> > default: "none"  
+> > If set to "first", the active window will be moved at the beginning of the taskbar. If set to "last", it will be moved at the end. It will only work if **update-active-window** is set to true.
+> >
+> > **format**:  
+> > typeof: string  
+> > default: {icon}  
+> > Format to use for each window in the workspace taskbar. Available placeholders are {icon} and {title}.
+> >
+> > **icon-size**:  
+> > typeof: int  
+> > default: 16  
+> > Size of the icons in the workspace taskbar.
+> >
+> > **max-icons**:  
+> > typeof: int  
+> > default: 0 (unlimited)  
+> > Maximum number of icons to show per workspace. When set, duplicate icons (windows with the same class) are removed first, then the list is trimmed to this limit. Set to 0 for unlimited icons.
+> >
+> > **icon-theme**:  
+> > typeof: string \| array  
+> > default: \[\]  
+> > Icon theme to use for the workspace taskbar. If an array is provided, the first theme that is found for a given icon will be used. If no theme is found (or the array is empty), the default icon theme is used.
+> >
+> > **orientation**:  
+> > typeof: "horizontal" \| "vertical"  
+> > default: horizontal  
+> > Direction in which the workspace taskbar is displayed.
+> >
+> > **ignore-list**:  
+> > typeof: array  
+> > default: \[\]  
+> > Regex patterns to match against window class or window title. If a window's class OR title matches any of the patterns, it will not be shown.
+> >
+> > **on-click-window**:  
+> > typeof: string  
+> > default: ""  
+> > Command to run when a window is clicked. Available placeholders are:  
+> > - {address} Hyprland address of the clicked window.  
+> > - {button} Pressed button number, see https://api.gtkd.org/gdk.c.types.GdkEventButton.button.html.  
+> > See https://github.com/Alexays/Waybar/wiki/Module:-Hyprland#workspace-taskbars-example for a full example.
 
-#### Example:
+**max-windows**:  
+typeof: int  
+default: 0 (unlimited)  
+Maximum number of windows to show per workspace. When set, newest windows beyond the limit are not shown. Set to 0 for unlimited windows.
 
-```css
-#language {
-    border-radius: 20px;
-    padding-left: 10px;
-    padding-right: 10px;
-}
-```
+**show-special**:  
+typeof: bool  
+default: false  
+If set to true, special workspaces will be shown.
 
-***
+**special-visible-only**:  
+typeof: bool  
+default: false  
+If this and show-special are to true, special workspaces will be shown only if visible.
 
-## Submap
+**persistent-only**:  
+typeof: bool  
+default: false  
+If set to true, only persistent workspaces will be shown on bar.
 
-The `submap` module displays the currently active submap similar to *sway/mode* for [Hyprland](https://github.com/hyprwm/Hyprland), the Wayland compositor.
+**persistent-workspaces**:  
+typeof: object  
+default: empty  
+Lists workspaces that should always be shown, even when they do not exist. Keys are workspace names and values are arrays of output names on which the workspace should be shown (an empty array means all outputs). See the examples below.  
+Note: for persistent workspaces to actually work you must also declare them in your Hyprland config, e.g. **workspace = 1, monitor:eDP-1, persistent:true**.
 
-### Configuration
+**all-outputs**:  
+typeof: bool  
+default: false  
+If set to false workspaces group will be shown only in assigned output. Otherwise, all workspace groups are shown.
 
-Addressed by `hyprland/submap`
+**active-only**:  
+typeof: bool  
+default: false  
+If set to true, only the active workspace will be shown.
 
-| option           | typeof  | default | description |
-| ---------------- | ------- | ------- | ----------- |
-| `format`         | string  | `{}`    | The format, how information should be displayed. On {} the currently active submap is displayed. |
-| `max-length`     | integer |         | The maximum length in character the module should display. |
-| `on-click`       | string  |         | Command to execute when clicked on the module. |
-| `on-click-middle` | string  |              | Command to execute when you middle clicked on the module using mousewheel. |
-| `on-click-right` | string  |               | Command to execute when you right clicked on the module. |
-| `on-scroll-up`   | string  |         | Command to execute when scrolling up on the module. |
-| `on-scroll-down` | string  |         | Command to execute when scrolling down on the module. |
-| `rotate`		   | integer | 				| Positive value to rotate the text label. |
-| `smooth-scrolling-threshold` | double  |              | Threshold to be used when scrolling. |
-| `tooltip` | bool  | `true`              | Option to enable tooltip on hover. |
-| `always-on` | bool  | `false`              | Option to display the widget even when there's no active submap. |
-| `default-submap` | string  | `Default`              | Option to display the widget even when there's no active submap. |
+**hide-active**:  
+typeof: bool  
+default: false  
+If set to true, the active workspace will be hidden. Unless a workspace is persistent or special.
 
+**move-to-monitor**:  
+typeof: bool  
+default: false  
+If set to true, open the workspace on the current monitor when clicking on a workspace button.
 
-#### Example:
-```json
-"hyprland/submap": {
-    "format": "✌️ {}",
-    "max-length": 8,
-    "tooltip": false
-}
-```
+> Otherwise, the workspace will open on the monitor where it was previously assigned. Analog to using \`focusworkspaceoncurrentmonitor\` dispatcher instead of \`workspace\` in Hyprland.
 
-### Style
+**unique-icons**:  
+typeof: bool  
+default: false  
+If set to true, only one instance of each window icon will be shown per workspace.
 
-- *#submap*
-- *#submap.\<name\>*
+**enable-bar-scroll**:  
+typeof: bool  
+default: false  
+If set to false, you can't scroll to cycle throughout workspaces from the entire bar. If set to true this behaviour is enabled.
+
+**on-scroll-up**:  
+typeof: string  
+Command to execute when scrolling up on the module. This replaces the default behaviour of workspace cycling.
+
+**on-scroll-down**:  
+typeof: string  
+Command to execute when scrolling down on the module. This replaces the default behaviour of workspace cycling.
+
+**ignore-workspaces**:  
+typeof: array  
+default: \[\]  
+Regexes to match against workspaces names. If there's a match, the workspace will not be shown. This takes precedence over **show-special**, **all-outputs**, and **active-only**.
+
+**sort-by**:  
+typeof: string  
+default: "default"  
+If set to number, workspaces will sort by number.
+
+> If set to name, workspaces will sort by name. If set to id, workspaces will sort by id. If set to special-centered, workspaces will sort by default with special workspaces in the center. If none of those, workspaces will sort with default behavior.
+
+**tooltip**:  
+typeof: bool  
+default: true  
+Option to disable tooltip on hover.
+
+**tooltips**:  
+typeof: object  
+Based on the workspace ID and state, the corresponding tooltip gets selected. Selection works the same as **format-icons** do. Format replacements are supported. See **icons**.
+
+**expand**:  
+typeof: bool  
+default: false  
+Enables this module to consume all left over space dynamically.
+
+## FORMAT REPLACEMENTS
+
+**{id}**: id of workspace assigned by compositor
+
+**{name}**: workspace name assigned by compositor
+
+**{icon}**: Icon, as defined in **format-icons**.
+
+**{windows}**: The windows in the workspace, formatted according to **window-rewrite** and joined with **format-window-separator**.
+
+## WINDOW REWRITE RULES
+
+The rules in **window-rewrite** are regexes that may match against a window's class, title, or both. There are four categories of rule, distinguished by how they are written in the config:
+
+|                                             |              |
+|:-------------------------------------------:|:------------:|
+|                  **Rule**                   | **Category** |
+|                **something**                |    Vague     |
+|           **class\<something\>**            |  Class-only  |
+|           **title\<something\>**            |  Title-only  |
+| **class\<something1\> title\<something2\>** |    Hybrid    |
+
+When the config contains only "vague" rules, they are matched against window **classes** only. This is both for backwards compatibility and for performance: matching against the title requires listening to window title changes via Hyprland's IPC, which is unnecessary when no title rule is in use.
+
+When the config contains **at least one** "title-only" or "hybrid" rule, then all "vague" rules match against **both** class and title. This lets you define vague rules where it does not matter whether the class or the title matched.
+
+## ICONS
+
+Additional to workspace name matching, the following **format-icons** can be set.
+
+> ·
+>
+> **default**: Will be shown, when no string match is found and none of the below conditions have defined icons.
+
+> ·
+>
+> **active**: Will be shown, when workspace is active
+
+> ·
+>
+> **special**: Will be shown on non-active special workspaces
+
+> ·
+>
+> **empty**: Will be shown on non-active, non-special empty persistent workspaces
+
+> ·
+>
+> **visible**: Will be shown on workspaces that are visible but not active. For example: this is useful if you want your visible workspaces on other monitors to have the same look as active.
+
+> ·
+>
+> **persistent**: Will be shown on non-empty persistent workspaces
+
+> ·
+>
+> **urgent**: Will be shown on non-active urgent workspaces
+
+## EXAMPLES
+
+    "hyprland/workspaces": {
+    	"format": "{name}: {icon}",
+    	"format-icons": {
+    		"1": "",
+    		"2": "",
+    		"3": "",
+    		"4": "",
+    		"5": "",
+    		"active": "",
+    		"default": ""
+    	},
+    	"persistent-workspaces": {
+    		"*": 5, // 5 workspaces by default on every monitor
+    		"HDMI-A-1": 3 // but only three on HDMI-A-1
+    	}
+    }
+
+    "hyprland/workspaces": {
+    	"format": "{name}: {icon}",
+    	"format-icons": {
+    		"1": "",
+    		"2": "",
+    		"3": "",
+    		"4": "",
+    		"5": "",
+    		"active": "",
+    		"default": ""
+    	},
+    	"persistent-workspaces": {
+    		"*": [ 2,3,4,5 ], // 2-5 on every monitor
+    		"HDMI-A-1": [ 1 ] // but only workspace 1 on HDMI-A-1
+    	}
+    }
+
+    "hyprland/workspaces": {
+    	"format": "{name}n{windows}",
+    	"format-window-separator": "n",
+    	"window-rewrite-default": "",
+    	"window-rewrite": {
+    		"title<.*youtube.*>": "", // Windows whose titles contain "youtube"
+    		"class<firefox>": "", // Windows whose classes are "firefox"
+    		"class<firefox> title<.*github.*>": "", // Windows whose class is "firefox" and title contains "github". Note that "class" always comes first.
+    		"foot": "", // Windows that contain "foot" in either class or title. For optimization reasons, it will only match against a title if at least one other window explicitly matches against a title.
+    		"code": "󰨞",
+    		"title<.* - (.*) - VSCodium>": "codium $1"  // captures part of the window title and formats it into output
+    	}
+    }
+
+    "hyprland/workspaces": {
+    	// Formatting omitted for brevity
+    	"ignore-workspaces": [
+    		"(special:)?chrome-sharing-indicator"
+    	]
+    }
+
+    "hyprland/workspaces": {
+    	"format": "{icon}",
+    	"format-window-separator": ", ",
+    	"tooltip": true,
+    	"tooltips": {
+    		"default": "{name}: {windows}",
+    		"empty": "" // Will result in no tooltip
+    	}
+    	"format-icons": {
+    		"1": "",
+    		"2": "",
+    		"3": "",
+    		"4": "",
+    		"5": "",
+    		"active": "",
+    		"default": ""
+    	},
+    	// Window rewrites omitted for brevity
+    }
+
+    "hyprland/workspaces": {
+    	"format": "{icon}",
+    	"format-window-separator": ", ",
+    	"tooltip": true,
+    	"tooltips": {
+    		"1": "This is the first workspace",
+    		"2": "This is the second",
+    		"2": "And this is the third"
+    	}
+    	"format-icons": {
+    		"1": "",
+    		"2": "",
+    		"3": "",
+    		"4": "",
+    		"5": "",
+    		"active": "",
+    		"default": ""
+    	},
+    	// Window rewrites omitted for brevity
+    }
+
+## Style
+
+> ·
+>
+> **\#workspaces**
+
+> ·
+>
+> **\#workspaces button**
+
+> ·
+>
+> **\#workspaces button.active**
+
+> ·
+>
+> **\#workspaces button.empty**
+
+> ·
+>
+> **\#workspaces button.visible**
+
+> ·
+>
+> **\#workspaces button.persistent**
+
+> ·
+>
+> **\#workspaces button.special**
+
+> ·
+>
+> **\#workspaces button.urgent**
+
+> ·
+>
+> **\#workspaces button.workspace-hover** (applied while the pointer is over the button)
+
+> ·
+>
+> **\#workspaces button.\<workspace-name\>** (per-workspace class derived from the workspace name, sanitized to a valid CSS class name, e.g. a workspace named "1" yields '.ws-1'; special workspaces also get the raw name class)
+
+> ·
+>
+> **\#workspaces button.hosting-monitor** (gets applied if workspace-monitor == waybar-monitor)
+
+> ·
+>
+> **\#workspaces .workspace-label**
+
+> ·
+>
+> **\#workspaces .taskbar-window** (each window in the taskbar, only if 'workspace-taskbar.enable' is true)
+
+> ·
+>
+> **\#workspaces .taskbar-window.active** (applied to the focused window, only if 'workspace-taskbar.update-active-window' is true)
+
+# hyprland/submap
+
+## DESCRIPTION
+
+The **submap** module displays the currently active submap similar to **sway/mode**.
+
+## CONFIGURATION
+
+Addressed by **hyprland/submap**
+
+**format**:  
+typeof: string  
+default: {}  
+The format, how information should be displayed. This format supports two placeholders: **{submap}** for the currently active submap name and **{icon}** for the icon associated with the submap.
+
+**rotate**:  
+typeof: integer  
+Positive value to rotate the text label (in 90 degree increments).
+
+**max-length**:  
+typeof: integer  
+The maximum length in character the module should display.
+
+**min-length**:  
+typeof: integer  
+The minimum length in characters the module should accept.
+
+**align**:  
+typeof: float  
+The alignment of the label within the module, where 0 is left-aligned and 1 is right-aligned. If the module is rotated, it will follow the flow of the text.
+
+**justify**:  
+typeof: string  
+The alignment of the text within the module's label, allowing options 'left', 'right', or 'center' to define the positioning.
+
+**on-click**:  
+typeof: string  
+Command to execute when clicked on the module.
+
+**on-click-middle**:  
+typeof: string  
+Command to execute when middle-clicked on the module using mousewheel.
+
+**on-click-right**:  
+typeof: string  
+Command to execute when you right-click on the module.
+
+**on-update**:  
+typeof: string  
+Command to execute when the module is updated.
+
+**on-scroll-up**:  
+typeof: string  
+Command to execute when scrolling up on the module.
+
+**on-scroll-down**:  
+typeof: string  
+Command to execute when scrolling down on the module.
+
+**smooth-scrolling-threshold**:  
+typeof: double  
+Threshold to be used when scrolling.
+
+**tooltip**:  
+typeof: bool  
+default: true  
+Option to disable tooltip on hover.
+
+**always-on**:  
+typeof: bool  
+default: false  
+Option to display the widget even when there's no active submap.
+
+**default-submap**  
+typeof: string  
+default: Default  
+Option to set the submap name to display when not in an active submap.
+
+**icons**:  
+typeof: object  
+Based on the submap name, the corresponding icon will be selected from this map and made available as the **{icon}** placeholder in the format string. The keys are submap names, and the values are the icons or strings to display for those submaps.
+
+**menu**:  
+typeof: string  
+Action that popups the menu.
+
+**menu-file**:  
+typeof: string  
+Location of the menu descriptor file. There need to be an element of type
+
+> GtkMenu with id **menu**
+
+**menu-actions**:  
+typeof: array  
+The actions corresponding to the buttons of the menu.
+
+**expand**:  
+typeof: bool  
+default: false  
+Enables this module to consume all left over space dynamically.
+
+## EXAMPLES
+
+    "hyprland/submap": {
+    	"format": "{icon} {submap}",
+    	"max-length": 8,
+    	"tooltip": false,
+    	"icons": {
+    		"resize": "",
+    		"pause": "",
+    	}
+    }
+
+## STYLE
+
+> ·
+>
+> **\#submap**
+
+> ·
+>
+> **\#submap.\<name\>**
+
+# hyprland/windowcount
+
+## DESCRIPTION
+
+The **windowcount** module displays the number of windows in the current Hyprland workspace.
+
+## CONFIGURATION
+
+Addressed by **hyprland/windowcount**
+
+**format**:  
+typeof: string  
+default: {}  
+The format for how information should be displayed. On {} the current workspace window count is displayed.
+
+**format-empty**:  
+typeof: string  
+Override the format when the workspace contains no windows window
+
+**format-windowed**:  
+typeof: string  
+Override the format when the workspace contains no fullscreen windows
+
+**format-fullscreen**:  
+typeof: string  
+Override the format when the workspace contains a fullscreen window
+
+**separate-outputs**:  
+typeof: bool  
+default: true  
+Show the active workspace window count of the monitor the bar belongs to, instead of the focused workspace.
+
+## STYLE
+
+> ·
+>
+> **\#windowcount**
+
+The following classes are applied to the entire Waybar rather than just the windowcount widget:
+
+> ·
+>
+> **window#waybar.empty** When no windows are in the workspace
+
+> ·
+>
+> **window#waybar.fullscreen** When there is a fullscreen window in the workspace; useful with Hyprland's **fullscreen, 1** mode
+
+## Screenshots
+
+![](https://user-images.githubusercontent.com/25804378/270065881-acef7b73-e528-4648-82c1-ba70ea9f7804.png)
+![Workspace taskbars example](https://github.com/user-attachments/assets/c5387d8b-6612-442a-83af-2a0d881fa6db)
+![image](https://github.com/Alexays/Waybar/assets/1778670/6421e9ce-50be-4086-8045-688338d5fbe7)
+![image](https://github.com/Alexays/Waybar/assets/1778670/48c58198-aae4-42ac-802a-33b1e3db5e33)

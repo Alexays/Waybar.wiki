@@ -16,7 +16,7 @@ The brightness can be controlled by dragging the slider across the bar or clicki
 | **min** | int | 0 | The minimum volume value the slider should display and set. |
 | **max** | int | 100 | The maximum volume value the slider should display and set. |
 | **orientation** | string | horizontal | The orientation of the slider. Can be either \`horizontal\` or \`vertical\`. |
-| **device** | string |  | The name of the preferred device to control. If left empty, a device will be chosen automatically. |
+| **device** | string |  | The name of the preferred device to control. If left empty, a device will be chosen automatically. Both screen backlights (the udev **backlight** subsystem) and keyboard backlights (LEDs in the udev **leds** subsystem, e.g. **white:kbd_backlight**) are supported; name such an LED here to control it. When left empty, a screen backlight is always preferred for automatic selection. |
 | **interval** | uint | 1000 | The interval in milliseconds at which the brightness is polled and the slider is updated. |
 | **expand** | bool | false | Enables this module to consume all left over space dynamically. |
 

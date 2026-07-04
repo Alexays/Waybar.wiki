@@ -12,7 +12,7 @@ The **backlight** module displays the current backlight level.
 | **Option** | **Typeof** | **Default** | **Description** |
 |:--:|:--:|:--:|:--:|
 | **interval** | integer | 2 | The interval in which information gets polled. |
-| **device** | string |  | The name of the preferred backlight device to display. If left empty, a device will be chosen automatically. |
+| **device** | string |  | The name of the preferred backlight device to display. If left empty, a device will be chosen automatically. Both screen backlights (the udev **backlight** subsystem) and keyboard backlights (LEDs in the udev **leds** subsystem, e.g. **white:kbd_backlight**) are supported; name such an LED here to control it. When left empty, a screen backlight is always preferred for automatic selection. |
 | **format** | string | {percent}% | The format, how information should be displayed. On {} data gets inserted. |
 | **max-length** | integer |  | The maximum length in characters the module should display. |
 | **min-length** | integer |  | The minimum length in characters the module should accept. |

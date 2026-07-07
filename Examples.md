@@ -5,8 +5,8 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 ---
 ## My simple dotfiles
-<img width="1920" height="52" alt="20260707_171259" src="https://github.com/user-attachments/assets/f916db63-2ef0-46e2-be8b-113e1a5ccee7" />
-<img width="1920" height="1080" alt="20260707_171243" src="https://github.com/user-attachments/assets/f8ec8104-84d0-4697-a784-cdd3bdeea6e9" />
+<img alt="20260707_171259" src="https://github.com/user-attachments/assets/f916db63-2ef0-46e2-be8b-113e1a5ccee7" />
+<img alt="20260707_171243" src="https://github.com/user-attachments/assets/f8ec8104-84d0-4697-a784-cdd3bdeea6e9" />
 
 ---
 ## Athena: Waybar & Matugen

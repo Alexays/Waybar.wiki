@@ -4,6 +4,17 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 
 
 ---
+## macOS 15 Sequoia Configuration:
+A sleek Waybar configuration inspired by macOS 15 Sequoia design language
+[![preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+Top Bar
+[![top-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/top_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+Bottom Bar
+[![bottom-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/bottom_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
+**Waybar macOS Sequoia** brings macOS 15's sleek design to Linux, featuring dynamic light/dark themes, Mission Control-inspired workspaces, and Sonoma-style system indicators. Optimized for Wayland compositors (Hyprland/Sway), it blends Apple's aesthetics with Waybar's flexibility for macOS enthusiasts on Linux.  
+[Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
+
+---
 ## My simple dotfiles
 <img alt="20260707_171259" src="https://github.com/user-attachments/assets/f916db63-2ef0-46e2-be8b-113e1a5ccee7" />
 <img alt="20260707_171243" src="https://github.com/user-attachments/assets/f8ec8104-84d0-4697-a784-cdd3bdeea6e9" />
@@ -163,15 +174,6 @@ Desktop:
 ![preview](https://raw.githubusercontent.com/Prateek7071/dotfiles/main/asset/example1.png)
 [Configuration , Style and Wallpapers](https://github.com/Prateek7071/dotfiles)
 
-## macOS 15 Sequoia Configuration:
-A sleek Waybar configuration inspired by macOS 15 Sequoia design language
-[![preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
-Top Bar
-[![top-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/top_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
-Bottom Bar
-[![bottom-preview](https://raw.githubusercontent.com/kamlendras/waybar-macos-sequoia/refs/heads/main/preview/bottom_preview.png)](https://github.com/kamlendras/waybar-macos-sequoia)
-**Waybar macOS Sequoia** brings macOS 15's sleek design to Linux, featuring dynamic light/dark themes, Mission Control-inspired workspaces, and Sonoma-style system indicators. Optimized for Wayland compositors (Hyprland/Sway), it blends Apple's aesthetics with Waybar's flexibility for macOS enthusiasts on Linux.  
-[Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
 
 ## newempeor221's Configuration:
 ![preview](https://github.com/newemperor221/hyprland-dotfiles/blob/main/assets/style1_4.png)

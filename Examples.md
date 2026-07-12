@@ -599,3 +599,14 @@ Desktop:
 
 
 [Config and Style](https://github.com/zen0x00/dotfiles/tree/main/themes/waybar/Default)
+
+---
+### simple asf config
+
+**Bar**:
+![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview.png)
+
+**Desktop**:
+![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview2.png)
+
+[**dorfiles**](https://github.com/Miha77777ua/dotfiles)

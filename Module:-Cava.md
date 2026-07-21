@@ -45,11 +45,11 @@ libcava lives in:
 | **stereo** | bool | true | Enable stereo visualization. |
 | **reverse** | bool | false | Reverse the bar order (highest frequencies on the left). |
 | **bar_delimiter** | integer | 0 | Delimiter placed between bars in the raw output. Use a decimal ASCII value (e.g. 59 = ";"). 0 means no delimiter. |
+| **data_format** | string | ascii | Raw data format. Can be 'binary' or 'ascii'. Raw frontend only. |
+| **raw_target** | string |  | Raw output target. A fifo will be created if target does not exist. Raw frontend only. |
 | **monstercat** | bool | false | Enable Monstercat smoothing. |
 | **waves** | bool | false | Enable the waves effect alongside Monstercat smoothing. |
 | **noise_reduction** | double | 0.77 | Smoothing factor between 0.0 and 1.0. Higher values produce slower, smoother animation; lower values are more reactive but noisy. |
-| **gravity** | integer |  | Gravity factor. Higher values make bars fall faster. When **noise_reduction** is set, this is derived automatically. |
-| **integral** | integer |  | Integral smoothing factor. Higher values produce smoother but less precise animation. When **noise_reduction** is set, this is derived automatically. |
 | **input_delay** | integer | 4 | Delay in seconds before starting audio capture. Increase this if Waybar starts before the audio server (e.g. PipeWire). |
 | **bar_width** | integer |  | Bar width in pixels. Used by the GLSL frontend. |
 | **bar_spacing** | integer |  | Space between bars in pixels. Used by the GLSL frontend. |
@@ -60,13 +60,15 @@ libcava lives in:
 | **method** \[output\] | string | raw | Cava output method. Set to **raw** for the text frontend or **sdl_glsl** for the GPU frontend. This is set inside the **\[output\]** section of the cava configuration file, not in Waybar's JSON. |
 | **sdl_width** | integer |  | GLSL frontend width in pixels. GLSL only. |
 | **sdl_height** | integer |  | GLSL frontend height in pixels. GLSL only. |
+| **min-length** | integer |  | Requested width of the GLSL widget in pixels. If not set, falls back to **max-length**, then **sdl_width**. GLSL only. |
+| **max-length** | integer |  | Fallback width of the GLSL widget if **min-length** is not set. GLSL only. |
 | **vertex_shader** | string |  | Path to the vertex shader. GLSL only; set in the **\[output\]** section of the cava configuration file. |
 | **fragment_shader** | string |  | Path to the fragment shader. GLSL only; set in the **\[output\]** section of the cava configuration file. |
 | **continuous_rendering** | integer | 0 | Continue rendering when silent. Set to 1 for smooth animation. GLSL only; set in the **\[output\]** section of the cava configuration file. |
 | **background** | string |  | Background color as a '#RRGGBB' hex string (must be quoted). GLSL only; set in the **\[color\]** section of the cava configuration file. |
 | **foreground** | string |  | Foreground color as a '#RRGGBB' hex string (must be quoted). GLSL only; set in the **\[color\]** section of the cava configuration file. |
-| **gradient** | integer | 0 | Enable gradient mode (0 = off, 1 = on). GLSL only; set in the **\[color\]** section of the cava configuration file. |
-| **gradient_count** | integer | 0 | Number of gradient colors (up to 8). GLSL only; set in the **\[color\]** section of the cava configuration file. |
+| **gradient** | integer | 0 | Enable gradient mode (0 = off, 1 = on). GLSL only. Can also be set in the **\[color\]** section of the cava configuration file. |
+| **gradient_count** | integer | 0 | Number of gradient colors (up to 8). GLSL only. Can also be set in the **\[color\]** section of the cava configuration file. |
 | **gradient_color_N** | string |  | Gradient color N (1–8) as a '#RRGGBB' hex string (must be quoted). GLSL only; set in the **\[color\]** section of the cava configuration file. |
 
 Configuration can be provided in three ways:
@@ -515,7 +517,7 @@ waybar_cava.conf
     fragment_shader = bar_spectrum.frag
 
     ; for glsl output mode, keep rendering even if no audio
-    continuous_rendering = 1;
+    continuous_rendering = 1
 
     # disable console blank (screen saver) in tty
     # (Not supported on FreeBSD)

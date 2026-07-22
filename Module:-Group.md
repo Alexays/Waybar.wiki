@@ -71,6 +71,7 @@ When the drawer is enabled, the first module of the group is chosen as the "grou
 | `children-class` | string | `"drawer-child"` | The CSS class to add to the children of the drawer, excluding the "group leader". Its purpose is simply to help with styling. |
 |`click-to-reveal`|bool|false|Allows to reveal the hidden modules by clicking rather than mouse over.|
 |`start-expanded`|bool|false|Defines whether the drawer should initialize in an expanded state.|
+|`reveal-delay`|int|    |Delay in milliseconds before the drawer reveals hidden modules on hover.|
 
 ### Styling
 

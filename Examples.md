@@ -609,4 +609,4 @@ Desktop:
 **Desktop**:
 ![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview2.png)
 
-[**dorfiles**](https://github.com/Miha77777ua/dotfiles)
+[**dotfiles**](https://github.com/Miha77777ua/dotfiles)

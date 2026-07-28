@@ -73,36 +73,37 @@ Desktop:
 
 ### [sunworms](https://git.gay/sunworms/nixos-files/src/commit/23a9fa5e440a13f6d7c2aefdd3c2cf8ecbb019a9/users/sunny/desktop/waybar)
 
+---
 
 <div align="center">
 
 ## 🤖 mechabar
 
-A mecha-themed, modular Waybar configuration.
+A mecha-themed, modular Waybar configuration
 
-| ![Mechabar](https://github.com/user-attachments/assets/fcfa79b9-4302-4dfc-bee8-d5d529a2fa64) |
-| :------------------------------------------------------------------------------------------: |
+| ![Preview](https://github.com/user-attachments/assets/e2e30c4f-ac5c-496c-b85f-849e22d55bf6) |
+| :-----------------------------------------------------------------------------------------: |
 
 <details>
-<summary><b>Themes</b></summary>
+<summary>Colors</summary>
 
-<ins><b>Catppuccin:</b></ins>
-
-|                                           Mocha (default)                                            |
+| Catppuccin Mocha (default)                                                                           |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/fcfa79b9-4302-4dfc-bee8-d5d529a2fa64) |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/e2e30c4f-ac5c-496c-b85f-849e22d55bf6) |
 
-|                                                Macchiato                                                 |
+| Catppuccin Macchiato                                                                                     |
 | :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/ba571bba-38ba-4224-a594-1226627ad9ea) |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/2ca44395-fa53-4450-86a0-2a0ac16c81a2) |
 
-|                                                Frappe                                                 |
+| Catppuccin Frappe                                                                                     |
 | :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/5f9d32a8-c78c-4ab3-bf37-f23eed804b4c) |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/56f110cb-2a87-4ea3-bdc4-aa0c56e10a4a) |
 
-|                                                Latte                                                 |
+| Catppuccin Latte                                                                                     |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/0c4f1a18-2726-4b13-854d-63e22ae4e4b2) |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/b55453a3-7969-4b18-92b3-403aa93f726a) |
+
+_Feel free to open a pull request to add new colors! :^)_
 
 </details>
 

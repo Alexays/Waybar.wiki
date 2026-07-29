@@ -15,11 +15,6 @@ Bottom Bar
 [Configuration , Style and Wallpapers](https://github.com/kamlendras/waybar-macos-sequoia)
 
 ---
-## My simple dotfiles
-<img alt="20260707_171259" src="https://github.com/user-attachments/assets/f916db63-2ef0-46e2-be8b-113e1a5ccee7" />
-<img alt="20260707_171243" src="https://github.com/user-attachments/assets/f8ec8104-84d0-4697-a784-cdd3bdeea6e9" />
-
----
 ## Athena: Waybar & Matugen
 [Profile](https://github.com/haikal-hakim) | [Repo Athena (Waybar)](https://github.com/haikal-hakim/athena/tree/main/.config/waybar)
 

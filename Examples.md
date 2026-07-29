@@ -6,10 +6,10 @@ Screenshots on wayland can be taken with [grim](https://github.com/emersion/grim
 ---
 
 ## My simple Catppuccin themed hyprland rice:
-<img width="1920" height="1080" alt="20260728_160708" src="https://github.com/user-attachments/assets/2a003391-6af8-438f-8505-f665c7634a1d" />
+<img alt="20260728_160708" src="https://github.com/user-attachments/assets/2a003391-6af8-438f-8505-f665c7634a1d" />
 
 The Waybar:
-<img width="1920" height="43" alt="20260729_062650" src="https://github.com/user-attachments/assets/690c93be-ef0a-4923-b41b-f8d4efd90bc9" />
+<img alt="20260729_062650" src="https://github.com/user-attachments/assets/690c93be-ef0a-4923-b41b-f8d4efd90bc9" />
 
 Dotfiles: https://github.com/sanjar-xolmatov/hyprland-dotfiles
 Wallpapers: https://github.com/sanjar-xolmatov/wallpapers

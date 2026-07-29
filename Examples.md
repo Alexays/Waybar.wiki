@@ -12,6 +12,7 @@ The Waybar:
 <img alt="20260729_062650" src="https://github.com/user-attachments/assets/690c93be-ef0a-4923-b41b-f8d4efd90bc9" />
 
 Dotfiles: https://github.com/sanjar-xolmatov/hyprland-dotfiles
+
 Wallpapers: https://github.com/sanjar-xolmatov/wallpapers
 
 ---

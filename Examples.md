@@ -86,7 +86,7 @@ Desktop:
 
 ## 🤖 mechabar
 
-A mecha-themed, modular Waybar configuration
+A customizable, modular Waybar configuration
 
 | ![Preview](https://github.com/user-attachments/assets/e2e30c4f-ac5c-496c-b85f-849e22d55bf6) |
 | :-----------------------------------------------------------------------------------------: |

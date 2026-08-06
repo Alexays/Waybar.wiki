@@ -1,7 +1,6 @@
 Some modules support a `menu`, which allows to have a popup menu when a defined click is done over the module.
 
 
-
 ### Config
        
 A module that implements a `menu` needs 3 properties defined in its config :

@@ -92,7 +92,7 @@ A customizable, modular Waybar configuration
 | :-----------------------------------------------------------------------------------------: |
 
 <details>
-<summary>Colors</summary>
+<summary>Themes</summary>
 
 | Catppuccin Mocha (default)                                                                           |
 | :--------------------------------------------------------------------------------------------------: |
@@ -109,8 +109,6 @@ A customizable, modular Waybar configuration
 | Catppuccin Latte                                                                                     |
 | :--------------------------------------------------------------------------------------------------: |
 | ![Catppuccin Latte](https://github.com/user-attachments/assets/b55453a3-7969-4b18-92b3-403aa93f726a) |
-
-_Feel free to open a pull request to add new colors! :^)_
 
 </details>
 

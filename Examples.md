@@ -88,27 +88,29 @@ Desktop:
 
 A customizable, modular Waybar configuration
 
-| ![Preview](https://github.com/user-attachments/assets/e2e30c4f-ac5c-496c-b85f-849e22d55bf6) |
+| ![Preview](https://github.com/user-attachments/assets/c1f4db60-624b-437a-96cc-a36b6c4ea1d6) |
 | :-----------------------------------------------------------------------------------------: |
+
+<sup>Screenshot from a 1920×1080 monitor, scaled to 150%.</sup>
 
 <details>
 <summary>Themes</summary>
 
 | Catppuccin Mocha (default)                                                                           |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/e2e30c4f-ac5c-496c-b85f-849e22d55bf6) |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/c1f4db60-624b-437a-96cc-a36b6c4ea1d6) |
 
 | Catppuccin Macchiato                                                                                     |
 | :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/2ca44395-fa53-4450-86a0-2a0ac16c81a2) |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/4de5fc37-2c42-45f3-8806-3a1bce55e1d0) |
 
 | Catppuccin Frappe                                                                                     |
 | :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/56f110cb-2a87-4ea3-bdc4-aa0c56e10a4a) |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/02a8490f-4a87-40ab-965b-4e1fc99a843f) |
 
 | Catppuccin Latte                                                                                     |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/b55453a3-7969-4b18-92b3-403aa93f726a) |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/14fb3038-04bf-4747-a744-cb255debc639) |
 
 </details>
 

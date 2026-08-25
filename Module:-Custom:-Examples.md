@@ -368,7 +368,7 @@ Show available updates for void linux.
     "format": "{}  ",
     "return-type": "json",
     "tooltip": true,
-    "interval": "3600",
+    "interval": 3600,
     "exec": "~/.config/waybar/custom/xbps-updates.sh"
   },
 ```

@@ -386,6 +386,35 @@ echo "{\"text\":\"$pkg_count\", \"tooltip\":\"$pkg_list\"}"
 ```
 
 
+#### APK
+
+Show available updates for alpine linux.
+
+`~/.config/waybar/config`
+
+```jsonc
+ "custom/apk": {
+    "format": "{} ",
+    "return-type": "json",
+    "tooltip": true,
+    "interval": 3600,
+    "exec": "~/.config/waybar/custom/apk-updates.sh"
+  },
+```
+
+`~/.config/waybar/custom/apk-updates.sh`
+
+```sh
+#!/bin/sh
+
+pkgs=$(apk list -u 2>/dev/null | awk '{print $1}')
+pkg_count=$(echo $pkgs | wc -w)
+pkg_list=$(echo $pkgs | sed 's/ /\\r/g')
+
+echo "{\"text\":\"$pkg_count\", \"tooltip\":\"$pkg_list\"}"
+```
+
+
 #### DeaDBeeF
 
 ```jsonc

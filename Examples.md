@@ -589,14 +589,14 @@ Colour Themes can be changed super easily in the vertical waybar.
 Dotfiles: [Niri](https://github.com/Lynndroid21/Niri21) [MangoWC](https://github.com/Lynndroid21/Mango21) [Sway](https://github.com/Lynndroid21/Sway21)
 
 ---
-### manish's waybar
+## manish's waybar
 ![preview](https://github.com/manish12ys/waybar/blob/main/images/waybar.png)
 </br>
 [Configuration](https://github.com/manish12ys/waybar/)
 
 
 ---
-### zen0x Waybar
+## zen0x Waybar
 
 Bar:
 ![preview](https://github.com/user-attachments/assets/9e6416f1-9f50-402f-866a-a459b4723d71)
@@ -609,7 +609,7 @@ Desktop:
 [Config and Style](https://github.com/zen0x00/dotfiles/tree/main/themes/waybar/Default)
 
 ---
-### simple asf config
+## simple asf config
 
 **Bar**:
 ![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview.png)

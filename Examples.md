@@ -618,3 +618,16 @@ Desktop:
 ![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview2.png)
 
 [**dotfiles**](https://github.com/Miha77777ua/dotfiles)
+
+---
+### areacloser's nordic waybar config
+
+Bar:
+
+![preview](https://github.com/user-attachments/assets/651c6efc-7932-4828-bb43-46189a39b6cd)
+
+Desktop:
+
+![preview](https://github.com/user-attachments/assets/e20a280d-bf9b-4363-9bf0-fb50ab1fdbed)
+
+Dotfiles: [Niri](https://github.com/areacloser/dotfiles)

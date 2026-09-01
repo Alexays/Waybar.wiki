@@ -86,31 +86,29 @@ Desktop:
 
 ## 🤖 mechabar
 
-A customizable, modular Waybar configuration
+A modular Waybar configuration
 
-| ![Preview](https://github.com/user-attachments/assets/c1f4db60-624b-437a-96cc-a36b6c4ea1d6) |
+| ![Preview](https://github.com/user-attachments/assets/652ab3e0-451a-46d1-9e5c-efdd6be28d3f) |
 | :-----------------------------------------------------------------------------------------: |
-
-<sup>Screenshot from a 1920×1080 monitor, scaled to 150%.</sup>
 
 <details>
 <summary>Themes</summary>
 
 | Catppuccin Mocha (default)                                                                           |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/c1f4db60-624b-437a-96cc-a36b6c4ea1d6) |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/652ab3e0-451a-46d1-9e5c-efdd6be28d3f) |
 
 | Catppuccin Macchiato                                                                                     |
 | :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/4de5fc37-2c42-45f3-8806-3a1bce55e1d0) |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/3886149f-a6a8-4544-b71e-db326b8a2627) |
 
 | Catppuccin Frappe                                                                                     |
 | :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/02a8490f-4a87-40ab-965b-4e1fc99a843f) |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/1995b8db-5f92-44c2-b781-dbe2b7a9c622) |
 
 | Catppuccin Latte                                                                                     |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/14fb3038-04bf-4747-a744-cb255debc639) |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/b0e8fb15-838a-436a-b0b5-b3f5395194fb) |
 
 </details>
 

@@ -88,7 +88,7 @@ Desktop:
 
 A modular Waybar configuration
 
-| ![Preview](https://github.com/user-attachments/assets/652ab3e0-451a-46d1-9e5c-efdd6be28d3f) |
+| ![Preview](https://github.com/user-attachments/assets/345675be-cb64-42ed-a504-4c765a1ed768) |
 | :-----------------------------------------------------------------------------------------: |
 
 <details>
@@ -96,19 +96,19 @@ A modular Waybar configuration
 
 | Catppuccin Mocha (default)                                                                           |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/652ab3e0-451a-46d1-9e5c-efdd6be28d3f) |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/345675be-cb64-42ed-a504-4c765a1ed768) |
 
 | Catppuccin Macchiato                                                                                     |
 | :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/3886149f-a6a8-4544-b71e-db326b8a2627) |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/ef40722f-8d98-428a-b878-c12ef7ed11ea) |
 
 | Catppuccin Frappe                                                                                     |
 | :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/1995b8db-5f92-44c2-b781-dbe2b7a9c622) |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/e8166470-fb48-496c-b70e-58d27ac8bdfc) |
 
 | Catppuccin Latte                                                                                     |
 | :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/b0e8fb15-838a-436a-b0b5-b3f5395194fb) |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/cece6fc8-4d90-4019-a374-8f3c96049cea) |
 
 </details>
 

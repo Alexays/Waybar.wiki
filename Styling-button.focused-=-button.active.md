@@ -179,7 +179,7 @@ tooltip label {
     border-bottom: 3px solid transparent;
 }
 
-#workspaces button.focused {
+#workspaces button.active {
     background: #64727D;
     border-bottom: 3px solid white;
 }

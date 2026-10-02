@@ -15,6 +15,7 @@ Addressed by **tray**
 |:--:|:--:|:--:|:--:|
 | **icon-size** | integer |  | Defines the size of the tray icons. |
 | **show-passive-items** | bool | false | Defines visibility of the tray icons with **Passive** status. |
+| **tooltip** | bool | true | Option to disable tooltips on the tray icons. |
 | **smooth-scrolling-threshold** | double |  | Threshold to be used when scrolling. |
 | **spacing** | integer |  | Defines the spacing between the tray icons. |
 | **reverse-direction** | bool |  | Defines if new app icons should be added in a reverse order |
@@ -41,7 +42,8 @@ Note: custom **icons** only work with actual image files, not font-based icons. 
     	},
     	"orders": {
     		"wechat": 99
-    	}
+    	},
+    	"tooltip": false
     }
 
 # STYLE

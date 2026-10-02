@@ -91,25 +91,6 @@ Automatically determine number of icons according to number of logical cores:
 
 - **\#cpu**
 
-You can also change the color depending on how much it is used (https://github.com/Alexays/Waybar/issues/2911#issuecomment-1941099756)
-```
-    "cpu": {
-        // "format": "cpu {usage}%",
-        "interval": 10,
-        // "format": "\uF201 {usage}%",
-        "format-critical":  "<span color='#f45150ff'><b>\uF201 {usage}%</b></span>",
-        "format-high":      "<span color='#FABC2A'>\uF201 {usage}%</span>",
-        "format-medium":    "<span color='#85c600'>\uF201 {usage}%</span>",
-        "format-low":       "<span color='#e4e0d7ff'>\uF201 {usage}%</span>",
-        "tooltip": false,
-        "states": {
-            "critical": 80,
-            "high": 50,
-            "medium": 5,
-            "low": 0
-        }
-```
-
 # cpu/graph
 
 ## DESCRIPTION

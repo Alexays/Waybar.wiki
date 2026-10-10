@@ -73,6 +73,7 @@ Addressed by **mango/workspaces**
 | **disable-markup** | bool | false | If true, the button label will not be interpreted as Pango markup. |
 | **current-only** | bool | false | If true, only the currently active workspace button is shown. |
 | **hide-empty** | bool | false | If true, buttons for empty (client_count == 0) workspaces are hidden, unless the workspace is active. |
+| **tag-filter** | array of uint64, or object of output name to array of uint64 | all tags | Only tags whose indices are included in this list are displayed. If omitted or empty, all tags are displayed. If a plain array is given, the same filter applies regardless of output. If an object is given, each key is an output name (as reported by the compositor) and its value is the list of visible tag indices for that output; outputs not present as a key are unfiltered. |
 | **on-click** | string |  | Command to execute on left click. Typically set to **activate** or **toggle**. |
 | **on-click-middle** | string |  | Command for middle click. Same actions as **on-click**. |
 | **on-click-right** | string |  | Command for right click. Same actions as **on-click**. |
@@ -117,6 +118,10 @@ When the overview button is clicked, the actions change to:
     		"urgent": "",
     		"empty": ""
     	},
+    	"tag-filter": {
+    		"DP-1": [1, 2, 3, 4, 5, 6],
+    		"DP-2": [7, 8, 9]
+    	},
     	"on-click": "activate",
     	"on-click-right": "toggle",
     	"overview-label": ""
@@ -134,7 +139,7 @@ When the overview button is clicked, the actions change to:
 
 - **\#workspaces button.current_output** – the workspace belongs to the output where the bar is shown.
 
-- **\#workspaces button.overview** – the overview button (visible in overview mode)..RE
+- **\#workspaces button.overview** – the overview button (visible in overview mode).
 
 # mango/keymode
 

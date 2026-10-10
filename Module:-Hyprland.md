@@ -126,14 +126,14 @@ This setting is ignored if **workspace-taskbar.enable** is set to true.
 | **on-scroll-up** | string |  | Command to execute when scrolling up on the module. This replaces the default behaviour of workspace cycling. |
 | **on-scroll-down** | string |  | Command to execute when scrolling down on the module. This replaces the default behaviour of workspace cycling. |
 | **ignore-workspaces** | array | \[\] | Regexes to match against workspaces names. If there's a match, the workspace will not be shown. This takes precedence over **show-special**, **all-outputs**, and **active-only**. |
-| **sort-by** | string | "default" | If set to number, workspaces will sort by number. If set to name, workspaces will sort by name. If set to id, workspaces will sort by id. If set to special-centered, workspaces will sort by default with special workspaces in the center. If none of those, workspaces will sort with default behavior. |
+| **sort-by** | string | "default" | If set to number, workspaces will sort by number. If set to name, workspaces will sort by name. If set to id, workspaces will sort numerically; workspaces that have no number are grouped after them as numbered, then named, then special. If set to special-centered, workspaces will sort by default with special workspaces in the center. If none of those, workspaces will sort with default behavior: grouped as numbered, then named, then special, and within a group by number where there is one and by name otherwise. |
 | **tooltip** | bool | true | Option to disable tooltip on hover. |
 | **tooltips** | object |  | Based on the workspace ID and state, the corresponding tooltip gets selected. Selection works the same as **format-icons** do. Format replacements are supported. See **icons**. |
 | **expand** | bool | false | Enables this module to consume all left over space dynamically. |
 
 ## FORMAT REPLACEMENTS
 
-**{id}**: id of workspace assigned by compositor
+**{id}**: Address of the workspace as reported by the compositor. For a numbered workspace this is its number; for named and special workspaces it is the address string (for example **special:magic**), where older Hyprland releases reported a negative id.
 
 **{name}**: workspace name assigned by compositor
 

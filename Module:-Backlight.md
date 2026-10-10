@@ -29,8 +29,8 @@ The **backlight** module displays the current backlight level.
 | **smooth-scrolling-threshold** | double |  | Threshold to be used when scrolling. |
 | **reverse-scrolling** | bool | false | Option to reverse the scroll direction for devices other than a mouse (touchpad, trackpad, etc). |
 | **reverse-mouse-scrolling** | bool | false | Option to reverse the scroll direction for mice. |
-| **scroll-step** | float | 1.0 | The speed at which to change the brightness when scrolling. |
-| **min-brightness** | double | 0.0 | The minimum brightness of the backlight. |
+| **scroll-step** | float | 1.0 | The speed at which to change the brightness when scrolling. Expressed in percentage points of the device's maximum brightness. Positive steps are rounded to the nearest device unit (half units round up), with a minimum of one unit and a maximum of the full brightness range. Zero, negative, or non-finite steps disable scroll adjustment. |
+| **min-brightness** | double | 0.0 | The minimum brightness when scrolling down, as a percentage of the device's maximum brightness. Values are clamped to \[0, 100\]. The lower limit is the smallest device value whose percentage is at least the configured minimum. Scrolling down leaves a brightness already below this limit unchanged. Non-finite values disable scroll adjustment. |
 | **tooltip** | bool | true | Option to disable tooltip on hover. |
 | **tooltip-format** | string |  | Text to be displayed in the tooltip. |
 | **menu** | string |  | Action that popups the menu. |

@@ -40,6 +40,7 @@ The **mpris** module displays currently playing media via libplayerctl.
 | **on-click-backward** | string | previous track | Overwrite the default action for the backward mouse button (button 8). |
 | **on-click-forward** | string | next track | Overwrite the default action for the forward mouse button (button 9). |
 | **prefer-album-artist** | bool | false | When true, use the album artist instead of the track artist for the *{artist}* and *{dynamic}* tags, falling back to the track artist when no album artist is available. |
+| **hide-on-paused** | bool | false | When true, hide the module entirely while the player is paused instead of rendering *format-paused*. |
 | **player-icons** | map\[string\]string |  | Allows setting *{player_icon}* based on player-name property. |
 | **status-icons** | map\[string\]string |  | Allows setting *{status_icon}* based on player status (playing, paused, stopped). |
 | **expand** | bool | false | Enables this module to consume all left over space dynamically. |

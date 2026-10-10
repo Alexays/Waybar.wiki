@@ -144,6 +144,8 @@ n.b.: the list of outputs can be obtained from command line using **swaymsg -t g
 
 - **\#workspaces button#sway-workspace-\${name}**
 
+- **\#workspaces button.workspace-index-\${index}**
+
 - **\#workspaces button.\${output-class}**
 
 # sway/window

@@ -22,6 +22,7 @@ Addressed by **temperature**
 | **warning-threshold** | integer |  | The threshold before it is considered warning (Celsius). |
 | **critical-threshold** | integer |  | The threshold before it is considered critical (Celsius). |
 | **interval** | integer or float | 10 | The interval in which the information gets polled. |
+| **disable-on-sleep** | bool | false | Pause polling while the bar is unmapped from its output, e.g. when the output is disabled or disconnected, and resume once the bar is mapped again. Turning an output off with DPMS does not necessarily unmap the bar: on Hyprland, for example, the bar stays mapped and polling continues while the display is powered off. |
 | **format-warning** | string |  | The format to use when temperature is considered warning |
 | **format-critical** | string |  | The format to use when temperature is considered critical |
 | **format** | string | {temperatureC}°C | The format (Celsius/Fahrenheit/Kelvin) in which the temperature should be displayed. |

@@ -20,6 +20,7 @@ Addressed by **mango/window**
 | **icon** | bool | false | Whether to show the application icon. |
 | **icon-size** | integer | 24 | Size of the application icon in pixels. |
 | **expand** | bool | false | Enables the module to consume all leftover space. |
+| **max-length** | integer |  | The maximum length in character the module should display. |
 
 ## FORMAT REPLACEMENTS
 

@@ -11,17 +11,11 @@
 
 libmm-glib lives in:
 
-> 1\.
->
-> /usr/lib/libmm-glib.so or /usr/lib64/libmm-glib.so
+1.  /usr/lib/libmm-glib.so or /usr/lib64/libmm-glib.so
 
-> 2\.
->
-> /usr/lib/pkgconfig/libmm-glib.pc or /usr/lib64/pkgconfig/libmm-glib.pc
+2.  /usr/lib/pkgconfig/libmm-glib.pc or /usr/lib64/pkgconfig/libmm-glib.pc
 
-> 3\.
->
-> /usr/include/libmm-glib
+3.  /usr/include/libmm-glib
 
 # CONFIGURATION
 

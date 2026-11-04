@@ -54,7 +54,7 @@ The following classes are set on the module's event box (the container that wrap
 
 - **.solo** – applied when only one window is present on the active workspace
 
-- **.\<app-id\>** – applied when a single window with the given app ID is on the workspace.RE
+- **.\<app-id\>** – applied when a single window with the given app ID is on the workspace
 
 # mango/workspaces
 

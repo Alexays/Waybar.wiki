@@ -22,6 +22,7 @@ The **battery** module displays the current capacity and state (eg. charging) of
 | **states** | object |  | A number of battery states which get activated on certain capacity levels. See **waybar-states(5)**. |
 | **format** | string | {capacity}% | The format, how information should be displayed. |
 | **format-time** | string | {H} h {M} min | The format, how the time should be displayed. |
+| **format-eta** | string | {:%H:%M} | The format of the estimated local time at which the battery will be full or empty. See https://fmt.dev/latest/syntax/#chrono-format-specifications for the available specifiers. |
 | **format-icons** | array/object |  | Based on the current capacity, the corresponding icon gets selected. The order is **low** to **high**. Or by the state if it is an object. |
 | **max-length** | integer |  | The maximum length in character the module should display. |
 | **min-length** | integer |  | The minimum length in characters the module should accept. |
@@ -54,6 +55,8 @@ The **battery** module displays the current capacity and state (eg. charging) of
 **{icon}**: Icon, as defined in **format-icons**.
 
 **{time}**: Estimate of time until full or empty. Note that this is based on the power draw at the last refresh time, not an average.
+
+**{eta}**: Estimate of the local time at which the battery will be full or empty, formatted via **format-eta**. Same caveat as for **{time}**.
 
 **{cycles}**: Amount of charge cycles the highest-capacity battery has seen. **(Linux only)**
 
@@ -145,12 +148,20 @@ Custom icon set depending on the status (**format-icons** as an object):
 
 - **\#battery**
 
-- **\#battery.\<status\>** > > · > > **\<status\>** is the value of /sys/class/power_supply/\<bat\>/status in lowercase.
+- **\#battery.\<status\>**
 
-- **\#battery.\<state\>** > > · > > **\<state\>** can be defined in the **config**. For more information see **states**.
+  - **\<status\>** is the value of /sys/class/power_supply/\<bat\>/status in lowercase.
 
-- **\#battery.\<status\>.\<state\>** > > · > > Combination of both **\<status\>** and **\<state\>**.
+- **\#battery.\<state\>**
+
+  - **\<state\>** can be defined in the **config**. For more information see **states**.
+
+- **\#battery.\<status\>.\<state\>**
+
+  - Combination of both **\<status\>** and **\<state\>**.
 
 The following classes are applied to the entire Waybar rather than just the battery widget:
 
-- **window#waybar.battery-\<state\>** > > · > > **\<state\>** can be defined in the **config**, as previously mentioned.
+- **window#waybar.battery-\<state\>**
+
+  - **\<state\>** can be defined in the **config**, as previously mentioned.

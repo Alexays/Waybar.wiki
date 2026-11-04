@@ -11,17 +11,11 @@ The **cava** module integrates the **karlstav/cava** audio visualizer into Wayba
 
 libcava lives in:
 
-> 1\.
->
-> /usr/lib/libcava.so or /usr/lib64/libcava.so
+1.  /usr/lib/libcava.so or /usr/lib64/libcava.so
 
-> 2\.
->
-> /usr/lib/pkgconfig/cava.pc or /usr/lib64/pkgconfig/cava.pc
+2.  /usr/lib/pkgconfig/cava.pc or /usr/lib64/pkgconfig/cava.pc
 
-> 3\.
->
-> /usr/include/cava
+3.  /usr/include/cava
 
 # CONFIGURATION
 
@@ -95,13 +89,11 @@ Configuration can be provided in three ways:
 
 # SOLVING ISSUES
 
-> 1\.
->
-> At startup Waybar fails with **"error while loading shared libraries: libcava.so: cannot open shared object file: No such file or directory"**. This happens when libcava has not been registered in the system library cache. Run **sudo ldconfig** to refresh the cache. This can also occur when Waybar is installed under **/usr/local** but libcava is elsewhere. To fix it: 1. Remove the local libcava installation: **sudo rm -rfv /usr/local/include/cava /usr/local/lib64/pkgconfig/cava.pc /usr/local/lib64/libcava.so** 2. Reconfigure Waybar to use the system prefix: **meson configure build -Dprefix="/usr"** 3. Rebuild Waybar: **ninja -C build** 4. Install Waybar: **sudo meson install -C build**
+1.  At startup Waybar fails with **"error while loading shared libraries: libcava.so: cannot open shared object file: No such file or directory"**. This happens when libcava has not been registered in the system library cache. Run **sudo ldconfig** to refresh the cache. This can also occur when Waybar is installed under **/usr/local** but libcava is elsewhere. To fix it: 1. Remove the local libcava installation: **sudo rm -rfv /usr/local/include/cava /usr/local/lib64/pkgconfig/cava.pc /usr/local/lib64/libcava.so** 2. Reconfigure Waybar to use the system prefix: **meson configure build -Dprefix="/usr"** 3. Rebuild Waybar: **ninja -C build** 4. Install Waybar: **sudo meson install -C build**
 
-> 1\.
->
-> Waybar starts but the cava module does not react to audio. 1. First, verify that standalone cava works correctly. 2. If it does, comment out all Waybar cava options, uncomment **cava_config**, and point it to the working cava configuration file. 3. The **input_delay** may be too large or too small. Try setting it to 4 seconds, restart Waybar, and check again after that delay. This is usually sufficient, even on slower machines. 4. You may have accidentally toggled pause mode via an action.
+<!-- -->
+
+1.  Waybar starts but the cava module does not react to audio. 1. First, verify that standalone cava works correctly. 2. If it does, comment out all Waybar cava options, uncomment **cava_config**, and point it to the working cava configuration file. 3. The **input_delay** may be too large or too small. Try setting it to 4 seconds, restart Waybar, and check again after that delay. This is usually sufficient, even on slower machines. 4. You may have accidentally toggled pause mode via an action.
 
 # REPORTING ISSUES
 
@@ -321,43 +313,25 @@ waybar_raw.conf
 
 The GLSL frontend requires:
 
-> 1\.
->
-> The **epoxy** library.
+1.  The **epoxy** library.
 
-> 2\.
->
-> Vertex and fragment shaders from the cava project. Download them and place under *\$XDG_CONFIG_HOME/cava/shaders*, then reference them in the cava configuration: 1. \[cava shaders\](https://github.com/karlstav/cava/tree/master/output/shaders) 2. \[libcava shaders\](https://github.com/LukashonakV/cava/tree/master/output/shaders)
+2.  Vertex and fragment shaders from the cava project. Download them and place under *\$XDG_CONFIG_HOME/cava/shaders*, then reference them in the cava configuration: 1. \[cava shaders\](https://github.com/karlstav/cava/tree/master/output/shaders) 2. \[libcava shaders\](https://github.com/LukashonakV/cava/tree/master/output/shaders)
 
-> 3\.
->
-> A separate cava configuration file is highly recommended.
+3.  A separate cava configuration file is highly recommended.
 
 Key cava configuration options for GLSL:
 
-> 1\.
->
-> **bars** — higher values produce more detailed visualization.
+1.  **bars** — higher values produce more detailed visualization.
 
-> 2\.
->
-> **method** in **\[output\]** must be set to **sdl_glsl**.
+2.  **method** in **\[output\]** must be set to **sdl_glsl**.
 
-> 3\.
->
-> **sdl_width** and **sdl_height** control the module size.
+3.  **sdl_width** and **sdl_height** control the module size.
 
-> 4\.
->
-> **vertex_shader** and **fragment_shader** point to the shader files under *\$HOME/.config/cava/shaders*.
+4.  **vertex_shader** and **fragment_shader** point to the shader files under *\$HOME/.config/cava/shaders*.
 
-> 5\.
->
-> **continuous_rendering** — set to 1 for smooth animation.
+5.  **continuous_rendering** — set to 1 for smooth animation.
 
-> 6\.
->
-> **background**, **foreground**, and **gradient_color_N** must use hex codes inside single quotes.
+6.  **background**, **foreground**, and **gradient_color_N** must use hex codes inside single quotes.
 
 Example:
 

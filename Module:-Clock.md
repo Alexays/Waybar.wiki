@@ -197,17 +197,11 @@ The locale option must be set for {calendar} to use the correct start-of-week, r
 
 In order to have aligned Chinese calendar there are some useful recommendations:
 
-> 1\.
->
-> Use "WenQuanYi Zen Hei Mono" which is provided in most Linux distributions
+1.  Use "WenQuanYi Zen Hei Mono" which is provided in most Linux distributions
 
-> 2\.
->
-> Try different font sizes and find best for you. size = 9pt should be fine
+2.  Try different font sizes and find best for you. size = 9pt should be fine
 
-> 3\.
->
-> In case when "WenQuanYi Zen Hei Mono" font is used disable monospace font pango tag
+3.  In case when "WenQuanYi Zen Hei Mono" font is used disable monospace font pango tag
 
 Example of working config
 

@@ -11,17 +11,11 @@
 
 libgps lives in:
 
-> 1\.
->
-> /usr/lib/libgps.so or /usr/lib64/libgps.so
+1.  /usr/lib/libgps.so or /usr/lib64/libgps.so
 
-> 2\.
->
-> /usr/lib/pkgconfig/libgps.pc or /usr/lib64/pkgconfig/libgps.pc
+2.  /usr/lib/pkgconfig/libgps.pc or /usr/lib64/pkgconfig/libgps.pc
 
-> 3\.
->
-> /usr/include/gps
+3.  /usr/include/gps
 
 # CONFIGURATION
 

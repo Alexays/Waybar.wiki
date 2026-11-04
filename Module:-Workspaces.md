@@ -23,6 +23,8 @@ Addressed by **ext/workspaces**
 | **sort-by-number** | bool |  | Deprecated alias of **sort-by-id**. Setting it emits a warning; prefer **sort-by-id**. |
 | **all-outputs** | bool | false | If set to false workspaces group will be shown only in assigned output. Otherwise, all workspace groups are shown. |
 | **active-only** | bool | false | If set to true only active or urgent workspaces will be shown. |
+| **disable-scroll** | bool | false | If set to true, scrolling is disabled for this module. |
+| **enable-bar-scroll** | bool | false | If set to true, scrolling anywhere on the bar switches to the previous or next workspace. By default, scrolling only works when the pointer is over the workspaces module |
 | **ignore-hidden** | bool | true | If set to false hidden workspaces will be shown. |
 | **on-click** | string |  | The action to perform on left-click. See **CLICK ACTIONS** for the possible values. |
 | **on-click-middle** | string |  | The action to perform on middle-click. See **CLICK ACTIONS** for the possible values. |

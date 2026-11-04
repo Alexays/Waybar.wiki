@@ -50,6 +50,7 @@
     - [Taskbar](./Module:-Taskbar)
     - [Temperature](./Module:-Temperature)
     - [Tray](./Module:-Tray)
+    - [Umbriel](./Module:-Umbriel)
     - [UPower](./Module:-UPower)
     - [User](./Module:-User)
     - [Wayfire](./Module:-Wayfire)

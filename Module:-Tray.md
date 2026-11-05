@@ -21,7 +21,7 @@ Addressed by **tray**
 | **reverse-direction** | bool |  | Defines if new app icons should be added in a reverse order |
 | **on-update** | string |  | Command to execute when the module is updated. |
 | **expand** | bool | false | Enables this module to consume all left over space dynamically. |
-| **icons** | object |  | Per-application icon customization. Keys are application IDs (e.g., "spotify", "blueman"). Values can be: - **string**: Custom icon name or path to icon file - **false**: Hide this application's tray icon completely |
+| **icons** | object |  | Per-application icon customization. Keys are application IDs (e.g., "spotify", "blueman"). A key containing **\*** or **?** is a shell-style wildcard pattern matched against the whole ID, which suits apps whose ID changes on every launch (e.g., "dropbox-client-\*"). An exact key takes priority over a pattern. Values can be: - **string**: Custom icon name or path to icon file - **false**: Hide this application's tray icon completely |
 | **orders** | object |  | Orders for items to be placed in tray. When not set, orders are controlled by DBus. Key: name of item. Value: integer, higher value means to place this item to the right. |
 
 Note: custom **icons** only work with actual image files, not font-based icons. They might not work for some Electron apps (see https://github.com/electron/electron/issues/40936).
@@ -38,7 +38,8 @@ Note: custom **icons** only work with actual image files, not font-based icons. 
     	"icons": {
     		"blueman": "bluetooth",
     		"TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png",
-    		"spotify": false
+    		"spotify": false,
+    		"dropbox-client-*": "dropbox"
     	},
     	"orders": {
     		"wechat": 99

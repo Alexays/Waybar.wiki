@@ -15,7 +15,7 @@ Addressed by **custom/\<name\>**
 
 | **Option** | **Typeof** | **Default** | **Description** |
 |:--:|:--:|:--:|:--:|
-| **exec** | string |  | The path to the script, which should be executed. |
+| **exec** | string |  | The path to the script, which should be executed. At most 256 KiB of its output (of each line, if the script runs continuously) is used; the rest is discarded. |
 | **exec-if** | string |  | The path to a script, which determines if the script in **exec** should be executed. **exec** will be executed if the exit code of **exec-if** equals 0. |
 | **hide-empty-text** | bool |  | Disables the module when output is empty, but format might contain additional static content. |
 | **exec-on-event** | bool | true | If an event command is set (e.g. **on-click** or **on-scroll-up**) then re-execute the script after executing the event command. |
@@ -188,7 +188,7 @@ Addressed by **custom-graph/\<name\>**
 
 | **Option** | **Typeof** | **Default** | **Description** |
 |:--:|:--:|:--:|:--:|
-| **exec** | string |  | The path to the script, which should be executed. |
+| **exec** | string |  | The path to the script, which should be executed. At most 256 KiB of its output (of each line, if the script runs continuously) is used; the rest is discarded. |
 | **exec-if** | string |  | The path to a script, which determines if the script in **exec** should be executed. **exec** will be executed if the exit code of **exec-if** equals 0. |
 | **exec-on-event** | bool | true | If an event command is set (e.g. **on-click** or **on-scroll-up**) then re-execute the script after executing the event command. |
 | **return-type** | string |  | See **return-type** |

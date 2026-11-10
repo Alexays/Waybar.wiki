@@ -82,42 +82,6 @@ Desktop:
 
 ---
 
-<div align="center">
-
-## 🤖 mechabar
-
-A modular Waybar configuration
-
-| ![Preview](https://github.com/user-attachments/assets/345675be-cb64-42ed-a504-4c765a1ed768) |
-| :-----------------------------------------------------------------------------------------: |
-
-<details>
-<summary>Themes</summary>
-
-| Catppuccin Mocha (default)                                                                           |
-| :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Mocha](https://github.com/user-attachments/assets/345675be-cb64-42ed-a504-4c765a1ed768) |
-
-| Catppuccin Macchiato                                                                                     |
-| :------------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/ef40722f-8d98-428a-b878-c12ef7ed11ea) |
-
-| Catppuccin Frappe                                                                                     |
-| :---------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Frappe](https://github.com/user-attachments/assets/e8166470-fb48-496c-b70e-58d27ac8bdfc) |
-
-| Catppuccin Latte                                                                                     |
-| :--------------------------------------------------------------------------------------------------: |
-| ![Catppuccin Latte](https://github.com/user-attachments/assets/cece6fc8-4d90-4019-a374-8f3c96049cea) |
-
-</details>
-
-https://github.com/sejjy/mechabar
-
-</div>
-
---- 
-
 ## Cebem1nt's dynamic waybar
 
 ![Preview](https://github.com/user-attachments/assets/82a35066-4ca0-4ff8-a93e-d8744fc91335)
@@ -616,3 +580,49 @@ Desktop:
 ![preview](https://github.com/Miha77777ua/dotfiles/blob/main/preview/preview2.png)
 
 [**dotfiles**](https://github.com/Miha77777ua/dotfiles)
+
+---
+
+<div align="center">
+
+## 🤖 mechabar
+
+A <ins>mecha</ins>-themed Way<ins>bar</ins> configuration
+
+| ![Default](https://github.com/user-attachments/assets/dc79d95d-c1a7-42c6-a576-6a3c2adbdb90) |
+| :-------: |
+
+<details>
+<summary>Themes</summary>
+
+| Catppuccin Frappe |
+| :---------------: |
+| ![Catppuccin Frappe](https://github.com/user-attachments/assets/98b4df92-192a-4ae2-b28e-9d58fa2c0169) |
+
+| Catppuccin Latte |
+| :--------------: |
+| ![Catppuccin Latte](https://github.com/user-attachments/assets/3cc24ff0-442c-4db7-9386-7d861bdebc19) |
+
+| Catppuccin Macchiato |
+| :------------------: |
+| ![Catppuccin Macchiato](https://github.com/user-attachments/assets/1bd98f6e-75dd-4aa7-90ec-49064b7fd464) |
+
+| Catppuccin Mocha (default) |
+| :------------------------: |
+| ![Catppuccin Mocha](https://github.com/user-attachments/assets/dc79d95d-c1a7-42c6-a576-6a3c2adbdb90) |
+
+| GitHub Dark |
+| :---------: |
+| ![GitHub Dark](https://github.com/user-attachments/assets/35bab558-4a4a-4d2c-80b0-67a42c44d7da) |
+
+| Monochrome |
+| :--------: |
+| ![Monochrome](https://github.com/user-attachments/assets/c4b2e758-0152-4cf0-97f8-4735cb48bb45) |
+
+</details>
+
+URL: https://github.com/sejjy/mechabar
+
+</div>
+
+---

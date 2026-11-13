@@ -68,7 +68,7 @@ libmm-glib lives in:
     	"format": "{state}",
     	"format-disabled": "", // an empty format will hide the module
     	"format-locked": "SIM Locked",
-        "format-connected": "{operator_name} {preferred_mode} | {signal_quality}%"
+        "format-connected": "{operator_name} {preferred_mode} | {signal_quality}%",
     	"tooltip-format": "{preferred_mode}",
     	"tooltip-format-connected": "{current_modes}",
     	"hide-disconnected": false

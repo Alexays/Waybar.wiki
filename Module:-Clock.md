@@ -23,7 +23,7 @@ There are two implementations:
 | **format** | string | **{:%H:%M}** | The format, how the date and time should be displayed. See format options below. Split the braces to insert literal text, e.g. **{0:%H}text{0:%M}** |
 | **timezone** | string |  | The timezone to display the time in, e.g. America/New_York. "" represents the system's local timezone. See Wikipedia's unofficial list of timezones \<https://en.wikipedia.org/wiki/List_of_tz_database_time_zones\> |
 | **timezones** | list of strings |  | A list of timezones (as in **timezone**) to use for time display, changed using the scroll wheel. Do not specify **timezone** option when **timezones** is specified. "" represents the system's local timezone |
-| **timezone-tooltip-format** | string |  | Format to use for displaying timezones in the tooltip. When set, this allows showing timezone information (like timezone abbreviations) in the tooltip while keeping the main display clean. Uses the same format options as **format** |
+| **timezone-tooltip-format** | string |  | Format to use for the **{tz_list}** entries in the tooltip. When set, this allows showing timezone information (like timezone abbreviations) in the tooltip while keeping the main display clean. Uses the same format options as **format**. This only controls how the entries are formatted; which timezones are listed is unaffected |
 | **locale** | string |  | A locale to be used to display the time. Intended to render times in custom timezones with the proper language and format |
 | **max-length** | integer |  | The maximum length in character the module should display |
 | **rotate** | integer |  | Positive value to rotate the text label (in 90 degree increments) |
@@ -80,7 +80,7 @@ View all valid format options in **strftime(3)** or have a look https://en.cppre
 
 - **{calendar}**: Current month calendar
 
-- **{tz_list}**: List of time in the rest timezones, if more than one timezone is set in the config
+- **{tz_list}**: List of time in the rest timezones, if more than one timezone is set in the config. The timezone currently shown on the bar is never listed, nor is the local timezone entry ("")
 
 - **{ordinal_date}**: The current day in (English) ordinal form, e.g. 21st
 

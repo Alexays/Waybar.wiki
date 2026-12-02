@@ -77,10 +77,10 @@ For multiple **image**
 
 | **Option** | **Typeof** | **Default** | **Description** |
 |:--:|:--:|:--:|:--:|
-| **size** | integer | 16 | Minumum size of the rendered image in pixels. |
+| **size** | integer | 16 | Minimum size of the rendered image in pixels. |
 | **interval** | integer or float |  | The interval (in seconds) to re-render the module. If set to a positive value, the minimum is 0.001 (1ms). Values smaller than 1ms will be set to 1ms. Zero or negative values (and the literal "once") are treated as "once". This is useful if image path or other property is being changed over time. If no **interval** is provided, the module will only be rendered once. |
 | **multiple** | bool | false | this parameter is used to decide if old **image** implementation should be used(therefore render only one image) or to pick a new implementation to rended multiple images provided from this config. default value of this parameter is false. |
-| **signal** | interger | 0 | The signal number is used to redraw the module. This is used if **interval** is not provided and module should change regularly depended on external events, e.g when clicking on it. The provided value is valid between 1 and N, where SIGRTMIN+N \<= SIGRTMAX. e.g if **signal** = 7, 34 + 7 = 41, which means waybar process should receive signal 41 to redraw this module, since SIGRTMIN = 34 (see 'kill -l'). |
+| **signal** | integer | 0 | The signal number is used to redraw the module. This is used if **interval** is not provided and module should change regularly depended on external events, e.g when clicking on it. The provided value is valid between 1 and N, where SIGRTMIN+N \<= SIGRTMAX. e.g if **signal** = 7, 34 + 7 = 41, which means waybar process should receive signal 41 to redraw this module, since SIGRTMIN = 34 (see 'kill -l'). |
 | **entries** | array | empty array | Json array of objects consisting of several fields this is a main part of configuration where per image properties are defined |
 | **path** | string | empty string | file path of picture to draw |
 | **marker** | string | empty string | user defined per image keyword(marker) to identify them, e.g in styles.css e.g if you want to draw 3 pictures and one of them dimmed, you can give **marker**: "dimmed" value and in styles.css write something like this \#image .dimmed { opacity: 0.3 } |

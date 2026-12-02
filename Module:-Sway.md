@@ -17,7 +17,7 @@ Addressed by **sway/workspaces**
 |:--:|:--:|:--:|:--:|
 | **all-outputs** | bool | false | If set to false, workspaces will only be shown on the output they are on. If set to true all workspaces will be shown on every output. |
 | **format** | string | {value} | The format, how information should be displayed. |
-| **format-for-negative-index** | string | **format** | An alternative format, which will be used for workspaces with no explict or negative index ("num" in sway terms). Requires **format** to be set. |
+| **format-for-negative-index** | string | **format** | An alternative format, which will be used for workspaces with no explicit or negative index ("num" in sway terms). Requires **format** to be set. |
 | **format-icons** | array |  | Based on the workspace name and state, the corresponding icon gets selected. See **icons**. |
 | **disable-scroll** | bool | false | If set to false, you can scroll to cycle through workspaces. If set to true this behaviour is disabled. |
 | **reverse-scroll** | bool | false | If set to false, scrolling up will switch to the previous workspace and scrolling down will switch to the next workspace. If set to true, the behavior will be reversed. |

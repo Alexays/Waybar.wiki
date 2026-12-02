@@ -30,7 +30,7 @@ The **idle_inhibitor** module can inhibit the idle behavior such as screen blank
 | **timeout-step** | double | 10 | The number of minutes to add or subtract when scrolling (when dynamic timeouts are enabled). |
 | **dynamic-timeouts** | bool | false | Option to enable dynamic timeouts. The legacy singular spelling **dynamic-timeout** is also accepted as an alias. |
 | **wait-for-activity** | bool | **false** | When enabled, the idle inhibitor remains active as long as there is keyboard or mouse activity on the bar. If there is no activity for the duration specified in **timeout**, the inhibitor will automatically toggle off. This option requires **timeout** to be set. |
-| **signal** | integer |  | The signal number used to toggle the idle inhibitor externally. The number is valid between 1 and N, where **SIGRTMIN+N** = **SIGRTMAX**. Use \`pkill -SIGRTMIN+N waybar\` to toggle the idle inhibitor from scripts or keybindings. |
+| **signal** | integer |  | The signal number used to toggle the idle inhibitor externally. The number is valid between 1 and N, where **SIGRTMIN+N** = **SIGRTMAX**. Use \`pkill -SIGRTMIN+N -x waybar\` to toggle the idle inhibitor from scripts or keybindings. |
 | **tooltip** | bool | true | Option to disable tooltip on hover. |
 | **tooltip-format-activated** | string |  | This format is used when the inhibit is activated. |
 | **tooltip-format-deactivated** | string |  | This format is used when the inhibit is deactivated. |
@@ -75,7 +75,7 @@ With dynamic timeouts (scroll to adjust the timeout):
     	"timeout-step": 10
     }
 
-With external control via signals (can be toggled with \`pkill -SIGRTMIN+8 waybar\`):
+With external control via signals (can be toggled with \`pkill -SIGRTMIN+8 -x waybar\`):
 
     "idle_inhibitor": {
     	"format": "{icon}",
